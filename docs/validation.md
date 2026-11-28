@@ -65,3 +65,8 @@ Preview source `7e7ba01` passed six actual hosted browser scenarios with ordinar
 ## Local public discovery filter refinement (November 28, 2026)
 
 [Discovery filter verification](discovery-filters.md) records the new combobox, collapsible categories/availability, desktop/tablet/mobile screenshots and distinct demo versus real anonymous Supabase read evidence. This change remains local and requires separate approval before any push or Preview deployment; previous Preview acceptance does not imply this refinement is deployed.
+
+
+## Discovery Preview acceptance (November 28, 2026)
+
+Exact deployed source `5dc0122` passed six protected-Preview browser scenarios using real anonymous Huddle reads (pagination controls use an isolated response fixture because the live catalog has only two clubs). Unit tests (16), lint, typecheck and production build passed. No hosted writes occurred, temporary alias access was revoked and Production/protection remained unchanged. [Deployment, results and actual desktop/tablet/mobile screenshots](discovery-preview-verification.md).

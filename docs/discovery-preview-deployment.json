@@ -1,0 +1,17 @@
+{
+  "checkedAt": "2026-11-28T22:17:26.402121+00:00",
+  "previewOrigin": "https://huddle-phase1-git-feature-searchable-060cc4-aujawanes-projects.vercel.app",
+  "deploymentId": "dpl_5UVwonQTVAUpar1uow7G2Js5uBCM",
+  "immutableOrigin": "https://huddle-phase1-mq5yxy3g7-aujawanes-projects.vercel.app",
+  "sourceSha": "5dc0122be2459d1d49e32e7e122ae6cd5899385e",
+  "readyState": "READY",
+  "stableAliasAssigned": true,
+  "protection": {
+    "deploymentType": "all_except_custom_domains"
+  },
+  "productionUnchanged": true,
+  "productionId": "dpl_2ZBcqUABvmcJ7rfxjbiv1avXKoJu",
+  "temporaryAccessRevoked": true,
+  "hostedDataWrites": false,
+  "schemaAuthOrEnvironmentChanges": false
+}

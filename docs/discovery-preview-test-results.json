@@ -1,0 +1,21 @@
+{
+  "checkedAt": "2026-11-28T22:17:09.354Z",
+  "origin": "https://huddle-phase1-git-feature-searchable-060cc4-aujawanes-projects.vercel.app",
+  "backend": "yftlnxqiqthfzeawxvzb",
+  "mode": "anonymous public reads; no hosted mutations",
+  "checks": [
+    "desktop: software/artificial/no matches; immediate unclipped dropdown; keyboard selection; chips/remove/clear; official categories and availability retention; no overflow or runtime errors",
+    "tablet: software/artificial/no matches; immediate unclipped dropdown; keyboard selection; chips/remove/clear; official categories and availability retention; no overflow or runtime errors",
+    "mobile: software/artificial/no matches; immediate unclipped dropdown; keyboard selection; chips/remove/clear; official categories and availability retention; no overflow or runtime errors",
+    "live Supabase category membership and known club; keyword match; actual meeting day/time containment; reset and UCLA switch; no pagination for small catalog and empty page 2",
+    "650px viewport: dropdown flips above input; stays visible/aligned on sidebar scroll; Escape closes",
+    "isolated response fixture: deployed Next/Previous controls navigate pages 1 and 2; no fixture inserted into Supabase"
+  ],
+  "counts": {
+    "baseline": 2,
+    "category": 1,
+    "keyword": 1,
+    "scheduled": 1
+  },
+  "pagination": "Actual small catalog checked; Next/Previous separately exercised with isolated 13-result response fixture on deployed UI."
+}

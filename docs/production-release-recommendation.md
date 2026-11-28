@@ -1,8 +1,10 @@
 # Production release recommendation — not authorization
 
-Candidate application: `7e7ba014f831f38ab097c276c88bc6f6c4dd5895` on `feature/searchable-club-tags`, including the approved workspace/navigation UI and the owner's signed-in **Manage Club** wording.
+Candidate application: **`5dc0122be2459d1d49e32e7e122ae6cd5899385e`** on `feature/searchable-club-tags`, including the approved workspace/navigation UI, signed-in **Manage Club** wording and public discovery filter refinement.
 
-Recommend this candidate for a separately approved class-demonstration Production release. The final six deployed tests passed, cleanup completed without errors, and postflight verified unchanged Production/protection and synchronized migration history; see [UI Preview verification](ui-preview-verification.md). The owner confirmed real Google login, homepage account navigation, refresh persistence and sign-out on this updated Preview. No Production action has been executed.
+Recommend this candidate for a separately approved class-demonstration Production release. [Discovery Preview acceptance](discovery-preview-verification.md) verifies the exact READY source, six deployed read-only browser scenarios, live Supabase category/keyword/schedule matching and desktop/tablet/mobile screenshots. Unit tests (16), lint, typecheck and the production build pass. The same application source previously passed 24 local discovery/tag and 21 workspace/navigation browser tests.
+
+The earlier six deployed CRUD/security tests and owner-confirmed real Google login, navigation, refresh persistence and sign-out on `7e7ba01` remain [prior integration evidence](ui-preview-verification.md). Those flows are unchanged; they were not repeated during this read-only discovery checkpoint. Temporary access is revoked; Production/protection are unchanged. No Production action has been executed.
 
 ## Exact approvals still required
 
