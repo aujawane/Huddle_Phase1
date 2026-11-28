@@ -1,0 +1,55 @@
+{
+  "checkedAt": "2026-11-28T22:23:37.332827+00:00",
+  "projectId": "prj_moZRnJvNomJ6oniB04bW7bFI5p4x",
+  "projectName": "huddle-phase1",
+  "backend": "yftlnxqiqthfzeawxvzb",
+  "variables": [
+    {
+      "name": "NEXT_PUBLIC_SUPABASE_URL",
+      "scope": [
+        "production"
+      ],
+      "value": "https://yftlnxqiqthfzeawxvzb.supabase.co",
+      "verified": true
+    },
+    {
+      "name": "NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY",
+      "scope": [
+        "production"
+      ],
+      "value": "[public key withheld; matches verified Preview key and authenticates to Huddle]",
+      "verified": true
+    },
+    {
+      "name": "HUDDLE_DEMO_MODE",
+      "scope": [
+        "production"
+      ],
+      "value": "false",
+      "verified": true
+    },
+    {
+      "name": "HUDDLE_ENABLE_REMOTE_WRITES",
+      "scope": [
+        "production"
+      ],
+      "value": "true",
+      "verified": true
+    },
+    {
+      "name": "HUDDLE_SITE_URL",
+      "scope": [
+        "production"
+      ],
+      "value": "https://huddle-phase1.vercel.app",
+      "verified": true
+    }
+  ],
+  "publicKeyMatchesPreview": true,
+  "publicKeyVerifiedWithHuddleGateway": true,
+  "previewAndDevelopmentUnchanged": true,
+  "productionDeploymentUnchanged": true,
+  "deploymentProtectionUnchanged": true,
+  "deploymentInitiated": false,
+  "secretsPrintedOrPersisted": false
+}

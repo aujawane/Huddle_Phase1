@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-28T22:17:27.505046+00:00",
+  "checkedAt": "2026-11-28T22:42:09.639543+00:00",
   "project": {
     "id": "prj_moZRnJvNomJ6oniB04bW7bFI5p4x",
     "name": "huddle-phase1",
@@ -27,6 +27,52 @@
   },
   "productionUnchangedSincePriorAudit": true,
   "variables": [
+    {
+      "key": "NEXT_PUBLIC_SUPABASE_URL",
+      "target": [
+        "production"
+      ],
+      "gitBranch": null,
+      "type": "encrypted",
+      "isExactHuddleUrl": true
+    },
+    {
+      "key": "NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY",
+      "target": [
+        "production"
+      ],
+      "gitBranch": null,
+      "type": "encrypted",
+      "isPublicKeyFormat": true,
+      "matchesVerifiedLocalPublicKey": true
+    },
+    {
+      "key": "HUDDLE_DEMO_MODE",
+      "target": [
+        "production"
+      ],
+      "gitBranch": null,
+      "type": "encrypted",
+      "isExpectedValue": true
+    },
+    {
+      "key": "HUDDLE_ENABLE_REMOTE_WRITES",
+      "target": [
+        "production"
+      ],
+      "gitBranch": null,
+      "type": "encrypted",
+      "isExpectedValue": true
+    },
+    {
+      "key": "HUDDLE_SITE_URL",
+      "target": [
+        "production"
+      ],
+      "gitBranch": null,
+      "type": "encrypted",
+      "canonicalOrigin": "https://huddle-phase1.vercel.app"
+    },
     {
       "key": "HUDDLE_SITE_URL",
       "target": [
@@ -96,13 +142,7 @@
       "NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY",
       "NEXT_PUBLIC_SUPABASE_URL"
     ],
-    "production": [
-      "HUDDLE_DEMO_MODE",
-      "HUDDLE_ENABLE_REMOTE_WRITES",
-      "HUDDLE_SITE_URL",
-      "NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY",
-      "NEXT_PUBLIC_SUPABASE_URL"
-    ]
+    "production": []
   },
   "missingForFeaturePreview": [],
   "writesPerformed": false,

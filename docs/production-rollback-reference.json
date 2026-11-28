@@ -1,0 +1,16 @@
+{
+  "previousProductionDeployment": {
+    "id": "dpl_2ZBcqUABvmcJ7rfxjbiv1avXKoJu",
+    "url": "huddle-phase1-n990t7pbu-aujawanes-projects.vercel.app",
+    "readyState": "READY",
+    "alias": [
+      "huddle-phase1.vercel.app",
+      "huddle-phase1-aujawanes-projects.vercel.app",
+      "huddle-phase1-git-main-aujawanes-projects.vercel.app"
+    ]
+  },
+  "previousMain": "577ad4d6b65e2becd394e0dafebfe253fb539cd6",
+  "approvedApplication": "5dc0122be2459d1d49e32e7e122ae6cd5899385e",
+  "databaseRollbackForbidden": true,
+  "note": "Application rollback only; previous deployment predates hosted backend integration and may restore older functionality. Prefer fixing forward for a noncritical issue; never reset shared data."
+}

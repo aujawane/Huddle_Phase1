@@ -2,7 +2,8 @@ import {test,expect} from '../hosted/fixtures';
 import type {Page} from '@playwright/test';
 import type {Club,Category,SearchResult} from '../../lib/types';
 import {mkdir,writeFile} from 'node:fs/promises';
-const folder='docs/screenshots/discovery-preview';
+const production=Boolean(process.env.HUDDLE_PRODUCTION_ORIGIN);
+const folder=production?'docs/screenshots/production':'docs/screenshots/discovery-preview';
 const search=(p:Page)=>p.getByRole('combobox',{name:'Search interests',exact:true});
 const checks:string[]=[];
 const counts:Record<string,number>={};
@@ -13,7 +14,7 @@ async function campus(p:Page){
 async function choose(p:Page,query:string,name:string){await search(p).fill(query);await p.getByRole('option').filter({hasText:name}).click();}
 async function result(p:Page,change:()=>Promise<unknown>){const next=p.waitForResponse(r=>r.url().includes('/api/clubs?')&&r.status()===200);await change();const response=await next;const data:SearchResult=await response.json();expect(data.demo).toBe(false);await expect(p.getByText(`${data.total} ${data.total===1?'community':'communities'} found`,{exact:true})).toBeVisible();return {data,params:new URL(response.url()).searchParams};}
 test.beforeAll(async()=>{await mkdir(folder,{recursive:true});});
-test.afterAll(async()=>{await writeFile('docs/discovery-preview-test-results.json',JSON.stringify({checkedAt:new Date().toISOString(),origin:process.env.HUDDLE_PREVIEW_ORIGIN,backend:'yftlnxqiqthfzeawxvzb',mode:'anonymous public reads; no hosted mutations',checks,counts,pagination:'Actual small catalog checked; Next/Previous separately exercised with isolated 13-result response fixture on deployed UI.'},null,2)+'\n');});
+test.afterAll(async()=>{await writeFile(production?'docs/production-discovery-results.json':'docs/discovery-preview-test-results.json',JSON.stringify({checkedAt:new Date().toISOString(),origin:process.env.HUDDLE_PRODUCTION_ORIGIN??process.env.HUDDLE_PREVIEW_ORIGIN,backend:'yftlnxqiqthfzeawxvzb',mode:'anonymous public reads; no hosted mutations',checks,counts,pagination:'Actual small catalog checked; Next/Previous separately exercised with isolated 13-result response fixture on deployed UI.'},null,2)+'\n');});
 for(const [device,width,height] of [['desktop',1440,1000],['tablet',820,1180],['mobile',390,844]] as const){
  test(`${device}: real suggestions, keyboard, chips, placement and disclosures`,async({page})=>{
   const errors:string[]=[];page.on('pageerror',e=>errors.push(e.message));await page.setViewportSize({width,height});await campus(page);

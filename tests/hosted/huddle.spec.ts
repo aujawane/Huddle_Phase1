@@ -56,6 +56,7 @@ async function save(page: Page) {
   await expect(page).toHaveURL(/\/manager\?saved=1$/);
 }
 test.beforeAll(async () => {
+  if(process.env.HUDDLE_PRODUCTION_ORIGIN) await mkdir("docs/screenshots/production",{recursive:true});
   admin = await testAdminClient();
   const project = await management(`/projects/${ref}`);
   expect(project.id).toBe(ref);
@@ -99,7 +100,7 @@ test.afterAll(async () => {
     }
   }
   evidence.completedAt = new Date().toISOString(); evidence.cleanupErrors = cleanup;
-  await writeFile(process.env.HUDDLE_PREVIEW_ORIGIN?"docs/preview-crud-evidence.json":"docs/hosted-crud-evidence.json", JSON.stringify(evidence, null, 2) + "\n");
+  await writeFile(process.env.HUDDLE_PRODUCTION_ORIGIN?"docs/production-crud-evidence.json":process.env.HUDDLE_PREVIEW_ORIGIN?"docs/preview-crud-evidence.json":"docs/hosted-crud-evidence.json", JSON.stringify(evidence, null, 2) + "\n");
   expect(cleanup, "Disposable test data cleanup").toEqual([]);
 });
 
@@ -275,7 +276,8 @@ test("public discovery uses the real labeled demonstration record", async ({ pag
   await expect(page.getByRole("heading", { name: "Huddle Demonstration Club — Test Data", exact: true })).toBeVisible();
   await expect(page.getByText("Demonstration · not a verified club", { exact: true })).toBeVisible();
   await page.getByLabel("Search interests", { exact: true }).fill("Computer Science");
-  await page.getByRole("button", { name: "Computer Science", exact: true }).click();
+  await page.getByRole("option").filter({hasText:"Computer Science"}).click();
+  await page.locator(".discovery-availability > summary").click();
   await page.getByRole("button", { name: "Tuesday, time slot 1", exact: true }).click();
   await page.getByLabel("From", { exact: true }).fill("18:00");
   await page.getByLabel("To", { exact: true }).fill("19:00");
@@ -367,13 +369,13 @@ test("searchable tags persist, reuse atomically, enforce limits and keep pending
   await expect(student.getByText(shared,{exact:true}).first()).toBeVisible(); await studentContext.close();
   await page.goto(`/manager/clubs/${id}`); await page.getByRole("combobox",{name:"Search or create tags",exact:true}).fill(shared);
   await expect(page.getByRole("option").filter({hasText:shared}).first()).toBeVisible();
-  await page.screenshot({path:"docs/screenshots/tags-manager-desktop.png",fullPage:true});
+  await page.screenshot({path:process.env.HUDDLE_PRODUCTION_ORIGIN?"docs/screenshots/production/tags-manager-desktop.png":"docs/screenshots/tags-manager-desktop.png",fullPage:true});
   await page.getByRole("combobox",{name:"Search or create tags",exact:true}).press("Escape");
   await page.setViewportSize({width:390,height:844});
   await page.getByRole("combobox",{name:"Search or create tags",exact:true}).scrollIntoViewIfNeeded();
   await page.getByRole("combobox",{name:"Search or create tags",exact:true}).fill("robotics");
   await expect(page.getByRole("option").filter({hasText:"Robotics"}).first()).toBeVisible();
-  await page.screenshot({path:"docs/screenshots/tags-manager-mobile.png",fullPage:true});
+  await page.screenshot({path:process.env.HUDDLE_PRODUCTION_ORIGIN?"docs/screenshots/production/tags-manager-mobile.png":"docs/screenshots/tags-manager-mobile.png",fullPage:true});
   expect(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth)).toBe(true);
   await page.getByRole("combobox",{name:"Search or create tags",exact:true}).press("Escape");
   await page.getByRole("button",{name:`Remove ${shared} tag`,exact:true}).click(); await save(page);
@@ -382,7 +384,7 @@ test("searchable tags persist, reuse atomically, enforce limits and keep pending
 });
 
 test("deployed UI navigation and one/multiple club layouts use real sessions",async({page,browser})=>{
-  const folder="docs/screenshots/ui-preview";await mkdir(folder,{recursive:true});
+  const folder=process.env.HUDDLE_PRODUCTION_ORIGIN?"docs/screenshots/production":"docs/screenshots/ui-preview";await mkdir(folder,{recursive:true});
   const visitorContext=await newTestContext(browser);const visitor=await visitorContext.newPage();
   for(const [device,viewport] of [["desktop",{width:1440,height:1000}],["mobile",{width:390,height:844}]] as const){
     await visitor.setViewportSize(viewport);

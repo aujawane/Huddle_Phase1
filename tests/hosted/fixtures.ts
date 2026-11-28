@@ -1,5 +1,8 @@
 import { test as base, expect, type Browser, type BrowserContext } from "@playwright/test";
-export const testOrigin=process.env.HUDDLE_PREVIEW_ORIGIN??"http://127.0.0.1:3200";
+const production=process.env.HUDDLE_PRODUCTION_ORIGIN;
+if(production && production!=="https://huddle-phase1.vercel.app") throw new Error("Unexpected Production test target.");
+if(production && process.env.HUDDLE_PREVIEW_ORIGIN) throw new Error("Choose one test target.");
+export const testOrigin=production??process.env.HUDDLE_PREVIEW_ORIGIN??"http://127.0.0.1:3200";
 const preview="https://huddle-phase1-git-feature-searchable-060cc4-aujawanes-projects.vercel.app";
 if(process.env.HUDDLE_PREVIEW_ORIGIN && testOrigin!==preview) throw new Error("Preview tests require the verified Huddle feature alias.");
 export function previewRequestHeaders():Record<string,string>{
