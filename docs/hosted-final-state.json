@@ -1,0 +1,36 @@
+{
+  "project": "yftlnxqiqthfzeawxvzb",
+  "checkedAt": "2026-11-28T20:00:13.869Z",
+  "clubs": 2,
+  "managers": 2,
+  "meetings": 2,
+  "locations": 2,
+  "logoObjects": 0,
+  "storagePolicies": 4,
+  "leftoverRunClubs": 0,
+  "allPublicTablesRls": true,
+  "leftoverRunLocations": 0,
+  "anonymousLogoMutation": false,
+  "migrations": [
+    {
+      "version": "0001",
+      "name": "initial_schema"
+    },
+    {
+      "version": "0002",
+      "name": "catalog_and_manager_security"
+    },
+    {
+      "version": "0003",
+      "name": "reference_data"
+    },
+    {
+      "version": "0004",
+      "name": "club_logos"
+    },
+    {
+      "version": "0005",
+      "name": "searchable_tags"
+    }
+  ]
+}

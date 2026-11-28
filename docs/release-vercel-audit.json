@@ -1,0 +1,62 @@
+{
+  "checkedAt": "2026-11-28T20:00:38.419767+00:00",
+  "project": {
+    "id": "prj_moZRnJvNomJ6oniB04bW7bFI5p4x",
+    "name": "huddle-phase1",
+    "accountId": "team_p20w7fu0bY7JSxZ31UeDK0zv",
+    "framework": "nextjs",
+    "nodeVersion": "24.x",
+    "repository": {
+      "repo": "Huddle_Phase1",
+      "org": "aujawane",
+      "productionBranch": "main"
+    },
+    "ssoProtection": {
+      "deploymentType": "all_except_custom_domains"
+    }
+  },
+  "productionDeployment": {
+    "id": "dpl_2ZBcqUABvmcJ7rfxjbiv1avXKoJu",
+    "url": "huddle-phase1-n990t7pbu-aujawanes-projects.vercel.app",
+    "readyState": "READY",
+    "alias": [
+      "huddle-phase1.vercel.app",
+      "huddle-phase1-aujawanes-projects.vercel.app",
+      "huddle-phase1-git-main-aujawanes-projects.vercel.app"
+    ]
+  },
+  "productionUnchangedSincePriorAudit": true,
+  "variables": [],
+  "requiredNames": [
+    "HUDDLE_DEMO_MODE",
+    "HUDDLE_ENABLE_REMOTE_WRITES",
+    "HUDDLE_SITE_URL",
+    "NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY",
+    "NEXT_PUBLIC_SUPABASE_URL"
+  ],
+  "missingByEnvironment": {
+    "development": [
+      "HUDDLE_DEMO_MODE",
+      "HUDDLE_ENABLE_REMOTE_WRITES",
+      "HUDDLE_SITE_URL",
+      "NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY",
+      "NEXT_PUBLIC_SUPABASE_URL"
+    ],
+    "preview": [
+      "HUDDLE_DEMO_MODE",
+      "HUDDLE_ENABLE_REMOTE_WRITES",
+      "HUDDLE_SITE_URL",
+      "NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY",
+      "NEXT_PUBLIC_SUPABASE_URL"
+    ],
+    "production": [
+      "HUDDLE_DEMO_MODE",
+      "HUDDLE_ENABLE_REMOTE_WRITES",
+      "HUDDLE_SITE_URL",
+      "NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY",
+      "NEXT_PUBLIC_SUPABASE_URL"
+    ]
+  },
+  "writesPerformed": false,
+  "secretValuesSaved": false
+}

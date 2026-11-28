@@ -1,0 +1,10 @@
+[
+  {"name":"Technology & Computing","tags":["Artificial Intelligence","Computer Science","Software Development","Data Science","Cybersecurity","Robotics","Web Development","Game Development","UI/UX Design","Open Source"]},
+  {"name":"STEM & Research","tags":["Engineering","Mathematics","Biology","Chemistry","Physics","Astronomy","Scientific Research","Medicine & Healthcare"]},
+  {"name":"Business & Careers","tags":["Entrepreneurship","Finance","Consulting","Marketing","Product Management","Career Development","Professional Networking","Economics"]},
+  {"name":"Arts & Media","tags":["Visual Arts","Graphic Design","Photography","Filmmaking","Music","Music Production","Dance","Theater","Creative Writing"]},
+  {"name":"Sports & Wellness","tags":["Basketball","Soccer","Volleyball","Tennis","Running","Hiking","Fitness","Martial Arts","Mental Health & Wellness"]},
+  {"name":"Community & Causes","tags":["Volunteering","Sustainability","Student Government","Social Justice","Civic Engagement","Animal Welfare","Food Security","Disability Advocacy","Peer Mentorship"]},
+  {"name":"Culture & Identity","tags":["International Students","Cultural Communities","First Generation Students","Women in STEM","LGBTQ+ Community","Faith & Spirituality","Language Exchange","Cultural Exchange"]},
+  {"name":"Hobbies & Social","tags":["Anime & Manga","Board Games","Chess","Video Games","Esports","Tabletop RPGs","Cooking & Baking","Reading & Books","Travel & Exploration"]}
+]

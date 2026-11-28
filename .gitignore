@@ -6,3 +6,15 @@ out
 .vercel
 *.log
 .DS_Store
+supabase/.temp/
+*.tsbuildinfo
+playwright-report/
+test-results/
+
+.huddle-tests/
+test-results-hosted/
+.vercel/
+
+# Generated local PostgreSQL test helper caches
+__pycache__/
+*.py[cod]

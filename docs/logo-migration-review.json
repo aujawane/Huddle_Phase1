@@ -1,0 +1,11 @@
+{
+  "file": "supabase/migrations/0004_club_logos.sql",
+  "sha256": "f453fac73603f10134903a74a4169f8a139c8cd4076271aa6c624aebc8d065ee",
+  "status": "Explicitly approved and applied to Huddle Development; hosted lifecycle and Storage authorization tested",
+  "effects": [
+    "private huddle-club-logos bucket; 2 MB WebP limit",
+    "four owner/visibility scoped Storage RLS policies",
+    "set_club_logo RPC with assigned-manager check; updates existing logo_url only"
+  ],
+  "local_tests": "pass on PostgreSQL 17: owner upload, outsider denial, draft privacy, active visibility, remove"
+}

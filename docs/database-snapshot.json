@@ -1,0 +1,1865 @@
+{
+  "project": {
+    "id": "yftlnxqiqthfzeawxvzb",
+    "ref": "yftlnxqiqthfzeawxvzb",
+    "organization_id": "ytljqughurnsorikedun",
+    "organization_slug": "ytljqughurnsorikedun",
+    "name": "Huddle",
+    "region": "us-west-2",
+    "created_at": "2026-11-28T12:41:38.50693Z",
+    "status": "ACTIVE_HEALTHY",
+    "database": {
+      "host": "db.yftlnxqiqthfzeawxvzb.supabase.co",
+      "version": "17.12.0.002",
+      "postgres_engine": "17",
+      "release_channel": "ga"
+    }
+  },
+  "inspection_method": "Management API read-only query endpoint",
+  "relations": [
+    {
+      "schema": "auth",
+      "name": "audit_log_entries",
+      "relkind": "r",
+      "rls": true
+    },
+    {
+      "schema": "auth",
+      "name": "custom_oauth_providers",
+      "relkind": "r",
+      "rls": false
+    },
+    {
+      "schema": "auth",
+      "name": "flow_state",
+      "relkind": "r",
+      "rls": true
+    },
+    {
+      "schema": "auth",
+      "name": "identities",
+      "relkind": "r",
+      "rls": true
+    },
+    {
+      "schema": "auth",
+      "name": "instances",
+      "relkind": "r",
+      "rls": true
+    },
+    {
+      "schema": "auth",
+      "name": "mfa_amr_claims",
+      "relkind": "r",
+      "rls": true
+    },
+    {
+      "schema": "auth",
+      "name": "mfa_challenges",
+      "relkind": "r",
+      "rls": true
+    },
+    {
+      "schema": "auth",
+      "name": "mfa_factors",
+      "relkind": "r",
+      "rls": true
+    },
+    {
+      "schema": "auth",
+      "name": "mfa_recovery_code_sets",
+      "relkind": "r",
+      "rls": false
+    },
+    {
+      "schema": "auth",
+      "name": "mfa_recovery_codes",
+      "relkind": "r",
+      "rls": false
+    },
+    {
+      "schema": "auth",
+      "name": "oauth_authorizations",
+      "relkind": "r",
+      "rls": false
+    },
+    {
+      "schema": "auth",
+      "name": "oauth_client_states",
+      "relkind": "r",
+      "rls": false
+    },
+    {
+      "schema": "auth",
+      "name": "oauth_clients",
+      "relkind": "r",
+      "rls": false
+    },
+    {
+      "schema": "auth",
+      "name": "oauth_consents",
+      "relkind": "r",
+      "rls": false
+    },
+    {
+      "schema": "auth",
+      "name": "one_time_tokens",
+      "relkind": "r",
+      "rls": true
+    },
+    {
+      "schema": "auth",
+      "name": "refresh_tokens",
+      "relkind": "r",
+      "rls": true
+    },
+    {
+      "schema": "auth",
+      "name": "saml_providers",
+      "relkind": "r",
+      "rls": true
+    },
+    {
+      "schema": "auth",
+      "name": "saml_relay_states",
+      "relkind": "r",
+      "rls": true
+    },
+    {
+      "schema": "auth",
+      "name": "schema_migrations",
+      "relkind": "r",
+      "rls": true
+    },
+    {
+      "schema": "auth",
+      "name": "scim_tokens",
+      "relkind": "r",
+      "rls": false
+    },
+    {
+      "schema": "auth",
+      "name": "scim_users",
+      "relkind": "r",
+      "rls": false
+    },
+    {
+      "schema": "auth",
+      "name": "sessions",
+      "relkind": "r",
+      "rls": true
+    },
+    {
+      "schema": "auth",
+      "name": "sso_domains",
+      "relkind": "r",
+      "rls": true
+    },
+    {
+      "schema": "auth",
+      "name": "sso_providers",
+      "relkind": "r",
+      "rls": true
+    },
+    {
+      "schema": "auth",
+      "name": "users",
+      "relkind": "r",
+      "rls": true
+    },
+    {
+      "schema": "auth",
+      "name": "webauthn_challenges",
+      "relkind": "r",
+      "rls": false
+    },
+    {
+      "schema": "auth",
+      "name": "webauthn_credentials",
+      "relkind": "r",
+      "rls": false
+    },
+    {
+      "schema": "extensions",
+      "name": "pg_stat_statements",
+      "relkind": "v",
+      "rls": false
+    },
+    {
+      "schema": "extensions",
+      "name": "pg_stat_statements_info",
+      "relkind": "v",
+      "rls": false
+    },
+    {
+      "schema": "public",
+      "name": "category",
+      "relkind": "r",
+      "rls": true
+    },
+    {
+      "schema": "public",
+      "name": "category_type",
+      "relkind": "r",
+      "rls": true
+    },
+    {
+      "schema": "public",
+      "name": "club",
+      "relkind": "r",
+      "rls": true
+    },
+    {
+      "schema": "public",
+      "name": "club_category",
+      "relkind": "r",
+      "rls": true
+    },
+    {
+      "schema": "public",
+      "name": "club_link",
+      "relkind": "r",
+      "rls": true
+    },
+    {
+      "schema": "public",
+      "name": "club_manager",
+      "relkind": "r",
+      "rls": true
+    },
+    {
+      "schema": "public",
+      "name": "location",
+      "relkind": "r",
+      "rls": true
+    },
+    {
+      "schema": "public",
+      "name": "manager",
+      "relkind": "r",
+      "rls": true
+    },
+    {
+      "schema": "public",
+      "name": "meeting",
+      "relkind": "r",
+      "rls": true
+    },
+    {
+      "schema": "public",
+      "name": "university",
+      "relkind": "r",
+      "rls": true
+    },
+    {
+      "schema": "realtime",
+      "name": "messages",
+      "relkind": "p",
+      "rls": true
+    },
+    {
+      "schema": "realtime",
+      "name": "schema_migrations",
+      "relkind": "r",
+      "rls": false
+    },
+    {
+      "schema": "realtime",
+      "name": "subscription",
+      "relkind": "r",
+      "rls": false
+    },
+    {
+      "schema": "storage",
+      "name": "bucket_lifecycle_states",
+      "relkind": "r",
+      "rls": true
+    },
+    {
+      "schema": "storage",
+      "name": "buckets",
+      "relkind": "r",
+      "rls": true
+    },
+    {
+      "schema": "storage",
+      "name": "buckets_analytics",
+      "relkind": "r",
+      "rls": true
+    },
+    {
+      "schema": "storage",
+      "name": "buckets_vectors",
+      "relkind": "r",
+      "rls": true
+    },
+    {
+      "schema": "storage",
+      "name": "lifecycle_abandoned_artifacts",
+      "relkind": "r",
+      "rls": true
+    },
+    {
+      "schema": "storage",
+      "name": "migrations",
+      "relkind": "r",
+      "rls": true
+    },
+    {
+      "schema": "storage",
+      "name": "objects",
+      "relkind": "r",
+      "rls": true
+    },
+    {
+      "schema": "storage",
+      "name": "s3_multipart_uploads",
+      "relkind": "r",
+      "rls": true
+    },
+    {
+      "schema": "storage",
+      "name": "s3_multipart_uploads_parts",
+      "relkind": "r",
+      "rls": true
+    },
+    {
+      "schema": "storage",
+      "name": "vector_indexes",
+      "relkind": "r",
+      "rls": true
+    },
+    {
+      "schema": "supabase_migrations",
+      "name": "schema_migrations",
+      "relkind": "r",
+      "rls": false
+    },
+    {
+      "schema": "vault",
+      "name": "decrypted_secrets",
+      "relkind": "v",
+      "rls": false
+    },
+    {
+      "schema": "vault",
+      "name": "secrets",
+      "relkind": "r",
+      "rls": false
+    }
+  ],
+  "columns": [
+    {
+      "table_schema": "public",
+      "table_name": "category",
+      "column_name": "category_id",
+      "data_type": "bigint",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "category",
+      "column_name": "type_id",
+      "data_type": "bigint",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "category",
+      "column_name": "category_name",
+      "data_type": "text",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "category",
+      "column_name": "tag_origin",
+      "data_type": "text",
+      "is_nullable": "NO",
+      "column_default": "'legacy'::text"
+    },
+    {
+      "table_schema": "public",
+      "table_name": "category",
+      "column_name": "tag_status",
+      "data_type": "text",
+      "is_nullable": "NO",
+      "column_default": "'deprecated'::text"
+    },
+    {
+      "table_schema": "public",
+      "table_name": "category",
+      "column_name": "origin_club_id",
+      "data_type": "bigint",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "category",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "is_nullable": "NO",
+      "column_default": "now()"
+    },
+    {
+      "table_schema": "public",
+      "table_name": "category",
+      "column_name": "normalized_name",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "category",
+      "column_name": "search_aliases",
+      "data_type": "ARRAY",
+      "is_nullable": "NO",
+      "column_default": "'{}'::text[]"
+    },
+    {
+      "table_schema": "public",
+      "table_name": "category",
+      "column_name": "canonical_category_id",
+      "data_type": "bigint",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "category_type",
+      "column_name": "type_id",
+      "data_type": "bigint",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "category_type",
+      "column_name": "type_name",
+      "data_type": "text",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "club",
+      "column_name": "club_id",
+      "data_type": "bigint",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "club",
+      "column_name": "university_id",
+      "data_type": "bigint",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "club",
+      "column_name": "name",
+      "data_type": "text",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "club",
+      "column_name": "description",
+      "data_type": "text",
+      "is_nullable": "NO",
+      "column_default": "''::text"
+    },
+    {
+      "table_schema": "public",
+      "table_name": "club",
+      "column_name": "status",
+      "data_type": "text",
+      "is_nullable": "NO",
+      "column_default": "'active'::text"
+    },
+    {
+      "table_schema": "public",
+      "table_name": "club",
+      "column_name": "logo_url",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "club",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "is_nullable": "NO",
+      "column_default": "now()"
+    },
+    {
+      "table_schema": "public",
+      "table_name": "club_category",
+      "column_name": "club_id",
+      "data_type": "bigint",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "club_category",
+      "column_name": "category_id",
+      "data_type": "bigint",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "club_link",
+      "column_name": "link_id",
+      "data_type": "bigint",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "club_link",
+      "column_name": "club_id",
+      "data_type": "bigint",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "club_link",
+      "column_name": "link_type",
+      "data_type": "text",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "club_link",
+      "column_name": "url",
+      "data_type": "text",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "club_manager",
+      "column_name": "manager_id",
+      "data_type": "bigint",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "club_manager",
+      "column_name": "club_id",
+      "data_type": "bigint",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "club_manager",
+      "column_name": "role",
+      "data_type": "text",
+      "is_nullable": "NO",
+      "column_default": "'editor'::text"
+    },
+    {
+      "table_schema": "public",
+      "table_name": "location",
+      "column_name": "location_id",
+      "data_type": "bigint",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "location",
+      "column_name": "university_id",
+      "data_type": "bigint",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "location",
+      "column_name": "building",
+      "data_type": "text",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "location",
+      "column_name": "room",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "manager",
+      "column_name": "manager_id",
+      "data_type": "bigint",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "manager",
+      "column_name": "name",
+      "data_type": "text",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "manager",
+      "column_name": "email",
+      "data_type": "USER-DEFINED",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "manager",
+      "column_name": "auth_user_id",
+      "data_type": "uuid",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "meeting",
+      "column_name": "meeting_id",
+      "data_type": "bigint",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "meeting",
+      "column_name": "club_id",
+      "data_type": "bigint",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "meeting",
+      "column_name": "location_id",
+      "data_type": "bigint",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "meeting",
+      "column_name": "day_of_week",
+      "data_type": "smallint",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "meeting",
+      "column_name": "start_time",
+      "data_type": "time without time zone",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "meeting",
+      "column_name": "end_time",
+      "data_type": "time without time zone",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "university",
+      "column_name": "university_id",
+      "data_type": "bigint",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "university",
+      "column_name": "name",
+      "data_type": "text",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "table_schema": "public",
+      "table_name": "university",
+      "column_name": "domain",
+      "data_type": "USER-DEFINED",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "table_schema": "supabase_migrations",
+      "table_name": "schema_migrations",
+      "column_name": "version",
+      "data_type": "text",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "table_schema": "supabase_migrations",
+      "table_name": "schema_migrations",
+      "column_name": "statements",
+      "data_type": "ARRAY",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "table_schema": "supabase_migrations",
+      "table_name": "schema_migrations",
+      "column_name": "name",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": null
+    }
+  ],
+  "extensions": [
+    {
+      "extname": "citext",
+      "schema": "public",
+      "extversion": "1.6"
+    },
+    {
+      "extname": "pg_stat_statements",
+      "schema": "extensions",
+      "extversion": "1.11"
+    },
+    {
+      "extname": "pgcrypto",
+      "schema": "extensions",
+      "extversion": "1.3"
+    },
+    {
+      "extname": "plpgsql",
+      "schema": "pg_catalog",
+      "extversion": "1.0"
+    },
+    {
+      "extname": "supabase_vault",
+      "schema": "vault",
+      "extversion": "0.3.2"
+    },
+    {
+      "extname": "uuid-ossp",
+      "schema": "extensions",
+      "extversion": "1.1"
+    }
+  ],
+  "policies": [
+    {
+      "schemaname": "public",
+      "tablename": "category",
+      "policyname": "Categories are publicly readable",
+      "roles": "{public}",
+      "cmd": "SELECT",
+      "qual": "true",
+      "with_check": null
+    },
+    {
+      "schemaname": "public",
+      "tablename": "category_type",
+      "policyname": "Category types are publicly readable",
+      "roles": "{public}",
+      "cmd": "SELECT",
+      "qual": "true",
+      "with_check": null
+    },
+    {
+      "schemaname": "public",
+      "tablename": "club",
+      "policyname": "Active clubs are publicly readable",
+      "roles": "{public}",
+      "cmd": "SELECT",
+      "qual": "(status = 'active'::text)",
+      "with_check": null
+    },
+    {
+      "schemaname": "public",
+      "tablename": "club",
+      "policyname": "Managers can read assigned clubs",
+      "roles": "{authenticated}",
+      "cmd": "SELECT",
+      "qual": "(EXISTS ( SELECT 1\n   FROM (club_manager cm\n     JOIN manager m USING (manager_id))\n  WHERE ((cm.club_id = club.club_id) AND (m.auth_user_id = ( SELECT auth.uid() AS uid)))))",
+      "with_check": null
+    },
+    {
+      "schemaname": "public",
+      "tablename": "club_category",
+      "policyname": "Visible club categories",
+      "roles": "{anon,authenticated}",
+      "cmd": "SELECT",
+      "qual": "(EXISTS ( SELECT 1\n   FROM club c\n  WHERE (c.club_id = club_category.club_id)))",
+      "with_check": null
+    },
+    {
+      "schemaname": "public",
+      "tablename": "club_link",
+      "policyname": "Visible club links",
+      "roles": "{anon,authenticated}",
+      "cmd": "SELECT",
+      "qual": "(EXISTS ( SELECT 1\n   FROM club c\n  WHERE (c.club_id = club_link.club_id)))",
+      "with_check": null
+    },
+    {
+      "schemaname": "public",
+      "tablename": "club_manager",
+      "policyname": "Managers can read their club assignments",
+      "roles": "{authenticated}",
+      "cmd": "SELECT",
+      "qual": "(EXISTS ( SELECT 1\n   FROM manager\n  WHERE ((manager.manager_id = club_manager.manager_id) AND (manager.auth_user_id = auth.uid()))))",
+      "with_check": null
+    },
+    {
+      "schemaname": "public",
+      "tablename": "location",
+      "policyname": "Visible meeting locations",
+      "roles": "{anon,authenticated}",
+      "cmd": "SELECT",
+      "qual": "(EXISTS ( SELECT 1\n   FROM meeting m\n  WHERE (m.location_id = location.location_id)))",
+      "with_check": null
+    },
+    {
+      "schemaname": "public",
+      "tablename": "manager",
+      "policyname": "Managers can read their own account",
+      "roles": "{authenticated}",
+      "cmd": "SELECT",
+      "qual": "(auth.uid() = auth_user_id)",
+      "with_check": null
+    },
+    {
+      "schemaname": "public",
+      "tablename": "meeting",
+      "policyname": "Visible club meetings",
+      "roles": "{anon,authenticated}",
+      "cmd": "SELECT",
+      "qual": "(EXISTS ( SELECT 1\n   FROM club c\n  WHERE (c.club_id = meeting.club_id)))",
+      "with_check": null
+    },
+    {
+      "schemaname": "public",
+      "tablename": "university",
+      "policyname": "Universities are publicly readable",
+      "roles": "{public}",
+      "cmd": "SELECT",
+      "qual": "true",
+      "with_check": null
+    }
+  ],
+  "routines": [
+    {
+      "schema": "public",
+      "name": "citext",
+      "security_definer": false
+    },
+    {
+      "schema": "public",
+      "name": "citext",
+      "security_definer": false
+    },
+    {
+      "schema": "public",
+      "name": "citext",
+      "security_definer": false
+    },
+    {
+      "schema": "public",
+      "name": "citext_cmp",
+      "security_definer": false
+    },
+    {
+      "schema": "public",
+      "name": "citext_eq",
+      "security_definer": false
+    },
+    {
+      "schema": "public",
+      "name": "citext_ge",
+      "security_definer": false
+    },
+    {
+      "schema": "public",
+      "name": "citext_gt",
+      "security_definer": false
+    },
+    {
+      "schema": "public",
+      "name": "citext_hash",
+      "security_definer": false
+    },
+    {
+      "schema": "public",
+      "name": "citext_hash_extended",
+      "security_definer": false
+    },
+    {
+      "schema": "public",
+      "name": "citext_larger",
+      "security_definer": false
+    },
+    {
+      "schema": "public",
+      "name": "citext_le",
+      "security_definer": false
+    },
+    {
+      "schema": "public",
+      "name": "citext_lt",
+      "security_definer": false
+    },
+    {
+      "schema": "public",
+      "name": "citext_ne",
+      "security_definer": false
+    },
+    {
+      "schema": "public",
+      "name": "citext_pattern_cmp",
+      "security_definer": false
+    },
+    {
+      "schema": "public",
+      "name": "citext_pattern_ge",
+      "security_definer": false
+    },
+    {
+      "schema": "public",
+      "name": "citext_pattern_gt",
+      "security_definer": false
+    },
+    {
+      "schema": "public",
+      "name": "citext_pattern_le",
+      "security_definer": false
+    },
+    {
+      "schema": "public",
+      "name": "citext_pattern_lt",
+      "security_definer": false
+    },
+    {
+      "schema": "public",
+      "name": "citext_smaller",
+      "security_definer": false
+    },
+    {
+      "schema": "public",
+      "name": "citextin",
+      "security_definer": false
+    },
+    {
+      "schema": "public",
+      "name": "citextout",
+      "security_definer": false
+    },
+    {
+      "schema": "public",
+      "name": "citextrecv",
+      "security_definer": false
+    },
+    {
+      "schema": "public",
+      "name": "citextsend",
+      "security_definer": false
+    },
+    {
+      "schema": "public",
+      "name": "club_document",
+      "security_definer": false
+    },
+    {
+      "schema": "public",
+      "name": "delete_club",
+      "security_definer": true
+    },
+    {
+      "schema": "public",
+      "name": "find_universities",
+      "security_definer": false
+    },
+    {
+      "schema": "public",
+      "name": "max",
+      "security_definer": false
+    },
+    {
+      "schema": "public",
+      "name": "min",
+      "security_definer": false
+    },
+    {
+      "schema": "public",
+      "name": "normalize_tag_name",
+      "security_definer": false
+    },
+    {
+      "schema": "public",
+      "name": "regexp_match",
+      "security_definer": false
+    },
+    {
+      "schema": "public",
+      "name": "regexp_match",
+      "security_definer": false
+    },
+    {
+      "schema": "public",
+      "name": "regexp_matches",
+      "security_definer": false
+    },
+    {
+      "schema": "public",
+      "name": "regexp_matches",
+      "security_definer": false
+    },
+    {
+      "schema": "public",
+      "name": "regexp_replace",
+      "security_definer": false
+    },
+    {
+      "schema": "public",
+      "name": "regexp_replace",
+      "security_definer": false
+    },
+    {
+      "schema": "public",
+      "name": "regexp_split_to_array",
+      "security_definer": false
+    },
+    {
+      "schema": "public",
+      "name": "regexp_split_to_array",
+      "security_definer": false
+    },
+    {
+      "schema": "public",
+      "name": "regexp_split_to_table",
+      "security_definer": false
+    },
+    {
+      "schema": "public",
+      "name": "regexp_split_to_table",
+      "security_definer": false
+    },
+    {
+      "schema": "public",
+      "name": "replace",
+      "security_definer": false
+    },
+    {
+      "schema": "public",
+      "name": "rls_auto_enable",
+      "security_definer": true
+    },
+    {
+      "schema": "public",
+      "name": "save_club",
+      "security_definer": true
+    },
+    {
+      "schema": "public",
+      "name": "search_clubs",
+      "security_definer": false
+    },
+    {
+      "schema": "public",
+      "name": "search_tags",
+      "security_definer": true
+    },
+    {
+      "schema": "public",
+      "name": "set_club_logo",
+      "security_definer": true
+    },
+    {
+      "schema": "public",
+      "name": "split_part",
+      "security_definer": false
+    },
+    {
+      "schema": "public",
+      "name": "strpos",
+      "security_definer": false
+    },
+    {
+      "schema": "public",
+      "name": "tag_catalog",
+      "security_definer": true
+    },
+    {
+      "schema": "public",
+      "name": "texticlike",
+      "security_definer": false
+    },
+    {
+      "schema": "public",
+      "name": "texticlike",
+      "security_definer": false
+    },
+    {
+      "schema": "public",
+      "name": "texticnlike",
+      "security_definer": false
+    },
+    {
+      "schema": "public",
+      "name": "texticnlike",
+      "security_definer": false
+    },
+    {
+      "schema": "public",
+      "name": "texticregexeq",
+      "security_definer": false
+    },
+    {
+      "schema": "public",
+      "name": "texticregexeq",
+      "security_definer": false
+    },
+    {
+      "schema": "public",
+      "name": "texticregexne",
+      "security_definer": false
+    },
+    {
+      "schema": "public",
+      "name": "texticregexne",
+      "security_definer": false
+    },
+    {
+      "schema": "public",
+      "name": "translate",
+      "security_definer": false
+    }
+  ],
+  "grants": [],
+  "constraints": [
+    {
+      "conname": "category_canonical_category_id_fkey",
+      "schema": "public",
+      "table_name": "category",
+      "definition": "FOREIGN KEY (canonical_category_id) REFERENCES category(category_id) ON DELETE RESTRICT"
+    },
+    {
+      "conname": "category_pkey",
+      "schema": "public",
+      "table_name": "category",
+      "definition": "PRIMARY KEY (category_id)"
+    },
+    {
+      "conname": "category_tag_origin_check",
+      "schema": "public",
+      "table_name": "category",
+      "definition": "CHECK ((tag_origin = ANY (ARRAY['official'::text, 'custom'::text, 'legacy'::text])))"
+    },
+    {
+      "conname": "category_tag_status_check",
+      "schema": "public",
+      "table_name": "category",
+      "definition": "CHECK ((tag_status = ANY (ARRAY['active'::text, 'deprecated'::text])))"
+    },
+    {
+      "conname": "category_type_id_category_name_key",
+      "schema": "public",
+      "table_name": "category",
+      "definition": "UNIQUE (type_id, category_name)"
+    },
+    {
+      "conname": "category_type_id_fkey",
+      "schema": "public",
+      "table_name": "category",
+      "definition": "FOREIGN KEY (type_id) REFERENCES category_type(type_id) ON DELETE RESTRICT"
+    },
+    {
+      "conname": "custom_tag_origin",
+      "schema": "public",
+      "table_name": "category",
+      "definition": "CHECK (((tag_origin <> 'custom'::text) OR ((origin_club_id IS NOT NULL) AND (origin_club_id > 0))))"
+    },
+    {
+      "conname": "category_type_pkey",
+      "schema": "public",
+      "table_name": "category_type",
+      "definition": "PRIMARY KEY (type_id)"
+    },
+    {
+      "conname": "category_type_type_name_key",
+      "schema": "public",
+      "table_name": "category_type",
+      "definition": "UNIQUE (type_name)"
+    },
+    {
+      "conname": "club_description_length",
+      "schema": "public",
+      "table_name": "club",
+      "definition": "CHECK ((length(description) <= 5000))"
+    },
+    {
+      "conname": "club_name_length",
+      "schema": "public",
+      "table_name": "club",
+      "definition": "CHECK (((length(TRIM(BOTH FROM name)) >= 1) AND (length(TRIM(BOTH FROM name)) <= 120)))"
+    },
+    {
+      "conname": "club_pkey",
+      "schema": "public",
+      "table_name": "club",
+      "definition": "PRIMARY KEY (club_id)"
+    },
+    {
+      "conname": "club_status_check",
+      "schema": "public",
+      "table_name": "club",
+      "definition": "CHECK ((status = ANY (ARRAY['active'::text, 'inactive'::text, 'pending'::text])))"
+    },
+    {
+      "conname": "club_university_id_fkey",
+      "schema": "public",
+      "table_name": "club",
+      "definition": "FOREIGN KEY (university_id) REFERENCES university(university_id) ON DELETE CASCADE"
+    },
+    {
+      "conname": "club_university_id_name_key",
+      "schema": "public",
+      "table_name": "club",
+      "definition": "UNIQUE (university_id, name)"
+    },
+    {
+      "conname": "published_club_tags",
+      "schema": "public",
+      "table_name": "club",
+      "definition": "TRIGGER DEFERRABLE INITIALLY DEFERRED"
+    },
+    {
+      "conname": "club_category_category_id_fkey",
+      "schema": "public",
+      "table_name": "club_category",
+      "definition": "FOREIGN KEY (category_id) REFERENCES category(category_id) ON DELETE CASCADE"
+    },
+    {
+      "conname": "club_category_club_id_fkey",
+      "schema": "public",
+      "table_name": "club_category",
+      "definition": "FOREIGN KEY (club_id) REFERENCES club(club_id) ON DELETE CASCADE"
+    },
+    {
+      "conname": "club_category_pkey",
+      "schema": "public",
+      "table_name": "club_category",
+      "definition": "PRIMARY KEY (club_id, category_id)"
+    },
+    {
+      "conname": "club_tag_limits",
+      "schema": "public",
+      "table_name": "club_category",
+      "definition": "TRIGGER DEFERRABLE INITIALLY DEFERRED"
+    },
+    {
+      "conname": "club_link_club_id_fkey",
+      "schema": "public",
+      "table_name": "club_link",
+      "definition": "FOREIGN KEY (club_id) REFERENCES club(club_id) ON DELETE CASCADE"
+    },
+    {
+      "conname": "club_link_label_length",
+      "schema": "public",
+      "table_name": "club_link",
+      "definition": "CHECK (((length(TRIM(BOTH FROM link_type)) >= 1) AND (length(TRIM(BOTH FROM link_type)) <= 60)))"
+    },
+    {
+      "conname": "club_link_pkey",
+      "schema": "public",
+      "table_name": "club_link",
+      "definition": "PRIMARY KEY (link_id)"
+    },
+    {
+      "conname": "club_link_safe_url",
+      "schema": "public",
+      "table_name": "club_link",
+      "definition": "CHECK (((url ~* '^https?://[^[:space:]]+$'::text) AND (length(url) <= 2000)))"
+    },
+    {
+      "conname": "club_manager_club_id_fkey",
+      "schema": "public",
+      "table_name": "club_manager",
+      "definition": "FOREIGN KEY (club_id) REFERENCES club(club_id) ON DELETE CASCADE"
+    },
+    {
+      "conname": "club_manager_manager_id_fkey",
+      "schema": "public",
+      "table_name": "club_manager",
+      "definition": "FOREIGN KEY (manager_id) REFERENCES manager(manager_id) ON DELETE CASCADE"
+    },
+    {
+      "conname": "club_manager_pkey",
+      "schema": "public",
+      "table_name": "club_manager",
+      "definition": "PRIMARY KEY (manager_id, club_id)"
+    },
+    {
+      "conname": "club_manager_role",
+      "schema": "public",
+      "table_name": "club_manager",
+      "definition": "CHECK ((role = ANY (ARRAY['owner'::text, 'editor'::text])))"
+    },
+    {
+      "conname": "location_pkey",
+      "schema": "public",
+      "table_name": "location",
+      "definition": "PRIMARY KEY (location_id)"
+    },
+    {
+      "conname": "location_university_id_building_room_key",
+      "schema": "public",
+      "table_name": "location",
+      "definition": "UNIQUE (university_id, building, room)"
+    },
+    {
+      "conname": "location_university_id_fkey",
+      "schema": "public",
+      "table_name": "location",
+      "definition": "FOREIGN KEY (university_id) REFERENCES university(university_id) ON DELETE CASCADE"
+    },
+    {
+      "conname": "manager_auth_user_id_fkey",
+      "schema": "public",
+      "table_name": "manager",
+      "definition": "FOREIGN KEY (auth_user_id) REFERENCES auth.users(id) ON DELETE CASCADE"
+    },
+    {
+      "conname": "manager_auth_user_id_key",
+      "schema": "public",
+      "table_name": "manager",
+      "definition": "UNIQUE (auth_user_id)"
+    },
+    {
+      "conname": "manager_email_key",
+      "schema": "public",
+      "table_name": "manager",
+      "definition": "UNIQUE (email)"
+    },
+    {
+      "conname": "manager_pkey",
+      "schema": "public",
+      "table_name": "manager",
+      "definition": "PRIMARY KEY (manager_id)"
+    },
+    {
+      "conname": "meeting_check",
+      "schema": "public",
+      "table_name": "meeting",
+      "definition": "CHECK (((end_time IS NULL) OR (end_time > start_time)))"
+    },
+    {
+      "conname": "meeting_club_id_fkey",
+      "schema": "public",
+      "table_name": "meeting",
+      "definition": "FOREIGN KEY (club_id) REFERENCES club(club_id) ON DELETE CASCADE"
+    },
+    {
+      "conname": "meeting_day_of_week_check",
+      "schema": "public",
+      "table_name": "meeting",
+      "definition": "CHECK (((day_of_week >= 0) AND (day_of_week <= 6)))"
+    },
+    {
+      "conname": "meeting_location_id_fkey",
+      "schema": "public",
+      "table_name": "meeting",
+      "definition": "FOREIGN KEY (location_id) REFERENCES location(location_id) ON DELETE SET NULL"
+    },
+    {
+      "conname": "meeting_pkey",
+      "schema": "public",
+      "table_name": "meeting",
+      "definition": "PRIMARY KEY (meeting_id)"
+    },
+    {
+      "conname": "university_domain_key",
+      "schema": "public",
+      "table_name": "university",
+      "definition": "UNIQUE (domain)"
+    },
+    {
+      "conname": "university_name_key",
+      "schema": "public",
+      "table_name": "university",
+      "definition": "UNIQUE (name)"
+    },
+    {
+      "conname": "university_pkey",
+      "schema": "public",
+      "table_name": "university",
+      "definition": "PRIMARY KEY (university_id)"
+    }
+  ],
+  "function_privileges": [
+    {
+      "name": "check_club_tags",
+      "security_definer": true,
+      "config": [
+        "search_path=\"\""
+      ],
+      "grants": "{postgres=X/postgres}"
+    },
+    {
+      "name": "enforce_club_tags",
+      "security_definer": true,
+      "config": [
+        "search_path=\"\""
+      ],
+      "grants": "{postgres=X/postgres}"
+    },
+    {
+      "name": "enforce_meeting_campus",
+      "security_definer": false,
+      "config": [
+        "search_path=\"\""
+      ],
+      "grants": "{postgres=X/postgres}"
+    },
+    {
+      "name": "save_club_base",
+      "security_definer": true,
+      "config": [
+        "search_path=\"\""
+      ],
+      "grants": "{postgres=X/postgres}"
+    },
+    {
+      "name": "stamp_club",
+      "security_definer": false,
+      "config": [
+        "search_path=\"\""
+      ],
+      "grants": "{postgres=X/postgres}"
+    },
+    {
+      "name": "validate_custom_tag",
+      "security_definer": false,
+      "config": [
+        "search_path=\"\""
+      ],
+      "grants": "{postgres=X/postgres}"
+    },
+    {
+      "name": "citext",
+      "security_definer": false,
+      "config": null,
+      "grants": "{=X/supabase_admin,supabase_admin=X/supabase_admin,postgres=X/supabase_admin,anon=X/supabase_admin,authenticated=X/supabase_admin,service_role=X/supabase_admin}"
+    },
+    {
+      "name": "citext",
+      "security_definer": false,
+      "config": null,
+      "grants": "{=X/supabase_admin,supabase_admin=X/supabase_admin,postgres=X/supabase_admin,anon=X/supabase_admin,authenticated=X/supabase_admin,service_role=X/supabase_admin}"
+    },
+    {
+      "name": "citext",
+      "security_definer": false,
+      "config": null,
+      "grants": "{=X/supabase_admin,supabase_admin=X/supabase_admin,postgres=X/supabase_admin,anon=X/supabase_admin,authenticated=X/supabase_admin,service_role=X/supabase_admin}"
+    },
+    {
+      "name": "citext_cmp",
+      "security_definer": false,
+      "config": null,
+      "grants": "{=X/supabase_admin,supabase_admin=X/supabase_admin,postgres=X/supabase_admin,anon=X/supabase_admin,authenticated=X/supabase_admin,service_role=X/supabase_admin}"
+    },
+    {
+      "name": "citext_eq",
+      "security_definer": false,
+      "config": null,
+      "grants": "{=X/supabase_admin,supabase_admin=X/supabase_admin,postgres=X/supabase_admin,anon=X/supabase_admin,authenticated=X/supabase_admin,service_role=X/supabase_admin}"
+    },
+    {
+      "name": "citext_ge",
+      "security_definer": false,
+      "config": null,
+      "grants": "{=X/supabase_admin,supabase_admin=X/supabase_admin,postgres=X/supabase_admin,anon=X/supabase_admin,authenticated=X/supabase_admin,service_role=X/supabase_admin}"
+    },
+    {
+      "name": "citext_gt",
+      "security_definer": false,
+      "config": null,
+      "grants": "{=X/supabase_admin,supabase_admin=X/supabase_admin,postgres=X/supabase_admin,anon=X/supabase_admin,authenticated=X/supabase_admin,service_role=X/supabase_admin}"
+    },
+    {
+      "name": "citext_hash",
+      "security_definer": false,
+      "config": null,
+      "grants": "{=X/supabase_admin,supabase_admin=X/supabase_admin,postgres=X/supabase_admin,anon=X/supabase_admin,authenticated=X/supabase_admin,service_role=X/supabase_admin}"
+    },
+    {
+      "name": "citext_hash_extended",
+      "security_definer": false,
+      "config": null,
+      "grants": "{=X/supabase_admin,supabase_admin=X/supabase_admin,postgres=X/supabase_admin,anon=X/supabase_admin,authenticated=X/supabase_admin,service_role=X/supabase_admin}"
+    },
+    {
+      "name": "citext_larger",
+      "security_definer": false,
+      "config": null,
+      "grants": "{=X/supabase_admin,supabase_admin=X/supabase_admin,postgres=X/supabase_admin,anon=X/supabase_admin,authenticated=X/supabase_admin,service_role=X/supabase_admin}"
+    },
+    {
+      "name": "citext_le",
+      "security_definer": false,
+      "config": null,
+      "grants": "{=X/supabase_admin,supabase_admin=X/supabase_admin,postgres=X/supabase_admin,anon=X/supabase_admin,authenticated=X/supabase_admin,service_role=X/supabase_admin}"
+    },
+    {
+      "name": "citext_lt",
+      "security_definer": false,
+      "config": null,
+      "grants": "{=X/supabase_admin,supabase_admin=X/supabase_admin,postgres=X/supabase_admin,anon=X/supabase_admin,authenticated=X/supabase_admin,service_role=X/supabase_admin}"
+    },
+    {
+      "name": "citext_ne",
+      "security_definer": false,
+      "config": null,
+      "grants": "{=X/supabase_admin,supabase_admin=X/supabase_admin,postgres=X/supabase_admin,anon=X/supabase_admin,authenticated=X/supabase_admin,service_role=X/supabase_admin}"
+    },
+    {
+      "name": "citext_pattern_cmp",
+      "security_definer": false,
+      "config": null,
+      "grants": "{=X/supabase_admin,supabase_admin=X/supabase_admin,postgres=X/supabase_admin,anon=X/supabase_admin,authenticated=X/supabase_admin,service_role=X/supabase_admin}"
+    },
+    {
+      "name": "citext_pattern_ge",
+      "security_definer": false,
+      "config": null,
+      "grants": "{=X/supabase_admin,supabase_admin=X/supabase_admin,postgres=X/supabase_admin,anon=X/supabase_admin,authenticated=X/supabase_admin,service_role=X/supabase_admin}"
+    },
+    {
+      "name": "citext_pattern_gt",
+      "security_definer": false,
+      "config": null,
+      "grants": "{=X/supabase_admin,supabase_admin=X/supabase_admin,postgres=X/supabase_admin,anon=X/supabase_admin,authenticated=X/supabase_admin,service_role=X/supabase_admin}"
+    },
+    {
+      "name": "citext_pattern_le",
+      "security_definer": false,
+      "config": null,
+      "grants": "{=X/supabase_admin,supabase_admin=X/supabase_admin,postgres=X/supabase_admin,anon=X/supabase_admin,authenticated=X/supabase_admin,service_role=X/supabase_admin}"
+    },
+    {
+      "name": "citext_pattern_lt",
+      "security_definer": false,
+      "config": null,
+      "grants": "{=X/supabase_admin,supabase_admin=X/supabase_admin,postgres=X/supabase_admin,anon=X/supabase_admin,authenticated=X/supabase_admin,service_role=X/supabase_admin}"
+    },
+    {
+      "name": "citext_smaller",
+      "security_definer": false,
+      "config": null,
+      "grants": "{=X/supabase_admin,supabase_admin=X/supabase_admin,postgres=X/supabase_admin,anon=X/supabase_admin,authenticated=X/supabase_admin,service_role=X/supabase_admin}"
+    },
+    {
+      "name": "citextin",
+      "security_definer": false,
+      "config": null,
+      "grants": "{=X/supabase_admin,supabase_admin=X/supabase_admin,postgres=X/supabase_admin,anon=X/supabase_admin,authenticated=X/supabase_admin,service_role=X/supabase_admin}"
+    },
+    {
+      "name": "citextout",
+      "security_definer": false,
+      "config": null,
+      "grants": "{=X/supabase_admin,supabase_admin=X/supabase_admin,postgres=X/supabase_admin,anon=X/supabase_admin,authenticated=X/supabase_admin,service_role=X/supabase_admin}"
+    },
+    {
+      "name": "citextrecv",
+      "security_definer": false,
+      "config": null,
+      "grants": "{=X/supabase_admin,supabase_admin=X/supabase_admin,postgres=X/supabase_admin,anon=X/supabase_admin,authenticated=X/supabase_admin,service_role=X/supabase_admin}"
+    },
+    {
+      "name": "citextsend",
+      "security_definer": false,
+      "config": null,
+      "grants": "{=X/supabase_admin,supabase_admin=X/supabase_admin,postgres=X/supabase_admin,anon=X/supabase_admin,authenticated=X/supabase_admin,service_role=X/supabase_admin}"
+    },
+    {
+      "name": "club_document",
+      "security_definer": false,
+      "config": [
+        "search_path=\"\""
+      ],
+      "grants": "{postgres=X/postgres,anon=X/postgres,authenticated=X/postgres}"
+    },
+    {
+      "name": "delete_club",
+      "security_definer": true,
+      "config": [
+        "search_path=\"\""
+      ],
+      "grants": "{postgres=X/postgres,authenticated=X/postgres}"
+    },
+    {
+      "name": "find_universities",
+      "security_definer": false,
+      "config": [
+        "search_path=\"\""
+      ],
+      "grants": "{postgres=X/postgres,anon=X/postgres,authenticated=X/postgres}"
+    },
+    {
+      "name": "max",
+      "security_definer": false,
+      "config": null,
+      "grants": "{=X/supabase_admin,supabase_admin=X/supabase_admin,postgres=X/supabase_admin,anon=X/supabase_admin,authenticated=X/supabase_admin,service_role=X/supabase_admin}"
+    },
+    {
+      "name": "min",
+      "security_definer": false,
+      "config": null,
+      "grants": "{=X/supabase_admin,supabase_admin=X/supabase_admin,postgres=X/supabase_admin,anon=X/supabase_admin,authenticated=X/supabase_admin,service_role=X/supabase_admin}"
+    },
+    {
+      "name": "normalize_tag_name",
+      "security_definer": false,
+      "config": [
+        "search_path=\"\""
+      ],
+      "grants": "{postgres=X/postgres,anon=X/postgres,authenticated=X/postgres}"
+    },
+    {
+      "name": "regexp_match",
+      "security_definer": false,
+      "config": null,
+      "grants": "{=X/supabase_admin,supabase_admin=X/supabase_admin,postgres=X/supabase_admin,anon=X/supabase_admin,authenticated=X/supabase_admin,service_role=X/supabase_admin}"
+    },
+    {
+      "name": "regexp_match",
+      "security_definer": false,
+      "config": null,
+      "grants": "{=X/supabase_admin,supabase_admin=X/supabase_admin,postgres=X/supabase_admin,anon=X/supabase_admin,authenticated=X/supabase_admin,service_role=X/supabase_admin}"
+    },
+    {
+      "name": "regexp_matches",
+      "security_definer": false,
+      "config": null,
+      "grants": "{=X/supabase_admin,supabase_admin=X/supabase_admin,postgres=X/supabase_admin,anon=X/supabase_admin,authenticated=X/supabase_admin,service_role=X/supabase_admin}"
+    },
+    {
+      "name": "regexp_matches",
+      "security_definer": false,
+      "config": null,
+      "grants": "{=X/supabase_admin,supabase_admin=X/supabase_admin,postgres=X/supabase_admin,anon=X/supabase_admin,authenticated=X/supabase_admin,service_role=X/supabase_admin}"
+    },
+    {
+      "name": "regexp_replace",
+      "security_definer": false,
+      "config": null,
+      "grants": "{=X/supabase_admin,supabase_admin=X/supabase_admin,postgres=X/supabase_admin,anon=X/supabase_admin,authenticated=X/supabase_admin,service_role=X/supabase_admin}"
+    },
+    {
+      "name": "regexp_replace",
+      "security_definer": false,
+      "config": null,
+      "grants": "{=X/supabase_admin,supabase_admin=X/supabase_admin,postgres=X/supabase_admin,anon=X/supabase_admin,authenticated=X/supabase_admin,service_role=X/supabase_admin}"
+    },
+    {
+      "name": "regexp_split_to_array",
+      "security_definer": false,
+      "config": null,
+      "grants": "{=X/supabase_admin,supabase_admin=X/supabase_admin,postgres=X/supabase_admin,anon=X/supabase_admin,authenticated=X/supabase_admin,service_role=X/supabase_admin}"
+    },
+    {
+      "name": "regexp_split_to_array",
+      "security_definer": false,
+      "config": null,
+      "grants": "{=X/supabase_admin,supabase_admin=X/supabase_admin,postgres=X/supabase_admin,anon=X/supabase_admin,authenticated=X/supabase_admin,service_role=X/supabase_admin}"
+    },
+    {
+      "name": "regexp_split_to_table",
+      "security_definer": false,
+      "config": null,
+      "grants": "{=X/supabase_admin,supabase_admin=X/supabase_admin,postgres=X/supabase_admin,anon=X/supabase_admin,authenticated=X/supabase_admin,service_role=X/supabase_admin}"
+    },
+    {
+      "name": "regexp_split_to_table",
+      "security_definer": false,
+      "config": null,
+      "grants": "{=X/supabase_admin,supabase_admin=X/supabase_admin,postgres=X/supabase_admin,anon=X/supabase_admin,authenticated=X/supabase_admin,service_role=X/supabase_admin}"
+    },
+    {
+      "name": "replace",
+      "security_definer": false,
+      "config": null,
+      "grants": "{=X/supabase_admin,supabase_admin=X/supabase_admin,postgres=X/supabase_admin,anon=X/supabase_admin,authenticated=X/supabase_admin,service_role=X/supabase_admin}"
+    },
+    {
+      "name": "rls_auto_enable",
+      "security_definer": true,
+      "config": [
+        "search_path=pg_catalog"
+      ],
+      "grants": null
+    },
+    {
+      "name": "save_club",
+      "security_definer": true,
+      "config": [
+        "search_path=\"\""
+      ],
+      "grants": "{postgres=X/postgres,authenticated=X/postgres}"
+    },
+    {
+      "name": "search_clubs",
+      "security_definer": false,
+      "config": [
+        "search_path=\"\""
+      ],
+      "grants": "{postgres=X/postgres,anon=X/postgres,authenticated=X/postgres}"
+    },
+    {
+      "name": "search_tags",
+      "security_definer": true,
+      "config": [
+        "search_path=\"\""
+      ],
+      "grants": "{postgres=X/postgres,anon=X/postgres,authenticated=X/postgres}"
+    },
+    {
+      "name": "set_club_logo",
+      "security_definer": true,
+      "config": [
+        "search_path=\"\""
+      ],
+      "grants": "{postgres=X/postgres,authenticated=X/postgres}"
+    },
+    {
+      "name": "split_part",
+      "security_definer": false,
+      "config": null,
+      "grants": "{=X/supabase_admin,supabase_admin=X/supabase_admin,postgres=X/supabase_admin,anon=X/supabase_admin,authenticated=X/supabase_admin,service_role=X/supabase_admin}"
+    },
+    {
+      "name": "strpos",
+      "security_definer": false,
+      "config": null,
+      "grants": "{=X/supabase_admin,supabase_admin=X/supabase_admin,postgres=X/supabase_admin,anon=X/supabase_admin,authenticated=X/supabase_admin,service_role=X/supabase_admin}"
+    },
+    {
+      "name": "tag_catalog",
+      "security_definer": true,
+      "config": [
+        "search_path=\"\""
+      ],
+      "grants": "{postgres=X/postgres,anon=X/postgres,authenticated=X/postgres}"
+    },
+    {
+      "name": "texticlike",
+      "security_definer": false,
+      "config": null,
+      "grants": "{=X/supabase_admin,supabase_admin=X/supabase_admin,postgres=X/supabase_admin,anon=X/supabase_admin,authenticated=X/supabase_admin,service_role=X/supabase_admin}"
+    },
+    {
+      "name": "texticlike",
+      "security_definer": false,
+      "config": null,
+      "grants": "{=X/supabase_admin,supabase_admin=X/supabase_admin,postgres=X/supabase_admin,anon=X/supabase_admin,authenticated=X/supabase_admin,service_role=X/supabase_admin}"
+    },
+    {
+      "name": "texticnlike",
+      "security_definer": false,
+      "config": null,
+      "grants": "{=X/supabase_admin,supabase_admin=X/supabase_admin,postgres=X/supabase_admin,anon=X/supabase_admin,authenticated=X/supabase_admin,service_role=X/supabase_admin}"
+    },
+    {
+      "name": "texticnlike",
+      "security_definer": false,
+      "config": null,
+      "grants": "{=X/supabase_admin,supabase_admin=X/supabase_admin,postgres=X/supabase_admin,anon=X/supabase_admin,authenticated=X/supabase_admin,service_role=X/supabase_admin}"
+    },
+    {
+      "name": "texticregexeq",
+      "security_definer": false,
+      "config": null,
+      "grants": "{=X/supabase_admin,supabase_admin=X/supabase_admin,postgres=X/supabase_admin,anon=X/supabase_admin,authenticated=X/supabase_admin,service_role=X/supabase_admin}"
+    },
+    {
+      "name": "texticregexeq",
+      "security_definer": false,
+      "config": null,
+      "grants": "{=X/supabase_admin,supabase_admin=X/supabase_admin,postgres=X/supabase_admin,anon=X/supabase_admin,authenticated=X/supabase_admin,service_role=X/supabase_admin}"
+    },
+    {
+      "name": "texticregexne",
+      "security_definer": false,
+      "config": null,
+      "grants": "{=X/supabase_admin,supabase_admin=X/supabase_admin,postgres=X/supabase_admin,anon=X/supabase_admin,authenticated=X/supabase_admin,service_role=X/supabase_admin}"
+    },
+    {
+      "name": "texticregexne",
+      "security_definer": false,
+      "config": null,
+      "grants": "{=X/supabase_admin,supabase_admin=X/supabase_admin,postgres=X/supabase_admin,anon=X/supabase_admin,authenticated=X/supabase_admin,service_role=X/supabase_admin}"
+    },
+    {
+      "name": "translate",
+      "security_definer": false,
+      "config": null,
+      "grants": "{=X/supabase_admin,supabase_admin=X/supabase_admin,postgres=X/supabase_admin,anon=X/supabase_admin,authenticated=X/supabase_admin,service_role=X/supabase_admin}"
+    }
+  ],
+  "migration_relation": [
+    {
+      "migration_table": "supabase_migrations.schema_migrations"
+    }
+  ],
+  "capabilities": [
+    {
+      "postgres_version": "PostgreSQL 17.12 on aarch64-unknown-linux-gnu, compiled by gcc (GCC) 15.2.0, 64-bit",
+      "inspection_role": "supabase_read_only_user",
+      "citext_available": true,
+      "auth_users_exists": true
+    }
+  ],
+  "migrations": [
+    {
+      "version": "0001",
+      "name": "initial_schema"
+    },
+    {
+      "version": "0002",
+      "name": "catalog_and_manager_security"
+    },
+    {
+      "version": "0003",
+      "name": "reference_data"
+    },
+    {
+      "version": "0004",
+      "name": "club_logos"
+    },
+    {
+      "version": "0005",
+      "name": "searchable_tags"
+    }
+  ]
+}

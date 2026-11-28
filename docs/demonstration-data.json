@@ -1,0 +1,13 @@
+{
+  "project": "yftlnxqiqthfzeawxvzb",
+  "clubId": 3,
+  "ownerId": "942c1d82-5dce-4994-83aa-debdc2c22ba8",
+  "run": "e182d57f-8395-4144-bfdd-474051979838",
+  "clearlyLabeled": true,
+  "verifiedRealOrganization": false,
+  "locationIds": [
+    7
+  ],
+  "reason": "Public catalog was empty; user authorized demonstration data.",
+  "cleanup": "Use the marked demo owner through an authorized disposable-data cleanup; do not remove ordinary clubs."
+}

@@ -8,7 +8,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en">
+    <html lang="en" data-scroll-behavior="smooth">
       {/* Browser extensions such as Grammarly add attributes to body before hydration. */}
       <body suppressHydrationWarning>{children}</body>
     </html>

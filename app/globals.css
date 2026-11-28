@@ -329,3 +329,76 @@ footer { display: flex; align-items: center; justify-content: space-between; gap
   .catalog-results-header { flex-direction: column; gap: 12px; }
   .catalog-days { grid-template-columns: repeat(4, 1fr); }
 }
+
+/* Application surfaces inherit the approved Huddle palette, spacing, and cards. */
+.notice { padding: 16px 20px; border: 1px solid var(--border); border-radius: 14px; background: rgba(200, 241, 105, .22); line-height: 1.7; }
+.result-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; margin: 20px 0; }
+.result-card { display: flex; flex-direction: column; align-items: flex-start; gap: 15px; padding: 28px; border: 1px solid var(--border); border-radius: 22px; background: var(--white); overflow-wrap: anywhere; }
+.result-card h3, .result-card h2 { margin: 0; font-size: 23px; line-height: 1.2; letter-spacing: -.5px; }
+.result-card p { margin: 0; color: var(--navy-soft); font-size: 14px; line-height: 1.8; }
+.result-card > .catalog-text-button { margin-top: auto; }
+.result-card h3 a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.result-icon { display: grid; width: 52px; height: 52px; place-items: center; border-radius: 15px; background: var(--green); font-size: 25px; font-weight: 800; }
+.result-card:nth-child(2n) .result-icon { background: var(--blue); }
+.pagination { display: flex; flex-wrap: wrap; gap: 20px; align-items: center; justify-content: center; margin: 32px 0; }
+.club-profile { max-width: 1000px; }
+.club-profile h1, .manager-workspace h1 { max-width: 950px; margin: 24px 0; font-size: clamp(36px, 6vw, 70px); line-height: 1.06; letter-spacing: -2.5px; overflow-wrap: anywhere; }
+.club-profile h2, .manager-workspace h2 { font-size: 26px; line-height: 1.2; letter-spacing: -.7px; }
+.profile-description { white-space: pre-wrap; margin: 32px 0; color: var(--navy-soft); font-size: 18px; line-height: 1.8; overflow-wrap: anywhere; }
+.meeting-list { display: grid; gap: 24px; padding: 0; list-style: none; }
+.manager-workspace { max-width: 1000px; }
+.manager-workspace .about-card { margin: 24px 0; }
+.manager-workspace > p, .login-panel > p { color: var(--navy-soft); line-height: 1.8; }
+.login-panel { max-width: 650px; margin: auto; }
+.editor-fields { display: grid; min-width: 0; gap: 24px; margin: 0; padding: 0; border: 0; }
+.editor-fields > legend { margin-bottom: 15px; font-weight: 800; }
+.editor-fields h2 { margin: 0; }
+textarea.text-input { height: auto; min-height: 160px; padding-top: 16px; resize: vertical; line-height: 1.7; }
+select.text-input { font: inherit; }
+.editor-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.editor-checkbox { display: inline-flex; align-items: center; gap: 9px; padding: 9px 12px; border: 1px solid var(--border); border-radius: 12px; background: var(--cream); font-size: 13px; }
+.editor-checkbox input { accent-color: var(--navy); }
+.workspace-header { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+.manager-workspace :is(input, select, textarea, button, a):focus-visible, .club-profile a:focus-visible { outline: 3px solid var(--navy); outline-offset: 4px; }
+.manager-workspace :is(button, input, select):disabled { opacity: .5; cursor: not-allowed; }
+.delete-panel summary { cursor: pointer; font-weight: 800; }
+@media (max-width: 620px) {
+  .result-grid, .editor-row { grid-template-columns: 1fr; }
+  .workspace-header { align-items: flex-start; flex-direction: column; }
+  .result-card { padding: 22px; }
+}
+
+.club-logo { display: block; flex-shrink: 0; border: 1px solid var(--border); border-radius: 16px; object-fit: cover; margin: 12px 0; }
+
+.google-button { display: inline-flex; align-items: center; gap: 12px; width: 100%; min-height: 54px; background: var(--white); }
+.google-sign-in { gap: 16px; }
+.login-panel details > summary { cursor: pointer; font-weight: 750; }
+
+/* Compact taxonomy controls extend Huddle's existing cards and color tokens. */
+.tag-selector { display: grid; min-width: 0; gap: 14px; }
+.tag-selector h2 { margin: 0; }
+.tag-selected { display: flex; flex-wrap: wrap; gap: 9px; }
+.tag-chip, .tag-badge { display: inline-flex; align-items: center; gap: 14px; max-width: 100%; padding: 10px 13px; border: 1px solid var(--border); border-radius: 14px; text-align: left; overflow-wrap: anywhere; }
+.tag-chip { cursor: pointer; font: inherit; font-size: 13px; }
+.tag-chip > span:first-child, .tag-badge { min-width: 0; }
+.tag-chip small, .tag-badge small { display: block; margin-top: 4px; color: var(--navy-soft); font-size: 10px; line-height: 1.4; }
+.tag-official { background: rgba(200,241,105,.24); }
+.tag-custom { background: rgba(200,182,255,.24); }
+.tag-legacy { background: rgba(21,43,58,.06); border-style: dashed; }
+.tag-badge { display: inline-block; padding: 8px 11px; font-size: 11px; }
+.tag-chip:hover { border-color: var(--navy); }
+.tag-combobox { position: relative; min-width: 0; }
+.tag-combobox > input { padding-right: 24px; }
+.tag-dropdown { position: absolute; top: calc(100% + 8px); right: 0; left: 0; z-index: 15; overflow: hidden; border: 1px solid var(--border); border-radius: 16px; background: var(--white); box-shadow: 0 18px 45px rgba(21,43,58,.15); }
+.tag-dropdown-heading { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; padding: 12px 16px; border-bottom: 1px solid var(--border); color: var(--navy-soft); font-size: 11px; font-weight: 800; }
+.tag-group { padding: 12px 16px; }
+.tag-group select { height: 44px; font-size: 13px; }
+.tag-options { max-height: 320px; margin: 0; padding: 5px; overflow-y: auto; list-style: none; }
+.tag-option button { display: flex; align-items: center; justify-content: space-between; gap: 15px; width: 100%; padding: 12px; border: 0; border-radius: 11px; background: transparent; text-align: left; cursor: pointer; }
+.tag-option strong { display: block; font-size: 13px; line-height: 1.5; overflow-wrap: anywhere; }
+.tag-option small { display: block; margin-top: 3px; color: var(--navy-soft); font-size: 11px; line-height: 1.6; }
+.tag-option.highlighted button { background: rgba(200,241,105,.22); }
+.tag-option[aria-disabled="true"] button { cursor: default; opacity: .5; }
+.tag-status { margin: 0; padding: 14px 16px; font-size: 12px; line-height: 1.7; }
+@media (max-width: 620px) { .tag-chip { width: auto; padding: 9px 11px; } .tag-options { max-height: 270px; } .tag-dropdown-heading { padding: 10px 12px; } }
+.tag-option mark { color: inherit; background: rgba(200,241,105,.55); border-radius: 3px; }

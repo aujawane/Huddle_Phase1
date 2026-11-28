@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { isDemoMode } from "@/lib/config";
 import { ClubFinder } from "@/components/club-finder";
 
 export const metadata: Metadata = {
@@ -12,10 +13,11 @@ export default function FindClubsPage() {
     <>
       <header className="site-nav">
         <Link className="logo" href="/" aria-label="Huddle home">huddle<span>.</span></Link>
+      <Link href="/manager" className="catalog-text-button">Manage a club</Link>
       </header>
       <main className="finder-page">
         <h1 className="sr-only">Find your club</h1>
-        <ClubFinder />
+        <ClubFinder demo={isDemoMode()} />
       </main>
     </>
   );

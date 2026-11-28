@@ -1,10 +1,10 @@
 "use client";
 
-import { useMemo, useRef, useState } from "react";
-import { interestGroups, interestSearchAliases, mockUniversities } from "@/lib/mock-data";
-import type { University } from "@/lib/types";
+import { useEffect, useMemo, useRef, useState } from "react";
+import { ClubCard } from "@/components/club-card";
+import type { Category, InterestGroup, SearchResult, University } from "@/lib/types";
 
-const campusAliases: Record<number, string> = { 1: "sdsu", 2: "ucsd", 3: "usd", 4: "csusm", 5: "ucla", 6: "usc", 7: "ucb berkeley", 8: "stanford", 9: "csulb", 10: "uci" };
+
 
 const weekDays = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"] as const;
 type WeekDay = typeof weekDays[number];
@@ -23,22 +23,56 @@ function formatTime(value: string): string {
 
 const emptySlot = (id: number): AvailabilitySlot => ({ id, days: [], start: "", end: "" });
 
-export function ClubFinder() {
+export function ClubFinder({ demo = false }: { demo?: boolean }) {
+  const [universityResults, setUniversityResults] = useState<University[]>([]);
+  const [categoryOptions, setCategoryOptions] = useState<Category[]>([]);
+  const [lookupError, setLookupError] = useState("");
+  const [categoryError, setCategoryError] = useState("");
+  const [searchError, setSearchError] = useState("");
+  const [loading, setLoading] = useState(false);
+  const [lookupLoading, setLookupLoading] = useState(false);
+  const [result, setResult] = useState<(SearchResult & { queryKey: string }) | null>(null);
+  const [page, setPage] = useState(1);
+  const [retry, setRetry] = useState(0);
+  const interestGroups: InterestGroup[] = useMemo(() => Array.from(new Set(categoryOptions.map((c) => c.type_name))).map((name) => ({ name, interests: categoryOptions.filter((c) => c.type_name === name).map((c) => c.category_name) })), [categoryOptions]);
   const [universityQuery, setUniversityQuery] = useState("");
   const [university, setUniversity] = useState<University | null>(null);
   const [suggestionsOpen, setSuggestionsOpen] = useState(false);
   const [highlightedUniversity, setHighlightedUniversity] = useState(0);
   const [keyword, setKeyword] = useState("");
   const [interestQuery, setInterestQuery] = useState("");
-  const [interestCategory, setInterestCategory] = useState(interestGroups[0].name);
+  const [interestCategory, setInterestCategory] = useState("");
   const [selectedInterests, setSelectedInterests] = useState<string[]>([]);
   const [slots, setSlots] = useState<AvailabilitySlot[]>([emptySlot(1)]);
   const nextSlotId = useRef(2);
   const [filtersOpen, setFiltersOpen] = useState(false);
 
-  const universityResults = mockUniversities.filter((campus) =>
-    `${campus.name} ${campus.domain} ${campusAliases[campus.university_id] ?? ""}`.toLowerCase().includes(universityQuery.trim().toLowerCase()),
-  );
+  useEffect(() => {
+    const controller = new AbortController();
+    const timer = setTimeout(async () => {
+      if (university || universityQuery.trim().length < 2) { setUniversityResults([]); setLookupLoading(false); return; }
+      setLookupLoading(true); setLookupError("");
+      try {
+        const response = await fetch(`/api/universities?q=${encodeURIComponent(universityQuery.trim())}`, { signal: controller.signal });
+        const data = await response.json();
+        if (!response.ok) throw new Error(data.error);
+        setUniversityResults(data); setHighlightedUniversity(0);
+      } catch (error) { if (!controller.signal.aborted) { setUniversityResults([]); setLookupError(error instanceof Error ? error.message : "Campus search failed."); } }
+      finally { if (!controller.signal.aborted) setLookupLoading(false); }
+    }, 250);
+    return () => { clearTimeout(timer); controller.abort(); };
+  }, [universityQuery, university, retry]);
+
+  useEffect(() => {
+    const controller = new AbortController();
+    fetch("/api/categories", { signal: controller.signal }).then(async (response) => {
+      const data = await response.json();
+      if (!response.ok) throw new Error(data.error);
+      setCategoryOptions(data); setCategoryError("");
+    }).catch((error) => { if (!controller.signal.aborted) setCategoryError(error.message); });
+    return () => controller.abort();
+  }, [retry]);
+
   const showSuggestions = suggestionsOpen && !university && universityQuery.trim().length >= 2;
   const activeSlots = slots.filter((slot) => slot.days.length || slot.start || slot.end);
   const filterCount = selectedInterests.length + activeSlots.length + Number(Boolean(keyword.trim()));
@@ -47,17 +81,39 @@ export function ClubFinder() {
   const visibleInterestGroups = useMemo(() => {
     const query = interestQuery.trim().toLowerCase();
     return interestGroups
-      .filter((group) => query || group.name === interestCategory)
+      .filter((group) => query || group.name === (interestCategory || interestGroups[0]?.name))
       .map((group) => ({
         ...group,
         interests: group.interests.filter((interest) =>
-          `${group.name} ${interest} ${interestSearchAliases[interest] ?? ""}`.toLowerCase().includes(query),
+          `${group.name} ${interest} ${categoryOptions.find((t) => t.category_name === interest)?.search_aliases?.join(" ") ?? ""}`.toLowerCase().includes(query),
         ),
       }))
       .filter((group) => group.interests.length > 0);
-  }, [interestQuery, interestCategory]);
+  }, [interestQuery, interestCategory, interestGroups, categoryOptions]);
+
+  const searchParams = new URLSearchParams({
+    university: String(university?.university_id ?? ""), q: keyword.trim(), page: String(page),
+    categories: categoryOptions.filter((c) => selectedInterests.includes(c.category_name)).map((c) => c.category_id).join(","),
+    slots: JSON.stringify(activeSlots.map((s) => ({ days: s.days.map((d) => (weekDays.indexOf(d) + 1) % 7), start: s.start, end: s.end }))),
+  }).toString();
+  useEffect(() => {
+    if (!university || invalidSlots) return;
+    const controller = new AbortController();
+    const timer = setTimeout(async () => {
+      setLoading(true); setSearchError(""); setResult(null);
+      try {
+        const response = await fetch(`/api/clubs?${searchParams}`, { signal: controller.signal });
+        const data = await response.json();
+        if (!response.ok) throw new Error(data.error);
+        setResult({ ...data, queryKey: searchParams });
+      } catch (error) { if (!controller.signal.aborted) setSearchError(error instanceof Error ? error.message : "Club search failed."); }
+      finally { if (!controller.signal.aborted) setLoading(false); }
+    }, 250);
+    return () => { clearTimeout(timer); controller.abort(); };
+  }, [searchParams, university, invalidSlots, retry]);
 
   function resetFilters() {
+    setPage(1); setResult(null);
     setKeyword("");
     setSelectedInterests([]);
     setInterestQuery("");
@@ -72,10 +128,12 @@ export function ClubFinder() {
   }
 
   function toggleInterest(interest: string) {
+    setPage(1);
     setSelectedInterests((current) => current.includes(interest) ? current.filter((item) => item !== interest) : [...current, interest]);
   }
 
   function updateSlot(id: number, patch: Partial<AvailabilitySlot>) {
+    setPage(1);
     setSlots((current) => current.map((slot) => slot.id === id ? { ...slot, ...patch } : slot));
   }
 
@@ -84,6 +142,7 @@ export function ClubFinder() {
   }
 
   function removeSlot(id: number) {
+    setPage(1);
     const replacement = emptySlot(nextSlotId.current++);
     setSlots((current) => current.length === 1 ? [replacement] : current.filter((slot) => slot.id !== id));
   }
@@ -95,6 +154,7 @@ export function ClubFinder() {
 
   return (
     <div className="club-catalog">
+      {demo && <p className="notice" role="status">Local demo · Example clubs and campuses. No changes are saved.</p>}
       <section className="catalog-search-bar" aria-label="Campus and club search">
         <div className="field">
           <label htmlFor="university">Your university</label>
@@ -115,6 +175,7 @@ export function ClubFinder() {
               onFocus={() => setSuggestionsOpen(true)}
               onChange={(event) => {
                 setUniversityQuery(event.target.value);
+                setUniversityResults([]); setLookupError(""); setResult(null); setSearchError(""); setPage(1);
                 setUniversity(null);
                 setSuggestionsOpen(true);
                 setHighlightedUniversity(0);
@@ -128,25 +189,25 @@ export function ClubFinder() {
                 }
                 if (event.key === "Enter") {
                   event.preventDefault();
-                  selectUniversity(universityResults[highlightedUniversity]);
+                  selectUniversity(universityResults[highlightedUniversity] ?? universityResults[0]);
                 }
               }}
             />
             {university && <span className="university-status" aria-label="University selected">✓</span>}
             {showSuggestions && (
               <div className="suggestions visible" id="university-options" role="listbox" aria-label="Universities">
-                {universityResults.length ? universityResults.map((campus, index) => (
+                {lookupLoading ? <div className="no-results" role="status">Searching campuses…</div> : lookupError ? <div className="no-results" role="alert">{lookupError}<button className="catalog-text-button" onClick={() => setRetry((n) => n + 1)}>Try again</button></div> : universityResults.length ? universityResults.map((campus, index) => (
                   <button type="button" role="option" aria-selected={index === highlightedUniversity} className="suggestion" id={`university-option-${index}`} key={campus.university_id} onClick={() => selectUniversity(campus)}>
                     <span><strong>{campus.name}</strong><small>{campus.domain}</small></span><span aria-hidden="true">→</span>
                   </button>
-                )) : <div className="no-results" role="status">No demo campus matches. Try San Diego, UCLA, or Stanford.</div>}
+                )) : <div className="no-results" role="status">No campus matches. Try a full university name or domain.</div>}
               </div>
             )}
           </div>
         </div>
         <div className="field">
           <label htmlFor="club-search">Search for a specific club</label>
-          <input id="club-search" type="search" className="text-input" placeholder="Club name, activity, or keyword…" value={keyword} disabled={!university} onChange={(event) => setKeyword(event.target.value)} />
+          <input id="club-search" type="search" className="text-input" placeholder="Club name, activity, or keyword…" value={keyword} disabled={!university} onChange={(event) => { setKeyword(event.target.value); setPage(1); }} />
         </div>
       </section>
 
@@ -163,15 +224,16 @@ export function ClubFinder() {
               <legend className="sr-only">Club preferences</legend>
               <section className="catalog-filter-section" aria-labelledby="interests-title">
                 <h3 id="interests-title">What are you interested in?</h3>
-                <p className="helper-text">Choose one or more interests from any category.</p>
+                <p className="helper-text">Choose official Huddle tags. Club-created tags are searchable in the club search above.</p>
                 <label className="sr-only" htmlFor="interest-search">Search interests</label>
                 <input id="interest-search" type="search" className="text-input" placeholder="Try coding, hiking, volunteering…" value={interestQuery} onChange={(event) => setInterestQuery(event.target.value)} />
                 {selectedInterests.length > 0 && <div className="interest-selection">
-                  <div className="field-header"><span className="helper-text">{selectedInterests.length} selected</span><button type="button" className="catalog-text-button" onClick={() => setSelectedInterests([])}>Clear</button></div>
+                  <div className="field-header"><span className="helper-text">{selectedInterests.length} selected</span><button type="button" className="catalog-text-button" onClick={() => { setSelectedInterests([]); setPage(1); }}>Clear</button></div>
                   <div className="chip-row">{selectedInterests.map((interest) => <button type="button" className="selected-tag" aria-label={`Remove ${interest} filter`} key={interest} onClick={() => toggleInterest(interest)}>{interest} <span aria-hidden="true">×</span></button>)}</div>
                 </div>}
                 <div className="interest-category-list" role="group" aria-label="Interest categories">
-                  {interestGroups.map((group) => <button type="button" className="interest-category-button" aria-pressed={!interestQuery.trim() && interestCategory === group.name} key={group.name} onClick={() => { setInterestCategory(group.name); setInterestQuery(""); }}>{group.name}</button>)}
+                  {categoryError && <p className="catalog-error" role="alert">{categoryError} <button className="catalog-text-button" onClick={() => setRetry((n) => n + 1)}>Try again</button></p>}
+                  {interestGroups.map((group) => <button type="button" className="interest-category-button" aria-pressed={!interestQuery.trim() && (interestCategory || interestGroups[0]?.name) === group.name} key={group.name} onClick={() => { setInterestCategory(group.name); setInterestQuery(""); }}>{group.name}</button>)}
                 </div>
                 <div className="catalog-interest-options">
                   {visibleInterestGroups.map((group) => <fieldset className="catalog-interest-group" key={group.name}>
@@ -208,7 +270,7 @@ export function ClubFinder() {
                     {error && <p className="catalog-error" id={`slot-error-${slot.id}`} role="status">{error}</p>}
                   </fieldset>;
                 })}
-                <button type="button" className="secondary-button catalog-add-slot" onClick={addSlot}>+ Add another time slot</button>
+                <button type="button" className="secondary-button catalog-add-slot" disabled={slots.length >= 10} onClick={addSlot}>+ Add another time slot</button>
               </section>
             </fieldset>
           </aside>
@@ -219,15 +281,20 @@ export function ClubFinder() {
             <div><h2 id="catalog-results-title">Club results</h2><p>{university ? university.name : "Select your university to set up your preferences."}</p></div>
           </div>
           {university && filterCount > 0 && <div className="catalog-active-filters" aria-label="Selected preferences">
-            {keyword.trim() && <button type="button" className="selected-tag" aria-label="Clear club search" onClick={() => setKeyword("")}>Search: {keyword} <span aria-hidden="true">×</span></button>}
+            {keyword.trim() && <button type="button" className="selected-tag" aria-label="Clear club search" onClick={() => { setKeyword(""); setPage(1); }}>Search: {keyword} <span aria-hidden="true">×</span></button>}
             {selectedInterests.map((interest) => <button type="button" className="selected-tag" aria-label={`Clear ${interest} preference`} key={interest} onClick={() => toggleInterest(interest)}>{interest} <span aria-hidden="true">×</span></button>)}
             {activeSlots.map((slot) => <button type="button" className="selected-tag" key={slot.id} onClick={() => removeSlot(slot.id)} aria-label={`Clear availability slot ${slots.indexOf(slot) + 1}`}>{slot.days.length ? slot.days.map((day) => day.slice(0, 3)).join(", ") : "Any day"}{slot.start && slot.end ? ` · ${formatTime(slot.start)}–${formatTime(slot.end)}` : ""}{getSlotError(slot) ? " · Incomplete" : ""} <span aria-hidden="true">×</span></button>)}
           </div>}
           {invalidSlots && <p className="catalog-error">Complete or correct the highlighted time slots.</p>}
-          <div className="catalog-empty">
+          <div aria-live="polite" aria-busy={loading}>
+          {(loading || result?.queryKey !== searchParams) && !searchError && university && !invalidSlots && <p className="notice">Finding your communities…</p>}
+          {searchError && university && <p className="notice" role="alert">{searchError} <button className="catalog-text-button" onClick={() => setRetry((n) => n + 1)}>Try again</button></p>}
+          {university && !invalidSlots && !loading && !searchError && result?.queryKey === searchParams && <><p className="helper-text">{result.total} {result.total === 1 ? "community" : "communities"} found</p><div className="result-grid">{result.clubs.map((club) => <ClubCard key={club.club_id} club={club} />)}</div>{result.total > 12 && <nav className="pagination" aria-label="Results pages"><button className="secondary-button" disabled={page === 1} onClick={() => setPage(page - 1)}>Previous</button><span>Page {page} of {Math.ceil(result.total / 12)}</span><button className="secondary-button" disabled={page * 12 >= result.total} onClick={() => setPage(page + 1)}>Next</button></nav>}</>}
+          {(!university || (!loading && !searchError && result?.queryKey === searchParams && result?.total === 0)) && <div className="catalog-empty">
             <span className="catalog-empty-symbol" aria-hidden="true">⌕</span>
-            <h3>Club listings will appear here.</h3>
-            <p>For now, you can choose a university and set your preferences. Searching and matching clubs will be added later.</p>
+            <h3>{university ? "No clubs match yet." : "Find your campus community."}</h3>
+            <p>{university ? "Try fewer interests, a wider time range, or a different search." : "Select your university, then explore clubs by interest and availability."}</p>
+          </div>}
           </div>
         </section>
       </div>

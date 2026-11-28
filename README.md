@@ -1,99 +1,59 @@
 # Huddle
 
-Huddle is a campus organization discovery app for every student, regardless of major. This starter contains the approved informational landing page, the club finder experience, and a Supabase ready database foundation.
+Campus club discovery with Next.js, TypeScript, and Supabase. Google OAuth is the primary manager sign-in for the class project. The existing Huddle landing page, About page, palette, cards, and responsive finder are preserved.
 
-## Recommended stack
-
-1. Next.js App Router for the website, API routes, server rendering, and future manager dashboard.
-
-2. TypeScript for reliable types across components, database results, and form data.
-
-3. Tailwind CSS for the design system. The current design also keeps a focused global stylesheet so the approved visual treatment is easy to maintain.
-
-4. Supabase PostgreSQL for universities, clubs, categories, schedules, locations, managers, and links.
-
-5. Supabase Auth for club manager accounts. Students can browse without signing in.
-
-6. Supabase Storage for club logos and future media uploads.
-
-7. Zod and React Hook Form when manager create and edit forms are added. They are intentionally not installed yet because the current finder form does not need them.
-
-8. Vercel for deployment and preview environments.
-
-9. Vitest for unit tests and Playwright for end to end tests when the database flows are connected.
-
-A separate FastAPI service is not necessary for this project. Next.js route handlers and server actions can safely call Supabase and cover the backend needs of the initial product.
-
-## Run locally
+## Local preview
 
 ```bash
 npm install
 cp .env.example .env.local
+# Set HUDDLE_DEMO_MODE=true in .env.local for the explicit local demo.
 npm run dev
 ```
 
-Open `http://localhost:3000`.
+Open `http://localhost:3000/find-clubs`. The demo has two clearly labeled example clubs at San Diego State University. It never saves changes. Without demo mode or valid database configuration, database-dependent views show an unavailable state.
 
-The club browser at `/find-clubs` is a frontend-only interface. It uses local university options and lets students enter a club search, select interests, and add multiple availability slots with all seven weekdays and start/end times. The results area is a placeholder. There are no sample club records, club matching/filtering algorithms, or database search requests. Preferences remain local to the page.
+## Hosted connection and approval boundary
 
-The separate university API endpoint uses local demo data until both Supabase environment variables are present. The current club browser does not call that endpoint.
+The linked project is **Huddle**, `yftlnxqiqthfzeawxvzb` (`us-west-2`). The application rejects other hosted Supabase project URLs, including Parfait. This workspace now has approved real public reads configured in ignored `.env.local`; hosted Development auth/CRUD are now explicitly approved and enabled locally. Set only Huddle's publishable/anon key in `.env.local`; never use a service-role/secret key.
 
-## Connect Supabase
+**Do not apply migrations or enable remote writes without the user's explicit approval.** The original three migrations and the separately approved `0004_club_logos.sql` are recorded remotely. Migrations `0001`–`0005` are applied; none remain pending. The separately approved searchable-tag migration preserves all existing category IDs and assignments; see [feature guide](docs/searchable-tags.md) and [migration evidence](docs/tags-after-migration.json). Read the [database inspection and exact migration plan](docs/database-verification.md) before any hosted action. No reset, repair, or baseline reconciliation is needed.
 
-1. Create a Supabase project.
+`HUDDLE_ENABLE_REMOTE_WRITES=false` remains the safe default in `.env.example`; this local Development workspace uses `true` under explicit authorization. Auth callbacks, SSR refresh, manager CRUD, and logo upload/replacement have passed actual hosted browser tests. Google uses the same Supabase SSR session and does not require SMTP or a custom domain. The current hosted tag regression observes Google enabled; [Google setup](docs/google-oauth-setup.md) remains the setup reference. This feature does not repeat account-owner Google consent. Password-account confirmation remains enabled; legacy email delivery is outside the class-project setup. No hosted setting or deployment was changed by the Google implementation. Application startup never retrieves privileged/provider secrets or changes Auth settings. The explicitly authorized disposable-account regression harness uses a separate in-memory test-admin credential, never application credentials.
 
-2. Copy `.env.example` to `.env.local`.
+## Application
 
-3. In Supabase, open **Project Settings → API** and copy the project URL and publishable key into `.env.local`.
+- `/` and `/about`: existing informational Huddle experience.
+- `/find-clubs`: live university autocomplete, keyword, interests, availability, results and pagination.
+- `/clubs/[id]`: public club description, recurring campus-local meetings, locations, and safe contact links.
+- `/manager/register`, `/manager/login`, recovery/reset pages: account flows; `/auth/callback` and `/auth/confirm`: PKCE/token confirmation.
+- `/manager`: own club dashboard; `/manager/new` and `/manager/clubs/[id]`: transactional club editing and confirmed deletion, plus private logo upload/replacement.
+- `/api/universities`, `/api/categories`, `/api/tags`, `/api/clubs`: validated public catalog reads and bounded searchable tags.
 
-4. Install the Supabase CLI and link the project:
+Club managers create only their own listings. RLS protects manager records, private drafts, and ownership assignments. Public discovery always uses anonymous reads. Existing owners and editors can maintain their assigned clubs. One explicitly labeled demonstration club is retained in Development under user approval; it is not a verified real organization.
+
+## Checks
 
 ```bash
-npx supabase login
-npx supabase link --project-ref YOUR_PROJECT_REF
+npm test
+npm run typecheck
+npm run lint
+npm run build
+# Requires local PostgreSQL 17 binaries; never connects to a remote database.
+npm run test:db
+# Installs a local browser once, then runs against an isolated demo production server.
+npx playwright install chromium
+npm run test:e2e
+# Requires explicit permission to create/remove disposable hosted Development data.
+HUDDLE_RUN_HOSTED_TESTS=true npm run test:hosted
 ```
 
-5. Apply the included migration:
+Set `HUDDLE_TEST_PG_BIN` if PostgreSQL 17 binaries are outside `/opt/homebrew/opt/postgresql@17/bin`. Database tests use only a new temporary cluster over a private Unix socket, with no TCP listener.
 
-```bash
-npx supabase db push
-```
+For a repeatable read-only live smoke check after configuration, run `node --env-file=.env.local --import tsx scripts/smoke-public.ts`.
 
-6. Add university records in the Supabase Table Editor or through a seed migration.
+See [architecture, backend, SQL, and security decisions](docs/architecture.md), [verification evidence](docs/validation.md), and the [read-only database snapshot](docs/database-snapshot.json). See [hosted CRUD/security evidence](docs/crud-and-security.md) and [release preparation](docs/release-readiness.md). Google is enabled according to current hosted settings; this suite verifies authenticated CRUD separately from account-owner Google consent.
 
-Once credentials are available, `GET /api/universities?q=...` automatically queries the `university` table instead of demo data.
+Managers now select searchable official/custom tags instead of a checkbox grid. The official library contains 70 tags in eight groups; pending custom names are created atomically on Save, with eight total/three custom limits and one official required to publish. Public keyword search includes assigned custom tags. [Architecture and SQL examples](docs/searchable-tags.md) document normalization, legacy preservation and private provenance.
 
-## Project structure
-
-```text
-app/
-  api/universities/route.ts   University autocomplete endpoint
-  globals.css                 Huddle design system
-  layout.tsx                  Root metadata and layout
-  page.tsx                    Home page
-  about/page.tsx              Team and Phase 1 project information
-  find-clubs/page.tsx         Dedicated club finder page
-components/
-  huddle-site.tsx             Landing page
-  club-finder.tsx             Frontend search and preference controls
-  site-header.tsx             Shared site navigation
-lib/
-  mock-data.ts                Demo universities and interest options
-  types.ts                    Shared application types
-  supabase/                   Browser and server clients
-supabase/migrations/          PostgreSQL schema and initial RLS policies
-```
-
-## Suggested next implementation order
-
-1. Seed universities, category types, categories, and a small set of clubs.
-
-2. Replace the interest fallback data with categories available at the selected university.
-
-3. Add a club search query using university, categories, meeting day, time, and keyword.
-
-4. Build the results page and individual club profile page.
-
-5. Add Supabase Auth for club managers.
-
-6. Add manager CRUD forms and ownership based RLS policies.
+Release checkpoint: [integration audit, current Git preparation, exact missing Vercel settings, Preview OAuth plan and approval checklist](docs/release-checkpoint.md). The application passes all automated checks; the current Vercel project has no configured application environment variables and has not been redeployed.

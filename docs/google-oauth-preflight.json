@@ -1,0 +1,31 @@
+{
+  "project": "yftlnxqiqthfzeawxvzb",
+  "inspectedAt": "2026-11-28T16:45:25.660Z",
+  "googleEnabled": false,
+  "googleClientConfigured": false,
+  "emailConfirmationRequired": true,
+  "siteUrl": "http://localhost:3000",
+  "redirectAllowlist": "http://localhost:3000/auth/callback,http://localhost:3000/auth/callback?flow=recovery,http://localhost:3000/auth/confirm,http://127.0.0.1:3200/auth/callback,http://127.0.0.1:3200/auth/callback?flow=recovery,http://127.0.0.1:3200/auth/confirm",
+  "configuredLocalOrigin": "http://localhost:3000",
+  "localHostedWritesEnabled": true,
+  "migrations": [
+    {
+      "version": "0001",
+      "name": "initial_schema"
+    },
+    {
+      "version": "0002",
+      "name": "catalog_and_manager_security"
+    },
+    {
+      "version": "0003",
+      "name": "reference_data"
+    },
+    {
+      "version": "0004",
+      "name": "club_logos"
+    }
+  ],
+  "policyCount": 15,
+  "policyDigest": "6fea6617f5087af7faaa7f35ebd91540db7d4330d71a6965677604233b34738c"
+}

@@ -1,0 +1,743 @@
+{
+  "project": {
+    "ref": "yftlnxqiqthfzeawxvzb",
+    "name": "Huddle"
+  },
+  "history": [
+    {
+      "version": "0001",
+      "name": "initial_schema"
+    },
+    {
+      "version": "0002",
+      "name": "catalog_and_manager_security"
+    },
+    {
+      "version": "0003",
+      "name": "reference_data"
+    },
+    {
+      "version": "0004",
+      "name": "club_logos"
+    }
+  ],
+  "clubs": [
+    {
+      "status": "active",
+      "club_id": 8
+    },
+    {
+      "status": "active",
+      "club_id": 3
+    }
+  ],
+  "categories": [
+    {
+      "type_id": 1,
+      "type_name": "Meet people",
+      "category_id": 1,
+      "category_name": "Gaming"
+    },
+    {
+      "type_id": 1,
+      "type_name": "Meet people",
+      "category_id": 2,
+      "category_name": "Board Games"
+    },
+    {
+      "type_id": 1,
+      "type_name": "Meet people",
+      "category_id": 3,
+      "category_name": "Food"
+    },
+    {
+      "type_id": 1,
+      "type_name": "Meet people",
+      "category_id": 4,
+      "category_name": "Books"
+    },
+    {
+      "type_id": 1,
+      "type_name": "Meet people",
+      "category_id": 5,
+      "category_name": "Travel"
+    },
+    {
+      "type_id": 1,
+      "type_name": "Meet people",
+      "category_id": 6,
+      "category_name": "Social Events"
+    },
+    {
+      "type_id": 1,
+      "type_name": "Meet people",
+      "category_id": 7,
+      "category_name": "Language Exchange"
+    },
+    {
+      "type_id": 1,
+      "type_name": "Meet people",
+      "category_id": 8,
+      "category_name": "Anime and Manga"
+    },
+    {
+      "type_id": 1,
+      "type_name": "Meet people",
+      "category_id": 9,
+      "category_name": "Esports"
+    },
+    {
+      "type_id": 1,
+      "type_name": "Meet people",
+      "category_id": 10,
+      "category_name": "Tabletop RPGs"
+    },
+    {
+      "type_id": 1,
+      "type_name": "Meet people",
+      "category_id": 11,
+      "category_name": "Chess"
+    },
+    {
+      "type_id": 1,
+      "type_name": "Meet people",
+      "category_id": 12,
+      "category_name": "Trivia"
+    },
+    {
+      "type_id": 1,
+      "type_name": "Meet people",
+      "category_id": 13,
+      "category_name": "Comics"
+    },
+    {
+      "type_id": 1,
+      "type_name": "Meet people",
+      "category_id": 14,
+      "category_name": "Movies"
+    },
+    {
+      "type_id": 2,
+      "type_name": "Food and hands-on hobbies",
+      "category_id": 15,
+      "category_name": "Cooking"
+    },
+    {
+      "type_id": 2,
+      "type_name": "Food and hands-on hobbies",
+      "category_id": 16,
+      "category_name": "Baking"
+    },
+    {
+      "type_id": 2,
+      "type_name": "Food and hands-on hobbies",
+      "category_id": 17,
+      "category_name": "Coffee"
+    },
+    {
+      "type_id": 2,
+      "type_name": "Food and hands-on hobbies",
+      "category_id": 18,
+      "category_name": "Sewing"
+    },
+    {
+      "type_id": 2,
+      "type_name": "Food and hands-on hobbies",
+      "category_id": 19,
+      "category_name": "Woodworking"
+    },
+    {
+      "type_id": 2,
+      "type_name": "Food and hands-on hobbies",
+      "category_id": 20,
+      "category_name": "3D Printing"
+    },
+    {
+      "type_id": 2,
+      "type_name": "Food and hands-on hobbies",
+      "category_id": 21,
+      "category_name": "DIY Projects"
+    },
+    {
+      "type_id": 2,
+      "type_name": "Food and hands-on hobbies",
+      "category_id": 22,
+      "category_name": "Puzzles"
+    },
+    {
+      "type_id": 2,
+      "type_name": "Food and hands-on hobbies",
+      "category_id": 23,
+      "category_name": "Collecting"
+    },
+    {
+      "type_id": 2,
+      "type_name": "Food and hands-on hobbies",
+      "category_id": 24,
+      "category_name": "Car Enthusiasts"
+    },
+    {
+      "type_id": 3,
+      "type_name": "Build your future",
+      "category_id": 25,
+      "category_name": "Career Development"
+    },
+    {
+      "type_id": 3,
+      "type_name": "Build your future",
+      "category_id": 26,
+      "category_name": "Networking"
+    },
+    {
+      "type_id": 3,
+      "type_name": "Build your future",
+      "category_id": 27,
+      "category_name": "Leadership"
+    },
+    {
+      "type_id": 3,
+      "type_name": "Build your future",
+      "category_id": 28,
+      "category_name": "Entrepreneurship"
+    },
+    {
+      "type_id": 3,
+      "type_name": "Build your future",
+      "category_id": 29,
+      "category_name": "Public Speaking"
+    },
+    {
+      "type_id": 3,
+      "type_name": "Build your future",
+      "category_id": 30,
+      "category_name": "Mentorship"
+    },
+    {
+      "type_id": 3,
+      "type_name": "Build your future",
+      "category_id": 31,
+      "category_name": "Student Government"
+    },
+    {
+      "type_id": 3,
+      "type_name": "Build your future",
+      "category_id": 32,
+      "category_name": "Debate"
+    },
+    {
+      "type_id": 3,
+      "type_name": "Build your future",
+      "category_id": 33,
+      "category_name": "Finance"
+    },
+    {
+      "type_id": 3,
+      "type_name": "Build your future",
+      "category_id": 34,
+      "category_name": "Marketing"
+    },
+    {
+      "type_id": 3,
+      "type_name": "Build your future",
+      "category_id": 35,
+      "category_name": "Product Design"
+    },
+    {
+      "type_id": 3,
+      "type_name": "Build your future",
+      "category_id": 36,
+      "category_name": "Consulting"
+    },
+    {
+      "type_id": 3,
+      "type_name": "Build your future",
+      "category_id": 37,
+      "category_name": "Investing"
+    },
+    {
+      "type_id": 4,
+      "type_name": "Create and perform",
+      "category_id": 38,
+      "category_name": "Music"
+    },
+    {
+      "type_id": 4,
+      "type_name": "Create and perform",
+      "category_id": 39,
+      "category_name": "Dance"
+    },
+    {
+      "type_id": 4,
+      "type_name": "Create and perform",
+      "category_id": 40,
+      "category_name": "Film"
+    },
+    {
+      "type_id": 4,
+      "type_name": "Create and perform",
+      "category_id": 41,
+      "category_name": "Theater"
+    },
+    {
+      "type_id": 4,
+      "type_name": "Create and perform",
+      "category_id": 42,
+      "category_name": "Photography"
+    },
+    {
+      "type_id": 4,
+      "type_name": "Create and perform",
+      "category_id": 43,
+      "category_name": "Writing"
+    },
+    {
+      "type_id": 4,
+      "type_name": "Create and perform",
+      "category_id": 44,
+      "category_name": "Art and Design"
+    },
+    {
+      "type_id": 4,
+      "type_name": "Create and perform",
+      "category_id": 45,
+      "category_name": "Crafts"
+    },
+    {
+      "type_id": 4,
+      "type_name": "Create and perform",
+      "category_id": 46,
+      "category_name": "Music Production"
+    },
+    {
+      "type_id": 4,
+      "type_name": "Create and perform",
+      "category_id": 47,
+      "category_name": "Singing"
+    },
+    {
+      "type_id": 4,
+      "type_name": "Create and perform",
+      "category_id": 48,
+      "category_name": "Fashion"
+    },
+    {
+      "type_id": 4,
+      "type_name": "Create and perform",
+      "category_id": 49,
+      "category_name": "Creative Writing"
+    },
+    {
+      "type_id": 4,
+      "type_name": "Create and perform",
+      "category_id": 50,
+      "category_name": "Ceramics"
+    },
+    {
+      "type_id": 4,
+      "type_name": "Create and perform",
+      "category_id": 51,
+      "category_name": "Digital Art"
+    },
+    {
+      "type_id": 4,
+      "type_name": "Create and perform",
+      "category_id": 52,
+      "category_name": "Comedy"
+    },
+    {
+      "type_id": 5,
+      "type_name": "Get active",
+      "category_id": 53,
+      "category_name": "Sports"
+    },
+    {
+      "type_id": 5,
+      "type_name": "Get active",
+      "category_id": 54,
+      "category_name": "Fitness"
+    },
+    {
+      "type_id": 5,
+      "type_name": "Get active",
+      "category_id": 55,
+      "category_name": "Hiking"
+    },
+    {
+      "type_id": 5,
+      "type_name": "Get active",
+      "category_id": 56,
+      "category_name": "Outdoor Activities"
+    },
+    {
+      "type_id": 5,
+      "type_name": "Get active",
+      "category_id": 57,
+      "category_name": "Yoga"
+    },
+    {
+      "type_id": 5,
+      "type_name": "Get active",
+      "category_id": 58,
+      "category_name": "Wellness"
+    },
+    {
+      "type_id": 5,
+      "type_name": "Get active",
+      "category_id": 59,
+      "category_name": "Recreational Teams"
+    },
+    {
+      "type_id": 5,
+      "type_name": "Get active",
+      "category_id": 60,
+      "category_name": "Competitive Sports"
+    },
+    {
+      "type_id": 5,
+      "type_name": "Get active",
+      "category_id": 61,
+      "category_name": "Basketball"
+    },
+    {
+      "type_id": 5,
+      "type_name": "Get active",
+      "category_id": 62,
+      "category_name": "Soccer"
+    },
+    {
+      "type_id": 5,
+      "type_name": "Get active",
+      "category_id": 63,
+      "category_name": "Volleyball"
+    },
+    {
+      "type_id": 5,
+      "type_name": "Get active",
+      "category_id": 64,
+      "category_name": "Running"
+    },
+    {
+      "type_id": 5,
+      "type_name": "Get active",
+      "category_id": 65,
+      "category_name": "Cycling"
+    },
+    {
+      "type_id": 5,
+      "type_name": "Get active",
+      "category_id": 66,
+      "category_name": "Swimming"
+    },
+    {
+      "type_id": 5,
+      "type_name": "Get active",
+      "category_id": 67,
+      "category_name": "Climbing"
+    },
+    {
+      "type_id": 5,
+      "type_name": "Get active",
+      "category_id": 68,
+      "category_name": "Martial Arts"
+    },
+    {
+      "type_id": 5,
+      "type_name": "Get active",
+      "category_id": 69,
+      "category_name": "Tennis"
+    },
+    {
+      "type_id": 5,
+      "type_name": "Get active",
+      "category_id": 70,
+      "category_name": "Surfing"
+    },
+    {
+      "type_id": 5,
+      "type_name": "Get active",
+      "category_id": 71,
+      "category_name": "Mental Health"
+    },
+    {
+      "type_id": 6,
+      "type_name": "Find your community",
+      "category_id": 72,
+      "category_name": "Cultural Organizations"
+    },
+    {
+      "type_id": 6,
+      "type_name": "Find your community",
+      "category_id": 73,
+      "category_name": "International Students"
+    },
+    {
+      "type_id": 6,
+      "type_name": "Find your community",
+      "category_id": 74,
+      "category_name": "Faith and Spirituality"
+    },
+    {
+      "type_id": 6,
+      "type_name": "Find your community",
+      "category_id": 75,
+      "category_name": "LGBTQ+ Communities"
+    },
+    {
+      "type_id": 6,
+      "type_name": "Find your community",
+      "category_id": 76,
+      "category_name": "First-Generation Students"
+    },
+    {
+      "type_id": 6,
+      "type_name": "Find your community",
+      "category_id": 77,
+      "category_name": "Disability Community"
+    },
+    {
+      "type_id": 6,
+      "type_name": "Find your community",
+      "category_id": 78,
+      "category_name": "Transfer Students"
+    },
+    {
+      "type_id": 6,
+      "type_name": "Find your community",
+      "category_id": 79,
+      "category_name": "Women in STEM"
+    },
+    {
+      "type_id": 6,
+      "type_name": "Find your community",
+      "category_id": 80,
+      "category_name": "Veteran Students"
+    },
+    {
+      "type_id": 6,
+      "type_name": "Find your community",
+      "category_id": 81,
+      "category_name": "Commuter Students"
+    },
+    {
+      "type_id": 6,
+      "type_name": "Find your community",
+      "category_id": 82,
+      "category_name": "Graduate Students"
+    },
+    {
+      "type_id": 6,
+      "type_name": "Find your community",
+      "category_id": 83,
+      "category_name": "Interfaith Dialogue"
+    },
+    {
+      "type_id": 7,
+      "type_name": "Make a difference",
+      "category_id": 84,
+      "category_name": "Community Service"
+    },
+    {
+      "type_id": 7,
+      "type_name": "Make a difference",
+      "category_id": 85,
+      "category_name": "Sustainability"
+    },
+    {
+      "type_id": 7,
+      "type_name": "Make a difference",
+      "category_id": 86,
+      "category_name": "Advocacy"
+    },
+    {
+      "type_id": 7,
+      "type_name": "Make a difference",
+      "category_id": 87,
+      "category_name": "Fundraising"
+    },
+    {
+      "type_id": 7,
+      "type_name": "Make a difference",
+      "category_id": 88,
+      "category_name": "Tutoring"
+    },
+    {
+      "type_id": 7,
+      "type_name": "Make a difference",
+      "category_id": 89,
+      "category_name": "Animal Welfare"
+    },
+    {
+      "type_id": 7,
+      "type_name": "Make a difference",
+      "category_id": 90,
+      "category_name": "Civic Engagement"
+    },
+    {
+      "type_id": 7,
+      "type_name": "Make a difference",
+      "category_id": 91,
+      "category_name": "Social Justice"
+    },
+    {
+      "type_id": 7,
+      "type_name": "Make a difference",
+      "category_id": 92,
+      "category_name": "Public Health"
+    },
+    {
+      "type_id": 7,
+      "type_name": "Make a difference",
+      "category_id": 93,
+      "category_name": "Environmental Action"
+    },
+    {
+      "type_id": 7,
+      "type_name": "Make a difference",
+      "category_id": 94,
+      "category_name": "Food Security"
+    },
+    {
+      "type_id": 7,
+      "type_name": "Make a difference",
+      "category_id": 95,
+      "category_name": "Gardening"
+    },
+    {
+      "type_id": 8,
+      "type_name": "Explore your subject",
+      "category_id": 96,
+      "category_name": "Business"
+    },
+    {
+      "type_id": 8,
+      "type_name": "Explore your subject",
+      "category_id": 97,
+      "category_name": "Health and Medicine"
+    },
+    {
+      "type_id": 8,
+      "type_name": "Explore your subject",
+      "category_id": 98,
+      "category_name": "Education"
+    },
+    {
+      "type_id": 8,
+      "type_name": "Explore your subject",
+      "category_id": 99,
+      "category_name": "Science"
+    },
+    {
+      "type_id": 8,
+      "type_name": "Explore your subject",
+      "category_id": 100,
+      "category_name": "Engineering"
+    },
+    {
+      "type_id": 8,
+      "type_name": "Explore your subject",
+      "category_id": 101,
+      "category_name": "Computer Science"
+    },
+    {
+      "type_id": 8,
+      "type_name": "Explore your subject",
+      "category_id": 102,
+      "category_name": "Law and Politics"
+    },
+    {
+      "type_id": 8,
+      "type_name": "Explore your subject",
+      "category_id": 103,
+      "category_name": "Research"
+    },
+    {
+      "type_id": 8,
+      "type_name": "Explore your subject",
+      "category_id": 104,
+      "category_name": "Robotics"
+    },
+    {
+      "type_id": 8,
+      "type_name": "Explore your subject",
+      "category_id": 105,
+      "category_name": "Electronics"
+    },
+    {
+      "type_id": 8,
+      "type_name": "Explore your subject",
+      "category_id": 106,
+      "category_name": "Hackathons"
+    },
+    {
+      "type_id": 8,
+      "type_name": "Explore your subject",
+      "category_id": 107,
+      "category_name": "Web Development"
+    },
+    {
+      "type_id": 8,
+      "type_name": "Explore your subject",
+      "category_id": 108,
+      "category_name": "Artificial Intelligence"
+    },
+    {
+      "type_id": 8,
+      "type_name": "Explore your subject",
+      "category_id": 109,
+      "category_name": "Data Science"
+    },
+    {
+      "type_id": 8,
+      "type_name": "Explore your subject",
+      "category_id": 110,
+      "category_name": "Psychology"
+    },
+    {
+      "type_id": 8,
+      "type_name": "Explore your subject",
+      "category_id": 111,
+      "category_name": "Astronomy"
+    },
+    {
+      "type_id": 8,
+      "type_name": "Explore your subject",
+      "category_id": 112,
+      "category_name": "Mathematics"
+    },
+    {
+      "type_id": 8,
+      "type_name": "Explore your subject",
+      "category_id": 113,
+      "category_name": "History"
+    },
+    {
+      "type_id": 8,
+      "type_name": "Explore your subject",
+      "category_id": 114,
+      "category_name": "Journalism"
+    }
+  ],
+  "assignments": [
+    {
+      "club_id": 3,
+      "category_id": 55
+    },
+    {
+      "club_id": 3,
+      "category_id": 101
+    },
+    {
+      "club_id": 8,
+      "category_id": 101
+    },
+    {
+      "club_id": 8,
+      "category_id": 108
+    }
+  ],
+  "curatedCount": 70,
+  "preservedOfficialIds": 40,
+  "addedOfficialRows": 30,
+  "retainedLegacyRows": 74,
+  "normalizedConflicts": []
+}

@@ -80,6 +80,7 @@ export function HuddleSite() {
                     <span className={`filter ${index === 0 ? 'active' : ''}`} key={filter}>{filter}</span>
                   ))}
                 </div>
+                <p className="helper-text">Illustrative communities · example names and meeting times</p>
                 {featuredClubs.map((club) => (
                   <article className="club-card" key={club.name}>
                     <div className="club-art">{club.icon}</div>

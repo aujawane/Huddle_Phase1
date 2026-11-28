@@ -1,0 +1,28 @@
+{
+  "id": "prj_moZRnJvNomJ6oniB04bW7bFI5p4x",
+  "name": "huddle-phase1",
+  "accountId": "team_p20w7fu0bY7JSxZ31UeDK0zv",
+  "framework": "nextjs",
+  "nodeVersion": "24.x",
+  "rootDirectory": null,
+  "buildCommand": null,
+  "installCommand": null,
+  "repository": {
+    "repo": "Huddle_Phase1",
+    "org": "aujawane",
+    "productionBranch": "main"
+  },
+  "productionDeployment": {
+    "id": "dpl_2ZBcqUABvmcJ7rfxjbiv1avXKoJu",
+    "url": "huddle-phase1-n990t7pbu-aujawanes-projects.vercel.app",
+    "readyState": "READY",
+    "createdAt": 1792515739289,
+    "alias": [
+      "huddle-phase1.vercel.app",
+      "huddle-phase1-aujawanes-projects.vercel.app",
+      "huddle-phase1-git-main-aujawanes-projects.vercel.app"
+    ]
+  },
+  "productionUnchanged": true,
+  "verifiedAt": "2026-11-28T16:36:38.818172+00:00"
+}
