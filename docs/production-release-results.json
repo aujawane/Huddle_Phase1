@@ -1,0 +1,28 @@
+{
+  "checkedAt": "2026-11-28T22:49:57.781313+00:00",
+  "status": "operational; feature-frozen for CS 514",
+  "url": "https://huddle-phase1.vercel.app",
+  "deploymentId": "dpl_DwmZZzArfLTzNgnDnuFMmK2zMB8g",
+  "sourceAndMergeSha": "1cce03c3a6b370b6197c894bf2d7c8862714abc4",
+  "approvedApplicationSha": "5dc0122be2459d1d49e32e7e122ae6cd5899385e",
+  "deployedBrowserTestsPassed": 12,
+  "duration": "2.7m",
+  "unitTestsPassed": 16,
+  "lint": "passed",
+  "typecheck": "passed",
+  "productionBuild": "READY",
+  "google": "owner-confirmed real Production login/return/refresh/logout",
+  "anonymousAccess": "HTTP 200 without credentials; real discovery passed",
+  "cleanupErrors": [],
+  "existingPublicDataIdentical": true,
+  "sharedDatabase": "yftlnxqiqthfzeawxvzb; Preview and Production share records/users/Storage",
+  "schemaRlsAuthChanges": false,
+  "rollbackPerformed": false,
+  "rollbackReference": "dpl_2ZBcqUABvmcJ7rfxjbiv1avXKoJu",
+  "remainingCriticalIssues": [],
+  "knownLimitations": [
+    "SMTP/password email delivery intentionally deferred; Google primary",
+    "Live catalog has two clubs; Next/Previous tested with isolated response fixture",
+    "Google Cloud audience/test-user restrictions remain as configured"
+  ]
+}

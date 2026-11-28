@@ -2,7 +2,7 @@
 
 Target: **Huddle Development `yftlnxqiqthfzeawxvzb`**. Existing free Vercel URL: **https://huddle-phase1.vercel.app**. No custom domain, SMTP service, Clerk integration, or SQL migration is required for this flow.
 
-The user chose “Finish local changes; configuration later.” Real Google verification is deferred until that setup is available. Read-only inspection found Google disabled with no Google client configured. Email confirmation remains required. The existing redirect list contains localhost/test callbacks but not the Vercel callback. Application changes are local until deployment is separately approved. The steps below are actions for the project owner; the agent has not changed hosted settings.
+Google is now configured and enabled for Huddle. The owner confirmed real Production Google login returns to `/manager` on `huddle-phase1.vercel.app`, homepage Manage Club, refresh persistence and sign-out. [Production Google evidence](production-google-verification.json) is owner-confirmed; automated password-session tests are recorded separately. Email confirmation remains required. The exact Production callback is allowlisted, and the app supplies it explicitly from its Production canonical origin even though Supabase's fallback Site URL remains localhost. The instructions below remain the setup reference; no further hosted change is needed for the release.
 
 ## 1. Google Cloud / Google Auth Platform
 

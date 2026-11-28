@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-28T22:42:09.639543+00:00",
+  "checkedAt": "2026-11-28T22:48:00.122178+00:00",
   "project": {
     "id": "prj_moZRnJvNomJ6oniB04bW7bFI5p4x",
     "name": "huddle-phase1",
@@ -16,8 +16,8 @@
     }
   },
   "productionDeployment": {
-    "id": "dpl_2ZBcqUABvmcJ7rfxjbiv1avXKoJu",
-    "url": "huddle-phase1-n990t7pbu-aujawanes-projects.vercel.app",
+    "id": "dpl_DwmZZzArfLTzNgnDnuFMmK2zMB8g",
+    "url": "huddle-phase1-8g0y3uluk-aujawanes-projects.vercel.app",
     "readyState": "READY",
     "alias": [
       "huddle-phase1.vercel.app",
@@ -25,7 +25,7 @@
       "huddle-phase1-git-main-aujawanes-projects.vercel.app"
     ]
   },
-  "productionUnchangedSincePriorAudit": true,
+  "productionUnchangedSincePriorAudit": false,
   "variables": [
     {
       "key": "NEXT_PUBLIC_SUPABASE_URL",

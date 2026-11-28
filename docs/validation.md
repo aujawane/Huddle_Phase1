@@ -70,3 +70,8 @@ Preview source `7e7ba01` passed six actual hosted browser scenarios with ordinar
 ## Discovery Preview acceptance (November 28, 2026)
 
 Exact deployed source `5dc0122` passed six protected-Preview browser scenarios using real anonymous Huddle reads (pagination controls use an isolated response fixture because the live catalog has only two clubs). Unit tests (16), lint, typecheck and production build passed. No hosted writes occurred, temporary alias access was revoked and Production/protection remained unchanged. [Deployment, results and actual desktop/tablet/mobile screenshots](discovery-preview-verification.md).
+
+
+## Final Production release (November 28, 2026)
+
+Main merge `1cce03c` (approved application `5dc0122`) is READY at https://huddle-phase1.vercel.app. Twelve actual Production browser scenarios passed (2.7m); Google sign-in/return/refresh/logout is separately owner-confirmed. Unit tests (16), lint and typecheck pass; Vercel Production build succeeded. Disposable CRUD cleanup preserved all ten public tables exactly by count/fingerprint. Only pagination controls used an isolated response fixture; SMTP remains intentionally deferred. [Final report, evidence, screenshots and application-only rollback](production-release.md). Feature-frozen for CS 514.

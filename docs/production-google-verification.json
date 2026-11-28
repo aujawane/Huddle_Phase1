@@ -1,0 +1,14 @@
+{
+  "checkedAt": "2026-11-28T22:45:51.820973+00:00",
+  "origin": "https://huddle-phase1.vercel.app",
+  "method": "owner-confirmed real Google account consent in owner browser",
+  "ownerResponse": "All four checks work on Production",
+  "checks": [
+    "Google sign-in returns to /manager on Production hostname",
+    "homepage shows Manage Club",
+    "refresh preserves signed-in session",
+    "sign-out restores Manage a Club"
+  ],
+  "automatedGoogleConsent": false,
+  "credentialsCaptured": false
+}

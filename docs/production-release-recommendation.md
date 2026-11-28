@@ -1,4 +1,6 @@
-# Production release recommendation — not authorization
+# Production release recommendation — approved and executed
+
+Historical recommendation; the owner approved the final release, and main merge `1cce03c` is deployed. See [Production acceptance, limits and rollback reference](production-release.md). The approval list below records the original gate, not outstanding requests.
 
 Candidate application: **`5dc0122be2459d1d49e32e7e122ae6cd5899385e`** on `feature/searchable-club-tags`, including the approved workspace/navigation UI, signed-in **Manage Club** wording and public discovery filter refinement.
 

@@ -2,9 +2,9 @@
 
 November 28, 2026. Final Production release is authorized subject to all prerequisites passing. Preview and Production will intentionally share Huddle Development `yftlnxqiqthfzeawxvzb` for the university class project. Changes through either application affect the same club records, user identities and Storage objects; Preview is not a separate test database.
 
-## Final preflight: passed; deployment remains paused
+## Final preflight: passed (historical gate before release)
 
-The owner explicitly approved correcting the five missing variables in Huddle Vercel Production only. The correction succeeded, all five values were read back, and the former configuration blocker is resolved. **Stop before merging, pushing main or initiating a Production deployment**, as required by the latest instruction. No outstanding predeployment blocker was found.
+The owner explicitly approved correcting the five missing variables in Huddle Vercel Production only. The correction succeeded, all five values were read back, and the former configuration blocker is resolved. That checkpoint stopped before merging, pushing main or deploying, as then instructed. No outstanding predeployment blocker was found; the subsequent final release is recorded below.
 
 Required Production-only values:
 
@@ -14,7 +14,7 @@ Required Production-only values:
 - `HUDDLE_ENABLE_REMOTE_WRITES=true`
 - `HUDDLE_SITE_URL=https://huddle-phase1.vercel.app`
 
-Only the five approved Production environment variables changed. Preview and Development entries were compared before/after and remained identical; no merge, push or deployment occurred. Production remains `dpl_2ZBcqUABvmcJ7rfxjbiv1avXKoJu`. Its current homepage returns HTTP 200 anonymously. A new Production build must use the Production origin; do not promote a Preview artifact with a Preview callback.
+Only the five approved Production environment variables changed. Preview and Development entries were compared before/after and remained identical; no merge, push or deployment occurred. At that preflight checkpoint Production was `dpl_2ZBcqUABvmcJ7rfxjbiv1avXKoJu`, now retained as the application rollback reference. Anonymous homepage HTTP 200 was confirmed then and again after release. A new Production build must use the Production origin; do not promote a Preview artifact with a Preview callback.
 
 ## Completed checks
 
@@ -30,7 +30,7 @@ Only the five approved Production environment variables changed. Preview and Dev
 
 [Environment readback](production-environment-verification.json) confirms all five Production settings, the Preview-key match, successful Huddle gateway authentication with that public key, unchanged Preview/Development variables and unchanged deployment/protection. The Supabase fallback Site URL remains localhost; this is not a blocker because the allowlisted Production callback is supplied explicitly from the now-correct Production canonical origin. Actual Google consent/return must still be checked after the new Production build exists.
 
-No predeployment blockers remain. The latest owner instruction requires stopping here and reporting before any merge or deployment. A future release must push the reviewed evidence, integrate the verified feature into main, create a fresh Production build with the Production environment and perform public-URL acceptance. Real Google consent/session/logout on the public Production hostname requires an account-owner browser step; report it separately from automated password-manager tests. Never reset or roll back the shared database. For an application-only failure, retain the previous Production deployment as the rollback target; ensure its configuration supports the intended behavior before any rollback and document the result.
+No predeployment blockers remained. The owner subsequently authorized release; main merge `1cce03c` is deployed. See [actual Production acceptance](production-release.md). A future release must push the reviewed evidence, integrate the verified feature into main, create a fresh Production build with the Production environment and perform public-URL acceptance. Real Google consent/session/logout on the public Production hostname requires an account-owner browser step; report it separately from automated password-manager tests. Never reset or roll back the shared database. For an application-only failure, retain the previous Production deployment as the rollback target; ensure its configuration supports the intended behavior before any rollback and document the result.
 
 ## Final release authorization
 

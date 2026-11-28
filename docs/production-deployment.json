@@ -1,0 +1,16 @@
+{
+  "checkedAt": "2026-11-28T22:47:58.320422+00:00",
+  "project": "huddle-phase1",
+  "deploymentId": "dpl_DwmZZzArfLTzNgnDnuFMmK2zMB8g",
+  "url": "https://huddle-phase1.vercel.app",
+  "immutableUrl": "https://huddle-phase1-8g0y3uluk-aujawanes-projects.vercel.app",
+  "readyState": "READY",
+  "target": "production",
+  "sourceSha": "1cce03c3a6b370b6197c894bf2d7c8862714abc4",
+  "expectedMainSha": "1cce03c3a6b370b6197c894bf2d7c8862714abc4",
+  "matchesMain": true,
+  "stableAliasAssigned": true,
+  "protectionUnchanged": true,
+  "noProjectWideBypass": true,
+  "writesPerformed": false
+}

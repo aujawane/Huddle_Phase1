@@ -92,7 +92,7 @@ The previous manager checkbox grid is replaced by a compact searchable combobox 
 
 ## Final integration and release boundary
 
-See [release checkpoint](release-checkpoint.md) for the current source, database and Vercel audit. Vercel canonical origins now require HTTPS even when someone accidentally supplies a localhost URL; local non-Vercel development still permits HTTP. No arbitrary request-header origin fallback was added. Preview and Production need independent canonical origins and exact Supabase callback allowlisting. The current Vercel project has no application variables; local `.env.local` never substitutes for hosted configuration. Administrative/test helpers and journals are excluded from CLI uploads and remain outside application imports. All remote schema/setting/deployment changes retain explicit approval gates.
+See [release checkpoint](release-checkpoint.md) for the current source, database and Vercel audit. Vercel canonical origins now require HTTPS even when someone accidentally supplies a localhost URL; local non-Vercel development still permits HTTP. No arbitrary request-header origin fallback was added. Preview and Production need independent canonical origins and exact Supabase callback allowlisting. The approved release now has five verified Production variables and separate branch-scoped Preview values; local `.env.local` never substitutes for hosted configuration. Administrative/test helpers and journals are excluded from CLI uploads and remain outside application imports. All remote schema/setting/deployment changes retain explicit approval gates.
 
 ## Protected Preview verification
 
@@ -101,3 +101,8 @@ The approved feature branch is deployed to its stable Vercel Preview alias with 
 ## Public discovery filter UI (November 28, 2026)
 
 The finder uses a public-only `DiscoveryInterests` control backed by the existing bounded official catalog, keeping manager tag creation separate. Fixed-position portaled suggestions escape sidebar overflow and adapt to scroll, resize and the visual viewport. Category and availability disclosures preserve the existing parent-owned filter state. Search endpoints, category IDs, OR/AND matching, RLS and authentication are unchanged. See [implementation, accessibility, backend separation and screenshots](discovery-filters.md).
+
+
+## Production classroom release
+
+Production `https://huddle-phase1.vercel.app` is built from main merge `1cce03c`, whose application source matches approved `5dc0122`. Production and Preview share Huddle Development, users, ownership assignments and Storage; the Vercel environment boundary does not isolate data. Each deployment supplies its own canonical origin; production OAuth explicitly returns to `https://huddle-phase1.vercel.app/auth/callback`, already allowlisted in Supabase. Anonymous browsing requires no Vercel sign-in on the public stable domain. Manager writes still use ordinary Supabase sessions, atomic RPCs, ownership checks and PostgreSQL RLS. No privileged key or provider secret is included in app configuration. See [actual release evidence](production-release.md). The class-presentation application is feature-frozen.

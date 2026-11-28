@@ -2,6 +2,12 @@
 
 Campus club discovery with Next.js, TypeScript, and Supabase. Google OAuth is the primary manager sign-in for the class project. The existing Huddle landing page, About page, palette, cards, and responsive finder are preserved.
 
+## CS 514 Production release
+
+Public application: **https://huddle-phase1.vercel.app**. Release merge `1cce03c` contains approved application `5dc0122`. Preview and Production intentionally share **Huddle Development `yftlnxqiqthfzeawxvzb`**, including users, clubs and Storage. Google login/refresh/logout on Production is owner-confirmed. Final deployed test results, screenshots, limitations and application-only rollback instructions are in [the Production release report](docs/production-release.md).
+
+The application is **feature-frozen for the CS 514 presentation**. No additional features or redesigns are planned; fixes require explicit scope and verification. Preserve existing records, ownership and security. Never reset or roll back the shared database.
+
 ## Local preview
 
 ```bash
@@ -19,7 +25,7 @@ The linked project is **Huddle**, `yftlnxqiqthfzeawxvzb` (`us-west-2`). The appl
 
 **Do not apply migrations or enable remote writes without the user's explicit approval.** The original three migrations and the separately approved `0004_club_logos.sql` are recorded remotely. Migrations `0001`–`0005` are applied; none remain pending. The separately approved searchable-tag migration preserves all existing category IDs and assignments; see [feature guide](docs/searchable-tags.md) and [migration evidence](docs/tags-after-migration.json). Read the [database inspection and exact migration plan](docs/database-verification.md) before any hosted action. No reset, repair, or baseline reconciliation is needed.
 
-`HUDDLE_ENABLE_REMOTE_WRITES=false` remains the safe default in `.env.example`; this local Development workspace uses `true` under explicit authorization. Auth callbacks, SSR refresh, manager CRUD, and logo upload/replacement have passed actual hosted browser tests. Google uses the same Supabase SSR session and does not require SMTP or a custom domain. The current hosted tag regression observes Google enabled; [Google setup](docs/google-oauth-setup.md) remains the setup reference. This feature does not repeat account-owner Google consent. Password-account confirmation remains enabled; legacy email delivery is outside the class-project setup. No hosted setting or deployment was changed by the Google implementation. Application startup never retrieves privileged/provider secrets or changes Auth settings. The explicitly authorized disposable-account regression harness uses a separate in-memory test-admin credential, never application credentials.
+`HUDDLE_ENABLE_REMOTE_WRITES=false` remains the safe default in `.env.example`; this local Development workspace uses `true` under explicit authorization. Auth callbacks, SSR refresh, manager CRUD, and logo upload/replacement have passed actual hosted browser tests. Google uses the same Supabase SSR session and does not require SMTP or a custom domain. The current hosted tag regression observes Google enabled; [Google setup](docs/google-oauth-setup.md) remains the setup reference. Real Production account-owner Google login/refresh/logout is now confirmed in the release report. Password-account confirmation remains enabled; legacy email delivery is outside the class-project setup. No hosted setting or deployment was changed by the Google implementation. Application startup never retrieves privileged/provider secrets or changes Auth settings. The explicitly authorized disposable-account regression harness uses a separate in-memory test-admin credential, never application credentials.
 
 ## Application
 
