@@ -8,9 +8,11 @@ test("discover by campus, interest, availability and open a profile", async ({ p
   await page.getByRole("combobox", { name: "Your university" }).press("Enter");
   await expect(page.getByText("2 communities found", { exact: true })).toBeVisible();
   if (await page.getByRole("button", { name: /^Filters/ }).isVisible()) await page.getByRole("button", { name: /^Filters/ }).click();
-  await page.getByRole("button", { name: "Computer Science", exact: true }).click();
+  await page.getByRole("combobox", { name: "Search interests", exact: true }).fill("Computer Science");
+  await page.getByRole("option", { name: /Computer Science/ }).click();
   await expect(page.getByText("1 community found", { exact: true })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Campus Outdoors" })).toHaveCount(0);
+  await page.getByText("When are you free?", { exact: false }).click();
   await page.getByRole("button", { name: "Tuesday, time slot 1", exact: true }).click();
   await page.getByLabel("From", { exact: true }).fill("18:00");
   await page.getByLabel("To", { exact: true }).fill("19:30");
@@ -29,6 +31,7 @@ test("invalid slots block matching and reset recovers", async ({ page }) => {
   await page.getByRole("option", { name: /San Diego State/ }).click();
   await expect(page.getByText("2 communities found", { exact: true })).toBeVisible();
   if (await page.getByRole("button", { name: /^Filters/ }).isVisible()) await page.getByRole("button", { name: /^Filters/ }).click();
+  await page.getByText("When are you free?", { exact: false }).click();
   await page.getByLabel("From", { exact: true }).fill("19:00");
   await page.getByLabel("To", { exact: true }).fill("18:00");
   await expect(page.getByText("End time must be later than start time.", { exact: true })).toBeVisible();

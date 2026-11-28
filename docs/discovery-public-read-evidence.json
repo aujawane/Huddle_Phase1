@@ -1,0 +1,17 @@
+{
+  "backend": "yftlnxqiqthfzeawxvzb",
+  "mode": "anonymous public reads only; no interception or test-data writes",
+  "checks": [
+    "70 official tags from hosted public catalog; legacy/custom excluded",
+    "software suggestions visible directly under input; typing causes no club query",
+    "selected official IDs sent to live search_clubs; OR result membership and rendered count checked",
+    "multiple selections and clear verified",
+    "existing public club retained by its official tag; nonempty hosted filtering verified"
+  ],
+  "counts": {
+    "Software Development": 0,
+    "Artificial Intelligence": 1,
+    "existingTag": 1
+  },
+  "checkedAt": "2026-11-28T22:13:15.536Z"
+}

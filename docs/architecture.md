@@ -97,3 +97,7 @@ See [release checkpoint](release-checkpoint.md) for the current source, database
 ## Protected Preview verification
 
 The approved feature branch is deployed to its stable Vercel Preview alias with five branch-scoped variables and exact Supabase callbacks. The owner confirmed human Google login/refresh/logout. The actual Preview CRUD suite passes with ordinary disposable manager sessions. Test-only alias sharing was separately approved, scoped to one host for one hour, redeemed into an in-memory Secure HttpOnly browser cookie, and revoked after cleanup. No project-wide automation bypass or runtime response mocking was used. Preview tests never start a local application server and enforce the exact verified origin; local hosted tests retain their original mode. See [actual release and evidence](preview-release.md).
+
+## Public discovery filter UI (November 28, 2026)
+
+The finder uses a public-only `DiscoveryInterests` control backed by the existing bounded official catalog, keeping manager tag creation separate. Fixed-position portaled suggestions escape sidebar overflow and adapt to scroll, resize and the visual viewport. Category and availability disclosures preserve the existing parent-owned filter state. Search endpoints, category IDs, OR/AND matching, RLS and authentication are unchanged. See [implementation, accessibility, backend separation and screenshots](discovery-filters.md).

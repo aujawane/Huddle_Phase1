@@ -61,3 +61,7 @@ Google-specific implementation/evidence and pending real verification: [Google O
 ## Deployed workspace/navigation acceptance (November 28, 2026)
 
 Preview source `7e7ba01` passed six actual hosted browser scenarios with ordinary Supabase manager sessions, including Create/Edit/Sign Out, tags, meetings, logos, discovery and authorization checks. The owner confirmed real Google login, Manage Club navigation, refresh persistence and logout. Local checks passed: 21 UI tests, 16 unit tests, lint, typecheck and production build. Twelve deployed desktop/mobile screenshots and the exact source/deployment/cleanup evidence are indexed in [UI Preview verification](ui-preview-verification.md). No Production, migration, RLS or Auth configuration changes occurred. [Production recommendation](production-release-recommendation.md) requires separate approval.
+
+## Local public discovery filter refinement (November 28, 2026)
+
+[Discovery filter verification](discovery-filters.md) records the new combobox, collapsible categories/availability, desktop/tablet/mobile screenshots and distinct demo versus real anonymous Supabase read evidence. This change remains local and requires separate approval before any push or Preview deployment; previous Preview acceptance does not imply this refinement is deployed.

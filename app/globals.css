@@ -453,3 +453,23 @@ select.text-input { font: inherit; }
   .workspace-card { padding: 22px; }
 }
 @media (max-width: 360px) { .site-nav { padding-inline: 16px; gap: 8px; } .mobile-nav-actions { gap: 6px; } }
+
+/* Public discovery popover lives under body, outside the scrolling sidebar. */
+.discovery-popover { z-index: 100; overflow-y: auto; overscroll-behavior: contain; border: 1px solid var(--border); border-radius: 14px; background: var(--white); box-shadow: 0 12px 32px #152d3b24; scrollbar-width: thin; }
+.discovery-popover ul { list-style: none; margin: 0; padding: 5px; }
+.discovery-popover li { padding: 10px 12px; border-radius: 9px; cursor: pointer; }
+.discovery-popover li[aria-selected="true"] { background: rgba(200,241,105,.24); outline: 1px solid var(--border); }
+.discovery-popover strong, .discovery-popover small { display: block; }
+.discovery-popover strong { font-size: 13px; }
+.discovery-popover small { margin-top: 3px; color: var(--navy-soft); font-size: 11px; }
+.discovery-selection { display: grid; gap: 6px; }
+.discovery-selection .selected-tag { max-width: 100%; font-size: 11px; background: rgba(200,241,105,.16); }
+.discovery-browse summary, .discovery-availability summary { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 40px; list-style: none; cursor: pointer; font-size: 13px; font-weight: 750; }
+.discovery-browse summary::-webkit-details-marker, .discovery-availability summary::-webkit-details-marker { display: none; }
+.discovery-browse details[open] > summary span, .discovery-browse[open] > summary span, .discovery-availability[open] > summary > span > span { transform: rotate(180deg); }
+.discovery-group { border-top: 1px solid var(--border); }
+.discovery-group summary { font-size: 12px; }
+.discovery-group .chip-row { padding: 6px 0 12px; }
+.discovery-group .choice-chip { white-space: normal; text-align: left; padding: 7px 10px; font-size: 11px; }
+.discovery-availability-body { display: grid; gap: 14px; padding-top: 12px; }
+.discovery-availability summary > span { color: var(--navy-soft); font-size: 11px; font-weight: 500; }

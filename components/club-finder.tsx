@@ -1,8 +1,9 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
+import { DiscoveryInterests } from "@/components/discovery-interests";
 import { ClubCard } from "@/components/club-card";
-import type { Category, InterestGroup, SearchResult, University } from "@/lib/types";
+import type { Category, SearchResult, University } from "@/lib/types";
 
 
 
@@ -34,14 +35,12 @@ export function ClubFinder({ demo = false }: { demo?: boolean }) {
   const [result, setResult] = useState<(SearchResult & { queryKey: string }) | null>(null);
   const [page, setPage] = useState(1);
   const [retry, setRetry] = useState(0);
-  const interestGroups: InterestGroup[] = useMemo(() => Array.from(new Set(categoryOptions.map((c) => c.type_name))).map((name) => ({ name, interests: categoryOptions.filter((c) => c.type_name === name).map((c) => c.category_name) })), [categoryOptions]);
   const [universityQuery, setUniversityQuery] = useState("");
   const [university, setUniversity] = useState<University | null>(null);
   const [suggestionsOpen, setSuggestionsOpen] = useState(false);
   const [highlightedUniversity, setHighlightedUniversity] = useState(0);
   const [keyword, setKeyword] = useState("");
-  const [interestQuery, setInterestQuery] = useState("");
-  const [interestCategory, setInterestCategory] = useState("");
+  const [interestReset, setInterestReset] = useState(0);
   const [selectedInterests, setSelectedInterests] = useState<string[]>([]);
   const [slots, setSlots] = useState<AvailabilitySlot[]>([emptySlot(1)]);
   const nextSlotId = useRef(2);
@@ -78,19 +77,6 @@ export function ClubFinder({ demo = false }: { demo?: boolean }) {
   const filterCount = selectedInterests.length + activeSlots.length + Number(Boolean(keyword.trim()));
   const invalidSlots = slots.some((slot) => getSlotError(slot));
 
-  const visibleInterestGroups = useMemo(() => {
-    const query = interestQuery.trim().toLowerCase();
-    return interestGroups
-      .filter((group) => query || group.name === (interestCategory || interestGroups[0]?.name))
-      .map((group) => ({
-        ...group,
-        interests: group.interests.filter((interest) =>
-          `${group.name} ${interest} ${categoryOptions.find((t) => t.category_name === interest)?.search_aliases?.join(" ") ?? ""}`.toLowerCase().includes(query),
-        ),
-      }))
-      .filter((group) => group.interests.length > 0);
-  }, [interestQuery, interestCategory, interestGroups, categoryOptions]);
-
   const searchParams = new URLSearchParams({
     university: String(university?.university_id ?? ""), q: keyword.trim(), page: String(page),
     categories: categoryOptions.filter((c) => selectedInterests.includes(c.category_name)).map((c) => c.category_id).join(","),
@@ -115,8 +101,8 @@ export function ClubFinder({ demo = false }: { demo?: boolean }) {
   function resetFilters() {
     setPage(1); setResult(null);
     setKeyword("");
+    setInterestReset(n => n+1);
     setSelectedInterests([]);
-    setInterestQuery("");
     setSlots([emptySlot(nextSlotId.current++)]);
   }
 
@@ -225,27 +211,13 @@ export function ClubFinder({ demo = false }: { demo?: boolean }) {
               <section className="catalog-filter-section" aria-labelledby="interests-title">
                 <h3 id="interests-title">What are you interested in?</h3>
                 <p className="helper-text">Choose official Huddle tags. Club-created tags are searchable in the club search above.</p>
-                <label className="sr-only" htmlFor="interest-search">Search interests</label>
-                <input id="interest-search" type="search" className="text-input" placeholder="Try coding, hiking, volunteering…" value={interestQuery} onChange={(event) => setInterestQuery(event.target.value)} />
-                {selectedInterests.length > 0 && <div className="interest-selection">
-                  <div className="field-header"><span className="helper-text">{selectedInterests.length} selected</span><button type="button" className="catalog-text-button" onClick={() => { setSelectedInterests([]); setPage(1); }}>Clear</button></div>
-                  <div className="chip-row">{selectedInterests.map((interest) => <button type="button" className="selected-tag" aria-label={`Remove ${interest} filter`} key={interest} onClick={() => toggleInterest(interest)}>{interest} <span aria-hidden="true">×</span></button>)}</div>
-                </div>}
-                <div className="interest-category-list" role="group" aria-label="Interest categories">
-                  {categoryError && <p className="catalog-error" role="alert">{categoryError} <button className="catalog-text-button" onClick={() => setRetry((n) => n + 1)}>Try again</button></p>}
-                  {interestGroups.map((group) => <button type="button" className="interest-category-button" aria-pressed={!interestQuery.trim() && (interestCategory || interestGroups[0]?.name) === group.name} key={group.name} onClick={() => { setInterestCategory(group.name); setInterestQuery(""); }}>{group.name}</button>)}
-                </div>
-                <div className="catalog-interest-options">
-                  {visibleInterestGroups.map((group) => <fieldset className="catalog-interest-group" key={group.name}>
-                    <legend>{group.name}</legend>
-                    <div className="chip-row">{group.interests.map((interest) => <button type="button" className={`choice-chip ${selectedInterests.includes(interest) ? "selected" : ""}`} aria-pressed={selectedInterests.includes(interest)} key={interest} onClick={() => toggleInterest(interest)}>{selectedInterests.includes(interest) && <span aria-hidden="true">✓ </span>}{interest}</button>)}</div>
-                  </fieldset>)}
-                  {!visibleInterestGroups.length && <p className="helper-text" role="status">No interests match. Try another term or use the club search above.</p>}
-                </div>
+                <DiscoveryInterests key={interestReset} options={categoryOptions} selected={selectedInterests} error={categoryError} onToggle={toggleInterest} onClear={() => { setSelectedInterests([]); setPage(1); }} onRetry={() => setRetry(n => n+1)} />
               </section>
 
               <section className="catalog-filter-section" aria-labelledby="availability-title">
-                <h3 id="availability-title">When are you free?</h3>
+                <details className="discovery-availability">
+                <summary id="availability-title">When are you free? <span>{activeSlots.length ? `${activeSlots.length} active${invalidSlots ? " · check times" : ""}` : "Optional"} <span aria-hidden="true">⌄</span></span></summary>
+                <div className="discovery-availability-body">
                 <p className="helper-text">Choose your preferred days and time ranges. Add another slot for a different part of your week.</p>
                 {slots.map((slot, index) => {
                   const error = getSlotError(slot);
@@ -271,6 +243,7 @@ export function ClubFinder({ demo = false }: { demo?: boolean }) {
                   </fieldset>;
                 })}
                 <button type="button" className="secondary-button catalog-add-slot" disabled={slots.length >= 10} onClick={addSlot}>+ Add another time slot</button>
+                </div></details>
               </section>
             </fieldset>
           </aside>
