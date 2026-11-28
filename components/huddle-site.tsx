@@ -3,7 +3,7 @@
 import { useEffect } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { SiteHeader } from "@/components/site-header";
+import type { ReactNode } from "react";
 
 const featuredClubs = [
   { icon: "♫", name: "Campus Dance Collective", meta: "Arts · Recreation", meeting: "Tuesday at 6:00 PM" },
@@ -33,7 +33,7 @@ const categories = [
   ["☀", "Hobbies & Social", "Gaming, food, books, travel, crafts, special interests, and casual social groups."],
 ];
 
-export function HuddleSite() {
+export function HuddleSite({ header }: { header: ReactNode }) {
   const router = useRouter();
 
   // Preserve previously shared finder links now that discovery has its own page.
@@ -48,7 +48,7 @@ export function HuddleSite() {
 
   return (
     <>
-      <SiteHeader />
+      {header}
 
       <main>
         <section className="hero" id="home">

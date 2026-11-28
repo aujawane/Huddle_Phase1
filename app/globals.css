@@ -402,3 +402,54 @@ select.text-input { font: inherit; }
 .tag-status { margin: 0; padding: 14px 16px; font-size: 12px; line-height: 1.7; }
 @media (max-width: 620px) { .tag-chip { width: auto; padding: 9px 11px; } .tag-options { max-height: 270px; } .tag-dropdown-heading { padding: 10px 12px; } }
 .tag-option mark { color: inherit; background: rgba(200,241,105,.55); border-radius: 3px; }
+
+/* Shared account navigation keeps the initial label in the server-rendered HTML. */
+.nav-manager-link { display: inline-flex; align-items: center; min-height: 44px; white-space: nowrap; }
+.nav-account-action { display: inline-flex; margin: 0; }
+.nav-signout { min-height: 44px; padding: 0 10px; border: 0; border-left: 1px solid var(--border); background: transparent; font-size: inherit; font-weight: 700; cursor: pointer; white-space: nowrap; }
+.nav-signout:hover { text-decoration: underline; text-underline-offset: 4px; }
+@media (min-width: 981px) and (max-width: 1180px) { .nav-context-link { display: none; } .nav-links { gap: 20px; } }
+@media (max-width: 980px) { .mobile-nav-actions { gap: 14px; } .mobile-menu { display: inline-flex; justify-content: center; align-items: center; min-width: 36px; min-height: 44px; } }
+@media (max-width: 620px) {
+  .site-nav { padding: 12px 20px; gap: 12px; }
+  .site-nav[data-account-actions="true"] .mobile-about-link { display: none; }
+  .mobile-nav-actions { gap: 8px; font-size: 12px; }
+  .nav-signout { padding: 0 8px; }
+  .mobile-menu { min-width: 28px; }
+}
+
+/* Scope workspace refinements to the dashboard; editors and public cards retain their layout. */
+.section:has(> .manager-workspace > .club-workspace) { padding-block: clamp(32px, 5vw, 64px); }
+.manager-workspace:has(> .club-workspace) { max-width: 1200px; }
+.club-workspace { display: grid; gap: 32px; }
+.workspace-heading { display: flex; justify-content: space-between; align-items: center; gap: 24px; padding-bottom: 28px; border-bottom: 1px solid var(--border); }
+.workspace-identity { min-width: 0; }
+.workspace-identity .eyebrow { margin: 0 0 10px; }
+.manager-workspace .workspace-heading h1 { margin: 0; font-size: clamp(30px, 3.5vw, 42px); line-height: 1.15; letter-spacing: -1.2px; }
+.workspace-account { display: flex; flex-wrap: wrap; gap: 4px 7px; margin: 12px 0 0; color: var(--navy-soft); font-size: 13px; line-height: 1.7; overflow-wrap: anywhere; }
+.workspace-account strong { min-width: 0; font-weight: 600; }
+.workspace-create { flex-shrink: 0; gap: 8px; font-size: 14px; }
+.club-workspace .workspace-notice { margin: 0; }
+.workspace-clubs { display: grid; gap: 18px; }
+.manager-workspace .workspace-clubs > h2 { margin: 0; font-size: 18px; letter-spacing: -.3px; }
+.workspace-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 20px; align-items: stretch; }
+.workspace-grid[data-count="1"] { max-width: 420px; grid-template-columns: minmax(0, 1fr); }
+.workspace-grid[data-count="2"] { max-width: 840px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.workspace-card { display: flex; min-width: 0; flex-direction: column; align-items: flex-start; gap: 16px; padding: 24px; border: 1px solid var(--border); border-radius: 20px; background: var(--white); overflow-wrap: anywhere; }
+.workspace-status { padding: 6px 10px; border-radius: 999px; background: rgba(21,43,58,.07); font-size: 11px; font-weight: 750; text-transform: capitalize; }
+.workspace-status-active { background: rgba(200,241,105,.5); }
+.workspace-status-pending { background: rgba(200,182,255,.35); }
+.workspace-card h3 { margin: 0; font-size: 22px; line-height: 1.25; letter-spacing: -.6px; }
+.workspace-card p { margin: 0; color: var(--navy-soft); font-size: 14px; line-height: 1.75; }
+.workspace-card .secondary-button { margin-top: auto; min-height: 42px; padding-inline: 18px; font-size: 13px; }
+.workspace-empty { padding: clamp(28px, 5vw, 56px) 24px; border: 1px dashed var(--border); border-radius: 20px; text-align: center; }
+.manager-workspace .workspace-empty h2 { margin: 0 0 12px; font-size: 24px; letter-spacing: -.6px; line-height: 1.3; }
+.workspace-empty p { max-width: 420px; margin: auto; color: var(--navy-soft); font-size: 15px; line-height: 1.8; }
+@media (max-width: 620px) {
+  .club-workspace { gap: 24px; }
+  .workspace-heading { align-items: stretch; flex-direction: column; gap: 20px; padding-bottom: 24px; }
+  .workspace-create { align-self: flex-start; }
+  .workspace-grid, .workspace-grid[data-count="2"] { grid-template-columns: minmax(0, 1fr); }
+  .workspace-card { padding: 22px; }
+}
+@media (max-width: 360px) { .site-nav { padding-inline: 16px; gap: 8px; } .mobile-nav-actions { gap: 6px; } }
