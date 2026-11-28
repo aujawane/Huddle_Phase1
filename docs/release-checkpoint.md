@@ -1,5 +1,7 @@
 # Huddle integration and release checkpoint
 
+This is the historical pre-Preview checkpoint. The subsequent approved deployment, actual URL, configuration changes and verification are documented in [Preview release](preview-release.md).
+
 November 28, 2026 · America/Los_Angeles. Repository `aujawane/Huddle_Phase1`; branch `feature/searchable-club-tags`. Only Huddle Development `yftlnxqiqthfzeawxvzb` and Vercel `huddle-phase1` were inspected. Parfait was not accessed. No remote schema/history/settings change, merge, push, or deployment was performed. The owner separately approved this checkpoint's disposable hosted test run; those records were cleaned.
 
 **Result: application integration passes; a public deployment still needs configuration and approval.** This checkpoint prepares a local integration commit. The previous feature branch contained no commits beyond main: all hosted Auth/CRUD/tag work was still in the working tree, including migrations 0002–0005. A merge of that previous branch tip would have shipped none of it.

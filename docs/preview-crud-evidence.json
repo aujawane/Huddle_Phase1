@@ -1,0 +1,28 @@
+{
+  "project": "yftlnxqiqthfzeawxvzb",
+  "applicationOrigin": "https://huddle-phase1-git-feature-searchable-060cc4-aujawanes-projects.vercel.app",
+  "run": "cbfd6f7c-391e-4463-bb3c-fe25f25fefec",
+  "startedAt": "2026-11-28T21:06:17.568Z",
+  "checks": [
+    "password login, HttpOnly SSR cookies, browser refresh persistence",
+    "browser club creation and automatic authorized ownership",
+    "anonymous writes denied; cross-manager read/write/delete/ownership takeover denied; draft associations private",
+    "browser update of name/description, category assignment/removal, meeting/location/social changes persist after refresh",
+    "real private Storage upload, re-encoding, replacement, old-object cleanup, reload persistence, outsider denial",
+    "pending hidden; active club/profile/logo available anonymously",
+    "meeting deletion, location detachment, social link deletion, and category removal persist",
+    "confirmed browser club deletion and sign-out; protected workspace rejects signed-out visitor",
+    "hosted signup confirmation token consumed once; replay denied",
+    "real hosted recovery token, password update, and subsequent password sign-in",
+    "expired-session metadata triggers real refresh-token rotation through Next proxy and persists SSR session",
+    "real anonymous campus autocomplete, category/schedule filtering, and labeled demonstration profile",
+    "Google provider enabled; fixed-origin cancellation verified; account-owner consent still required for full Google verification",
+    "searchable official/custom tags, atomic draft creation, private provenance, no duplicates, 8/3 limits, official publication requirement, reuse, concurrent creation, discovery and refreshed removal verified"
+  ],
+  "clubId": 21,
+  "registrationUiResult": "Registration could not be completed. Please try again later, or contact Huddle if confirmation email is unavailable.",
+  "googleProviderEnabled": true,
+  "googleLoginCompleted": false,
+  "completedAt": "2026-11-28T21:08:04.689Z",
+  "cleanupErrors": []
+}

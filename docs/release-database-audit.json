@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-28T20:00:11.904Z",
+  "checkedAt": "2026-11-28T21:09:04.675Z",
   "project": {
     "ref": "yftlnxqiqthfzeawxvzb",
     "name": "Huddle"
@@ -66,7 +66,7 @@
     "emailConfirmationRequired": true,
     "passwordMinLength": 12,
     "siteUrl": "http://localhost:3000",
-    "redirectAllowlist": "http://localhost:3000/auth/callback,http://localhost:3000/auth/callback?flow=recovery,http://localhost:3000/auth/confirm,http://127.0.0.1:3200/auth/callback,http://127.0.0.1:3200/auth/callback?flow=recovery,http://127.0.0.1:3200/auth/confirm,https://huddle-phase1.vercel.app,https://huddle-phase1.vercel.app/auth/callback"
+    "redirectAllowlist": "http://localhost:3000/auth/callback,http://localhost:3000/auth/callback?flow=recovery,http://localhost:3000/auth/confirm,http://127.0.0.1:3200/auth/callback,http://127.0.0.1:3200/auth/callback?flow=recovery,http://127.0.0.1:3200/auth/confirm,https://huddle-phase1.vercel.app,https://huddle-phase1.vercel.app/auth/callback,https://huddle-phase1-git-feature-searchable-060cc4-aujawanes-projects.vercel.app/auth/callback,https://huddle-phase1-git-feature-searchable-060cc4-aujawanes-projects.vercel.app/auth/callback?flow=recovery,https://huddle-phase1-git-feature-searchable-060cc4-aujawanes-projects.vercel.app/auth/confirm"
   },
   "writesPerformed": false
 }

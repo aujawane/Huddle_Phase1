@@ -1,5 +1,7 @@
 # Huddle release preparation
 
+**Latest phase:** the separately approved protected Preview is deployed. See [actual Preview release and verification](preview-release.md). Its five branch-scoped Preview variables and exact callbacks are configured; the missing-variable state below describes the earlier checkpoint. Production remains unchanged and unapproved.
+
 **Current checkpoint:** [release-checkpoint.md](release-checkpoint.md) is the authoritative integration/Preview plan. Fresh audits confirm synchronized migrations 0001–0005 and an enabled Google provider, but **no Vercel project environment variables**. Local tests/build pass; source publication, hosted configuration and Preview/public Google acceptance remain gated. See [test results](release-test-results.json), [Vercel audit](release-vercel-audit.json), and [database audit](release-database-audit.json).
 
 ## Verified destination

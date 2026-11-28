@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-28T20:00:38.419767+00:00",
+  "checkedAt": "2026-11-28T21:09:07.537691+00:00",
   "project": {
     "id": "prj_moZRnJvNomJ6oniB04bW7bFI5p4x",
     "name": "huddle-phase1",
@@ -26,7 +26,54 @@
     ]
   },
   "productionUnchangedSincePriorAudit": true,
-  "variables": [],
+  "variables": [
+    {
+      "key": "HUDDLE_SITE_URL",
+      "target": [
+        "preview"
+      ],
+      "gitBranch": "feature/searchable-club-tags",
+      "type": "encrypted",
+      "canonicalOrigin": "https://huddle-phase1-git-feature-searchable-060cc4-aujawanes-projects.vercel.app"
+    },
+    {
+      "key": "NEXT_PUBLIC_SUPABASE_URL",
+      "target": [
+        "preview"
+      ],
+      "gitBranch": "feature/searchable-club-tags",
+      "type": "encrypted",
+      "isExactHuddleUrl": true
+    },
+    {
+      "key": "NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY",
+      "target": [
+        "preview"
+      ],
+      "gitBranch": "feature/searchable-club-tags",
+      "type": "encrypted",
+      "isPublicKeyFormat": true,
+      "matchesVerifiedLocalPublicKey": true
+    },
+    {
+      "key": "HUDDLE_DEMO_MODE",
+      "target": [
+        "preview"
+      ],
+      "gitBranch": "feature/searchable-club-tags",
+      "type": "encrypted",
+      "isExpectedValue": true
+    },
+    {
+      "key": "HUDDLE_ENABLE_REMOTE_WRITES",
+      "target": [
+        "preview"
+      ],
+      "gitBranch": "feature/searchable-club-tags",
+      "type": "encrypted",
+      "isExpectedValue": true
+    }
+  ],
   "requiredNames": [
     "HUDDLE_DEMO_MODE",
     "HUDDLE_ENABLE_REMOTE_WRITES",
@@ -34,7 +81,7 @@
     "NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY",
     "NEXT_PUBLIC_SUPABASE_URL"
   ],
-  "missingByEnvironment": {
+  "missingUnscopedByEnvironment": {
     "development": [
       "HUDDLE_DEMO_MODE",
       "HUDDLE_ENABLE_REMOTE_WRITES",
@@ -57,6 +104,7 @@
       "NEXT_PUBLIC_SUPABASE_URL"
     ]
   },
+  "missingForFeaturePreview": [],
   "writesPerformed": false,
   "secretValuesSaved": false
 }

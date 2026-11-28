@@ -1,7 +1,7 @@
 {
   "project": "yftlnxqiqthfzeawxvzb",
-  "run": "fbfa7978-f6bd-4315-9ad4-30381c68dba5",
-  "startedAt": "2026-11-28T19:57:38.320Z",
+  "run": "a7a80e4c-e877-4457-a84e-72644304dff0",
+  "startedAt": "2026-11-28T20:56:34.294Z",
   "checks": [
     "password login, HttpOnly SSR cookies, browser refresh persistence",
     "browser club creation and automatic authorized ownership",
@@ -18,10 +18,10 @@
     "Google provider enabled; fixed-origin cancellation verified; account-owner consent still required for full Google verification",
     "searchable official/custom tags, atomic draft creation, private provenance, no duplicates, 8/3 limits, official publication requirement, reuse, concurrent creation, discovery and refreshed removal verified"
   ],
-  "clubId": 15,
+  "clubId": 18,
   "registrationUiResult": "Registration could not be completed. Please try again later, or contact Huddle if confirmation email is unavailable.",
   "googleProviderEnabled": true,
   "googleLoginCompleted": false,
-  "completedAt": "2026-11-28T19:58:27.142Z",
+  "completedAt": "2026-11-28T20:57:24.143Z",
   "cleanupErrors": []
 }

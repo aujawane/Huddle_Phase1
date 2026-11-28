@@ -1,0 +1,238 @@
+{
+  "projectId": "prj_moZRnJvNomJ6oniB04bW7bFI5p4x",
+  "branch": "feature/searchable-club-tags",
+  "operations": [
+    {
+      "at": "2026-11-28T20:53:56.722545+00:00",
+      "operation": "bootstrap",
+      "result": {
+        "configuredNames": [
+          "HUDDLE_DEMO_MODE",
+          "HUDDLE_ENABLE_REMOTE_WRITES",
+          "NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY",
+          "NEXT_PUBLIC_SUPABASE_URL"
+        ],
+        "scope": "preview",
+        "gitBranch": "feature/searchable-club-tags",
+        "canonicalOrigin": null,
+        "managerWritesEnabled": false,
+        "productionVariablesUnchanged": true,
+        "protectionUnchanged": true
+      }
+    },
+    {
+      "at": "2026-11-28T20:54:08.220557+00:00",
+      "operation": "list",
+      "result": [
+        {
+          "uid": "dpl_LsxMq7e57Ee9L4vZ1UtacJJbTEx3",
+          "id": null,
+          "url": "huddle-phase1-mvunyrvly-aujawanes-projects.vercel.app",
+          "state": "BUILDING",
+          "readyState": "BUILDING",
+          "target": null,
+          "created": 1795899220522,
+          "meta": {
+            "githubCommitAuthorName": "Aditya Ujawane",
+            "githubCommitAuthorEmail": "aujawane@outlook.com",
+            "githubCommitMessage": "Integrate hosted Huddle auth, club management, and searchable tags",
+            "githubCommitOrg": "aujawane",
+            "githubCommitRef": "feature/searchable-club-tags",
+            "githubCommitRepo": "Huddle_Phase1",
+            "githubCommitSha": "a82879f13e66eeddcb25fb8d432973fba069e91e",
+            "githubDeployment": "1",
+            "githubOrg": "aujawane",
+            "githubRepo": "Huddle_Phase1",
+            "githubRepoOwnerType": "User",
+            "githubCommitRepoId": "1426436815",
+            "githubRepoId": "1426436815",
+            "githubRepoVisibility": "public",
+            "githubHost": "github.com",
+            "githubCommitAuthorLogin": "aujawane",
+            "githubCommitVerification": "unverified",
+            "repoPushedAt": "1795899218000",
+            "branchAlias": "huddle-phase1-git-feature-searchable-060cc4-aujawanes-projects.vercel.app"
+          }
+        }
+      ]
+    },
+    {
+      "at": "2026-11-28T20:54:26.307184+00:00",
+      "operation": "configure",
+      "result": {
+        "configuredNames": [
+          "HUDDLE_DEMO_MODE",
+          "HUDDLE_ENABLE_REMOTE_WRITES",
+          "HUDDLE_SITE_URL",
+          "NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY",
+          "NEXT_PUBLIC_SUPABASE_URL"
+        ],
+        "scope": "preview",
+        "gitBranch": "feature/searchable-club-tags",
+        "canonicalOrigin": "https://huddle-phase1-git-feature-searchable-060cc4-aujawanes-projects.vercel.app",
+        "managerWritesEnabled": true,
+        "productionVariablesUnchanged": true,
+        "protectionUnchanged": true
+      }
+    },
+    {
+      "at": "2026-11-28T20:55:46.846085+00:00",
+      "operation": "create",
+      "result": {
+        "id": "dpl_5tTnuJn4D2CBgm3KrgxDzvTJ9MXo",
+        "url": "huddle-phase1-ggccqlc4b-aujawanes-projects.vercel.app",
+        "readyState": "INITIALIZING",
+        "target": null,
+        "sourceSha": "a82879f13e66eeddcb25fb8d432973fba069e91e"
+      }
+    },
+    {
+      "at": "2026-11-28T20:56:03.586562+00:00",
+      "operation": "inspect",
+      "result": {
+        "id": "dpl_5tTnuJn4D2CBgm3KrgxDzvTJ9MXo",
+        "url": "huddle-phase1-ggccqlc4b-aujawanes-projects.vercel.app",
+        "readyState": "BUILDING",
+        "target": null,
+        "alias": [
+          "huddle-phase1-git-feature-searchable-060cc4-aujawanes-projects.vercel.app"
+        ],
+        "automaticAliases": [
+          "huddle-phase1-git-feature-searchable-060cc4-aujawanes-projects.vercel.app"
+        ],
+        "aliasAssigned": false,
+        "aliasError": null,
+        "errorCode": null,
+        "errorMessage": null,
+        "gitSource": {
+          "type": "github",
+          "repoId": 1426436815,
+          "ref": "feature/searchable-club-tags",
+          "sha": "a82879f13e66eeddcb25fb8d432973fba069e91e"
+        },
+        "meta": {
+          "githubCommitAuthorName": "Aditya Ujawane",
+          "githubCommitAuthorEmail": "aujawane@outlook.com",
+          "githubCommitMessage": "Integrate hosted Huddle auth, club management, and searchable tags",
+          "githubCommitOrg": "aujawane",
+          "githubCommitRef": "feature/searchable-club-tags",
+          "githubCommitRepo": "Huddle_Phase1",
+          "githubCommitSha": "a82879f13e66eeddcb25fb8d432973fba069e91e",
+          "githubDeployment": "1",
+          "githubOrg": "aujawane",
+          "githubRepo": "Huddle_Phase1",
+          "githubRepoOwnerType": "User",
+          "githubCommitRepoId": "1426436815",
+          "githubRepoId": "1426436815",
+          "githubRepoVisibility": "public",
+          "githubHost": "github.com",
+          "githubCommitAuthorLogin": "aujawane",
+          "githubCommitVerification": "unverified",
+          "branchAlias": "huddle-phase1-git-feature-searchable-060cc4-aujawanes-projects.vercel.app"
+        },
+        "createdAt": 1795899346603,
+        "ready": 1795899347678,
+        "inspectorUrl": "https://vercel.com/aujawanes-projects/huddle-phase1/5tTnuJn4D2CBgm3KrgxDzvTJ9MXo"
+      }
+    },
+    {
+      "at": "2026-11-28T20:56:24.983830+00:00",
+      "operation": "inspect",
+      "result": {
+        "id": "dpl_5tTnuJn4D2CBgm3KrgxDzvTJ9MXo",
+        "url": "huddle-phase1-ggccqlc4b-aujawanes-projects.vercel.app",
+        "readyState": "BUILDING",
+        "target": null,
+        "alias": [
+          "huddle-phase1-git-feature-searchable-060cc4-aujawanes-projects.vercel.app"
+        ],
+        "automaticAliases": [
+          "huddle-phase1-git-feature-searchable-060cc4-aujawanes-projects.vercel.app"
+        ],
+        "aliasAssigned": false,
+        "aliasError": null,
+        "errorCode": null,
+        "errorMessage": null,
+        "gitSource": {
+          "type": "github",
+          "repoId": 1426436815,
+          "ref": "feature/searchable-club-tags",
+          "sha": "a82879f13e66eeddcb25fb8d432973fba069e91e"
+        },
+        "meta": {
+          "githubCommitAuthorName": "Aditya Ujawane",
+          "githubCommitAuthorEmail": "aujawane@outlook.com",
+          "githubCommitMessage": "Integrate hosted Huddle auth, club management, and searchable tags",
+          "githubCommitOrg": "aujawane",
+          "githubCommitRef": "feature/searchable-club-tags",
+          "githubCommitRepo": "Huddle_Phase1",
+          "githubCommitSha": "a82879f13e66eeddcb25fb8d432973fba069e91e",
+          "githubDeployment": "1",
+          "githubOrg": "aujawane",
+          "githubRepo": "Huddle_Phase1",
+          "githubRepoOwnerType": "User",
+          "githubCommitRepoId": "1426436815",
+          "githubRepoId": "1426436815",
+          "githubRepoVisibility": "public",
+          "githubHost": "github.com",
+          "githubCommitAuthorLogin": "aujawane",
+          "githubCommitVerification": "unverified",
+          "branchAlias": "huddle-phase1-git-feature-searchable-060cc4-aujawanes-projects.vercel.app"
+        },
+        "createdAt": 1795899346603,
+        "ready": 1795899347678,
+        "inspectorUrl": "https://vercel.com/aujawanes-projects/huddle-phase1/5tTnuJn4D2CBgm3KrgxDzvTJ9MXo"
+      }
+    },
+    {
+      "at": "2026-11-28T20:57:09.461957+00:00",
+      "operation": "inspect",
+      "result": {
+        "id": "dpl_5tTnuJn4D2CBgm3KrgxDzvTJ9MXo",
+        "url": "huddle-phase1-ggccqlc4b-aujawanes-projects.vercel.app",
+        "readyState": "READY",
+        "target": null,
+        "alias": [
+          "huddle-phase1-git-feature-searchable-060cc4-aujawanes-projects.vercel.app"
+        ],
+        "automaticAliases": [
+          "huddle-phase1-git-feature-searchable-060cc4-aujawanes-projects.vercel.app"
+        ],
+        "aliasAssigned": true,
+        "aliasError": null,
+        "errorCode": null,
+        "errorMessage": null,
+        "gitSource": {
+          "type": "github",
+          "repoId": 1426436815,
+          "ref": "feature/searchable-club-tags",
+          "sha": "a82879f13e66eeddcb25fb8d432973fba069e91e"
+        },
+        "meta": {
+          "githubCommitAuthorName": "Aditya Ujawane",
+          "githubCommitAuthorEmail": "aujawane@outlook.com",
+          "githubCommitMessage": "Integrate hosted Huddle auth, club management, and searchable tags",
+          "githubCommitOrg": "aujawane",
+          "githubCommitRef": "feature/searchable-club-tags",
+          "githubCommitRepo": "Huddle_Phase1",
+          "githubCommitSha": "a82879f13e66eeddcb25fb8d432973fba069e91e",
+          "githubDeployment": "1",
+          "githubOrg": "aujawane",
+          "githubRepo": "Huddle_Phase1",
+          "githubRepoOwnerType": "User",
+          "githubCommitRepoId": "1426436815",
+          "githubRepoId": "1426436815",
+          "githubRepoVisibility": "public",
+          "githubHost": "github.com",
+          "githubCommitAuthorLogin": "aujawane",
+          "githubCommitVerification": "unverified",
+          "branchAlias": "huddle-phase1-git-feature-searchable-060cc4-aujawanes-projects.vercel.app",
+          "lambdaRuntimeStats": "{\"nodejs\":3}"
+        },
+        "createdAt": 1795899346603,
+        "ready": 1795899390811,
+        "inspectorUrl": "https://vercel.com/aujawanes-projects/huddle-phase1/5tTnuJn4D2CBgm3KrgxDzvTJ9MXo"
+      }
+    }
+  ]
+}

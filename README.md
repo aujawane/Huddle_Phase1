@@ -56,4 +56,6 @@ See [architecture, backend, SQL, and security decisions](docs/architecture.md), 
 
 Managers now select searchable official/custom tags instead of a checkbox grid. The official library contains 70 tags in eight groups; pending custom names are created atomically on Save, with eight total/three custom limits and one official required to publish. Public keyword search includes assigned custom tags. [Architecture and SQL examples](docs/searchable-tags.md) document normalization, legacy preservation and private provenance.
 
-Release checkpoint: [integration audit, current Git preparation, exact missing Vercel settings, Preview OAuth plan and approval checklist](docs/release-checkpoint.md). The application passes all automated checks; the current Vercel project has no configured application environment variables and has not been redeployed.
+Release checkpoint: [integration audit, current Git preparation, exact missing Vercel settings, Preview OAuth plan and approval checklist](docs/release-checkpoint.md). That historical checkpoint was followed by the separately approved [protected Preview release](docs/preview-release.md). All five variables are now configured only for the feature-branch Preview; Production is unchanged.
+
+Protected Preview: [open Huddle](https://huddle-phase1-git-feature-searchable-060cc4-aujawanes-projects.vercel.app). Start Google sign-in on this stable origin. Vercel access is required while Preview protection remains enabled. [Deployment and verification evidence](docs/preview-release.md).

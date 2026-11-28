@@ -7,6 +7,7 @@ import json
 from pathlib import Path
 import re
 import subprocess
+import sys
 
 ROOT=Path(__file__).resolve().parents[2]
 def git(*args):
@@ -29,7 +30,7 @@ def main():
         for encoded in re.findall(r'eyJ[A-Za-z0-9_-]+\.([A-Za-z0-9_-]+)\.[A-Za-z0-9_-]+',text):
             try: payload=json.loads(base64.urlsafe_b64decode(encoded+'='*(-len(encoded)%4)))
             except (ValueError,UnicodeDecodeError): continue
-            if payload.get('role')=='service_role':findings.append({'path':name,'kind':'privileged JWT'})
+            if payload.get('role')!='anon':findings.append({'path':name,'kind':'credential JWT'})
     app_paths=[p for p in paths if p.startswith(('app/','components/','lib/')) and p.endswith(('.ts','.tsx'))]
     forbidden_imports=[]
     for name in app_paths:
@@ -37,7 +38,7 @@ def main():
     staged=git('diff','--cached','--name-only').splitlines()
     private_ignored={name:subprocess.run(['git','check-ignore','--quiet',name],cwd=ROOT).returncode==0 for name in ['.env.local','.vercel/project.json','.huddle-tests/run.json','supabase/.temp/project-ref','scripts/__pycache__/test_tag_concurrency.cpython-313.pyc']}
     result={'checkedAt':datetime.datetime.now(datetime.timezone.utc).isoformat(),'phase':'working tree inspected before local integration commit','branch':git('branch','--show-current').strip(),'baseCommit':git('rev-parse','HEAD').strip(),'mainCommit':git('rev-parse','main').strip(),'mainDivergence':git('rev-list','--left-right','--count','main...HEAD').strip(),'unstagedTracked':git('diff','--name-only').splitlines(),'untracked':git('ls-files','--others','--exclude-standard').splitlines(),'stagedAtAudit':staged,'candidateFileCount':len(files),'privateArtifactsIgnored':private_ignored,'suspectedSecrets':findings,'adminImportsInApplication':forbidden_imports,'scanLimitations':'Deterministic token/private-key scan; not a guarantee against all secret formats. No matching values are emitted.'}
-    (ROOT/'docs/release-git-audit.json').write_text(json.dumps(result,indent=2)+'\n')
+    (ROOT/('docs/preview-git-audit.json' if '--preview' in sys.argv else 'docs/release-git-audit.json')).write_text(json.dumps(result,indent=2)+'\n')
     print(json.dumps({k:v for k,v in result.items() if k not in ['unstagedTracked','untracked','stagedAtAudit']},indent=2))
     if findings or forbidden_imports or not all(private_ignored.values()):raise SystemExit(1)
 

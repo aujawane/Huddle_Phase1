@@ -1,0 +1,51 @@
+{
+  "checkedAt": "2026-11-28T21:11:11.065665+00:00",
+  "previewOrigin": "https://huddle-phase1-git-feature-searchable-060cc4-aujawanes-projects.vercel.app",
+  "deploymentId": "dpl_5tTnuJn4D2CBgm3KrgxDzvTJ9MXo",
+  "applicationSourceSha": "a82879f13e66eeddcb25fb8d432973fba069e91e",
+  "deploymentStatus": "READY",
+  "stableAliasAssigned": true,
+  "gitBranchPushed": "feature/searchable-club-tags",
+  "mainMerged": false,
+  "productionChanged": false,
+  "googleVerification": {
+    "method": "owner confirmation in chat",
+    "requestedChecks": [
+      "Google consent/login",
+      "return to manager on the same Preview hostname",
+      "refresh session persistence",
+      "sign out to login"
+    ],
+    "ownerResponse": "works",
+    "automatedConsent": false
+  },
+  "tests": {
+    "unitPassed": 16,
+    "localDesktopMobileBrowserPassed": 16,
+    "localServerHostedBackendPassed": 5,
+    "actualVercelPreviewBrowserPassed": 5,
+    "previewRun": "cbfd6f7c-391e-4463-bb3c-fe25f25fefec",
+    "previewCleanupErrors": [],
+    "sqlSecurityMigrationConcurrency": "passed, disposable local PostgreSQL only",
+    "typecheck": "passed",
+    "lint": "passed",
+    "productionBuild": "passed locally and on Vercel"
+  },
+  "temporaryAliasAccessRevoked": true,
+  "projectWideAutomationBypassCreated": false,
+  "protectionEnabled": true,
+  "productionVariablesUnchanged": true,
+  "schemaOrMigrationChanges": false,
+  "pendingMigrations": [],
+  "originalCategoryIdsAndAssignmentsPreserved": true,
+  "tags": {
+    "official": 70,
+    "legacy": 74,
+    "leftoverTestCustom": 0
+  },
+  "remainingLimitations": [
+    "Preview requires authorized Vercel access",
+    "Password email delivery remains deferred; Google is primary",
+    "Production release needs separate approval"
+  ]
+}

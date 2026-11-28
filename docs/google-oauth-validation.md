@@ -1,5 +1,7 @@
 # Google OAuth implementation and verification status
 
+**Preview update:** the owner confirmed the requested real Google sign-in, same-Preview-host return, refresh persistence and sign-out sequence works. The exact URL and evidence distinctions are in [Preview release](preview-release.md). This human confirmation is separate from automated password-based CRUD tests.
+
 November 28, 2026, America/Los_Angeles. Target: Huddle Development `yftlnxqiqthfzeawxvzb`.
 
 **Historical OAuth implementation phase:** the user chose **“Finish local changes; configuration later.”** At that inspection Google was disabled with no client configured. The later searchable-tag hosted regression observes `googleProviderEnabled: true`; see [current validation](validation.md) and [hosted evidence](hosted-crud-evidence.json). This tag work did not change Auth configuration or repeat account-owner consent. Its real consent, callback exchange, resulting Google Auth UUID, and Google-authenticated CRUD have **not** been verified. Password fixtures and generated email tokens are not substitutes for that evidence.

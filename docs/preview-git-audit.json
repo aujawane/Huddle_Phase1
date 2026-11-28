@@ -1,0 +1,51 @@
+{
+  "checkedAt": "2026-11-28T21:11:11.259032+00:00",
+  "phase": "working tree inspected before local integration commit",
+  "branch": "feature/searchable-club-tags",
+  "baseCommit": "a82879f13e66eeddcb25fb8d432973fba069e91e",
+  "mainCommit": "577ad4d6b65e2becd394e0dafebfe253fb539cd6",
+  "mainDivergence": "0\t1",
+  "unstagedTracked": [
+    "README.md",
+    "docs/architecture.md",
+    "docs/google-oauth-validation.md",
+    "docs/hosted-crud-evidence.json",
+    "docs/hosted-final-state.json",
+    "docs/release-checkpoint.md",
+    "docs/release-database-audit.json",
+    "docs/release-readiness.md",
+    "docs/release-vercel-audit.json",
+    "docs/screenshots/tags-manager-desktop.png",
+    "docs/screenshots/tags-manager-mobile.png",
+    "docs/validation.md",
+    "playwright.hosted.config.ts",
+    "scripts/release/audit-working-tree.py",
+    "scripts/release/inspect-vercel.py",
+    "tests/hosted/huddle.spec.ts"
+  ],
+  "untracked": [
+    "docs/preview-access-verification.json",
+    "docs/preview-auth-configuration.json",
+    "docs/preview-crud-evidence.json",
+    "docs/preview-deployment.json",
+    "docs/preview-protection-postflight.json",
+    "docs/preview-release-results.json",
+    "docs/preview-release.md",
+    "scripts/release/configure-preview-auth.ts",
+    "scripts/release/preview-vercel.py",
+    "scripts/release/test-preview.py",
+    "tests/hosted/fixtures.ts"
+  ],
+  "stagedAtAudit": [],
+  "candidateFileCount": 161,
+  "privateArtifactsIgnored": {
+    ".env.local": true,
+    ".vercel/project.json": true,
+    ".huddle-tests/run.json": true,
+    "supabase/.temp/project-ref": true,
+    "scripts/__pycache__/test_tag_concurrency.cpython-313.pyc": true
+  },
+  "suspectedSecrets": [],
+  "adminImportsInApplication": [],
+  "scanLimitations": "Deterministic token/private-key scan; not a guarantee against all secret formats. No matching values are emitted."
+}

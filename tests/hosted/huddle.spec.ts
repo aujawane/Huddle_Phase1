@@ -1,4 +1,5 @@
-import { test, expect, type Page } from "@playwright/test";
+import type { Page } from "@playwright/test";
+import { test, expect, newTestContext, authorizePreviewContext, previewRequestHeaders, testOrigin } from "./fixtures";
 import { createClient, type SupabaseClient } from "@supabase/supabase-js";
 import { randomUUID } from "node:crypto";
 import { mkdir, writeFile } from "node:fs/promises";
@@ -12,7 +13,7 @@ const prefix = `HUDDLE TEST ${run.slice(0, 8)}`;
 const users: Account[] = [];
 const clubs: number[] = [];
 const clubOwners = new Map<number, Account>();
-const evidence: Record<string, unknown> = { project: ref, run, startedAt: new Date().toISOString(), checks: [] };
+const evidence: Record<string, unknown> = { project: ref, applicationOrigin:testOrigin, run, startedAt: new Date().toISOString(), checks: [] };
 const checks = evidence.checks as string[];
 let admin: SupabaseClient, owner: Account, outsider: Account;
 let campus: number, category: number;
@@ -98,7 +99,7 @@ test.afterAll(async () => {
     }
   }
   evidence.completedAt = new Date().toISOString(); evidence.cleanupErrors = cleanup;
-  await writeFile("docs/hosted-crud-evidence.json", JSON.stringify(evidence, null, 2) + "\n");
+  await writeFile(process.env.HUDDLE_PREVIEW_ORIGIN?"docs/preview-crud-evidence.json":"docs/hosted-crud-evidence.json", JSON.stringify(evidence, null, 2) + "\n");
   expect(cleanup, "Disposable test data cleanup").toEqual([]);
 });
 
@@ -141,7 +142,7 @@ test("real manager browser lifecycle, persistence, visibility, and two-account i
   expect((await anonymous.rpc("save_club", { p_club_id: id, p_data: attack })).error).not.toBeNull();
   expect((await anonymous.from("club").insert({ university_id: campus, name: `${prefix} denied` })).error).not.toBeNull();
   expect((await outsider.client.from("club_manager").insert({ club_id: id, manager_id: 1 })).error).not.toBeNull();
-  const otherContext = await browser.newContext(); const other = await otherContext.newPage();
+  const otherContext = await newTestContext(browser); const other = await otherContext.newPage();
   await login(other, outsider); await other.goto(`/manager/clubs/${id}`); await expect(other.getByRole("heading", { name: "We couldn’t find that page." })).toBeVisible();
   await otherContext.close();
   checks.push("anonymous writes denied; cross-manager read/write/delete/ownership takeover denied; draft associations private");
@@ -194,12 +195,12 @@ test("real manager browser lifecycle, persistence, visibility, and two-account i
 
   await page.getByLabel("Listing status").selectOption("active"); await save(page);
   expect((await anonymous.rpc("club_document", { p_club_id: id })).data.name).toBe(`${prefix} Updated`);
-  const publicPage = await browser.newPage(); await publicPage.goto(`/clubs/${id}`);
+  const publicContext=await newTestContext(browser); const publicPage = await publicContext.newPage(); await publicPage.goto(`/clubs/${id}`);
   await expect(publicPage.getByRole("heading", { name: `${prefix} Updated` })).toBeVisible();
   await expect(publicPage.getByRole("img", { name: `${prefix} Updated logo` })).toBeVisible();
   await expect.poll(() => publicPage.getByRole("img", { name: `${prefix} Updated logo` }).evaluate((image) => (image as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
-  const imageResponse = await publicPage.request.get(`/api/clubs/${id}/logo`); expect(imageResponse.status()).toBe(200); expect(imageResponse.headers()["content-type"]).toBe("image/webp"); expect(imageResponse.headers()["cache-control"]).toContain("no-store");
-  await publicPage.close();
+  const imageResponse = await fetch(`${testOrigin}/api/clubs/${id}/logo`,{headers:previewRequestHeaders(),redirect:"manual"}); expect(imageResponse.status).toBe(200); expect(imageResponse.headers.get("content-type")).toBe("image/webp"); expect(imageResponse.headers.get("cache-control")).toContain("no-store");
+  await publicContext.close();
   expect((await anonymous.storage.from("huddle-club-logos").download(secondLogo)).error).toBeNull();
   checks.push("pending hidden; active club/profile/logo available anonymously");
   await page.goto(`/manager/clubs/${id}`); await page.getByRole("button", { name: "Remove meeting 1", exact: true }).click();
@@ -229,7 +230,7 @@ test("real confirmation, recovery, and refresh; registration handles provider em
   await page.getByRole("button", { name: "Create account", exact: true }).click();
   await expect(page.locator('[role="status"], .catalog-error[role="alert"]').first()).toBeVisible();
   evidence.registrationUiResult = await page.locator('[role="status"], .catalog-error[role="alert"]').first().textContent();
-  const generated = await admin.auth.admin.generateLink({ type: "signup", email, password, options: { redirectTo: "http://127.0.0.1:3200/auth/confirm" } });
+  const generated = await admin.auth.admin.generateLink({ type: "signup", email, password, options: { redirectTo: `${testOrigin}/auth/confirm` } });
   expect(generated.error).toBeNull();
   if (!generated.data.user || !generated.data.properties) throw new Error("Disposable confirmation generation failed.");
   const user = { id: generated.data.user.id, email, password, client: createClient(config.url, config.key, { auth: { persistSession: false, autoRefreshToken: false } }) };
@@ -256,13 +257,14 @@ test("real confirmation, recovery, and refresh; registration handles provider em
   session.expires_at = Math.floor(Date.now() / 1000) - 60;
   const value = "base64-" + Buffer.from(JSON.stringify(session)).toString("base64url");
   await page.context().clearCookies();
+  await authorizePreviewContext(page.context());
   const base = parts[0].name.replace(/\.\d+$/, "");
   const chunks = value.match(/.{1,3000}/g)!;
-  await page.context().addCookies(chunks.map((chunk,i) => ({ name: chunks.length > 1 ? `${base}.${i}` : base, value: chunk, domain: "127.0.0.1", path: "/", httpOnly: true, sameSite: "Lax" as const })));
+  await page.context().addCookies(chunks.map((chunk,i) => ({ name: chunks.length > 1 ? `${base}.${i}` : base, value: chunk, domain: new URL(testOrigin).hostname, path: "/", secure: testOrigin.startsWith("https:"), httpOnly: true, sameSite: "Lax" as const })));
   await page.goto("/manager"); await expect(page.getByRole("heading", { name: "Club workspace" })).toBeVisible();
   const refreshed = (await page.context().cookies()).filter((c) => c.name.startsWith(base)).sort((a,b) => a.name.localeCompare(b.name)).map((c) => c.value).join("");
   const refreshedSession = JSON.parse(Buffer.from(refreshed.slice(7), "base64url").toString());
-  expect(refreshedSession.refresh_token).not.toBe(session.refresh_token);
+  expect(refreshedSession.refresh_token!==session.refresh_token).toBe(true);
   checks.push("expired-session metadata triggers real refresh-token rotation through Next proxy and persists SSR session");
 });
 
@@ -283,11 +285,11 @@ test("public discovery uses the real labeled demonstration record", async ({ pag
   checks.push("real anonymous campus autocomplete, category/schedule filtering, and labeled demonstration profile");
 });
 
-test("Google entry point preserves provider-disabled and canceled-login boundaries", async ({ page, request }) => {
-  const canceled = await request.get("/auth/callback?error=access_denied&error_description=untrusted-text&next=https://attacker.example", { maxRedirects: 0 });
-  expect(canceled.status()).toBe(307);
-  expect(canceled.headers().location).toBe("http://127.0.0.1:3200/manager/login?error=oauth");
-  expect(canceled.headers()["referrer-policy"]).toBe("no-referrer");
+test("Google entry point preserves provider-disabled and canceled-login boundaries", async ({ page }) => {
+  const canceled = await fetch(`${testOrigin}/auth/callback?error=access_denied&error_description=untrusted-text&next=https://attacker.example`, { redirect:"manual", headers: previewRequestHeaders() });
+  expect(canceled.status).toBe(307);
+  expect(canceled.headers.get("location")).toBe(`${testOrigin}/manager/login?error=oauth`);
+  expect(canceled.headers.get("referrer-policy")).toBe("no-referrer");
   const settings = await fetch(`${config.url}/auth/v1/settings`, { headers: { apikey: config.key } }).then((response) => response.json());
   evidence.googleProviderEnabled = settings.external?.google === true;
   evidence.googleLoginCompleted = false;
@@ -301,7 +303,7 @@ test("Google entry point preserves provider-disabled and canceled-login boundari
   }
 });
 
-test("searchable tags persist, reuse atomically, enforce limits and keep pending origins private", async ({ page, request, browser }) => {
+test("searchable tags persist, reuse atomically, enforce limits and keep pending origins private", async ({ page, browser }) => {
   const suffix=run.slice(0,8), customName=`Robotics Teams ${suffix}`;
   await login(page,owner); await page.getByRole("link",{name:"+ Create a club"}).click();
   await page.getByLabel("Club name",{exact:true}).fill(`${prefix} Tag Origin`);
@@ -318,7 +320,7 @@ test("searchable tags persist, reuse atomically, enforce limits and keep pending
   const saved=(await owner.client.rpc("club_document",{p_club_id:id})).data;
   const custom=saved.categories.find((t:{tag_origin:string})=>t.tag_origin==='custom');
   expect(custom.category_name).toBe(customName); expect(custom.origin_club_name).toBeNull();
-  const search=await request.get(`/api/tags?q=${encodeURIComponent(customName)}`);
+  const search=await fetch(`${testOrigin}/api/tags?q=${encodeURIComponent(customName)}`,{headers:previewRequestHeaders(),redirect:"manual"});
   const result=await search.json(); expect(result.tags[0].tag_origin).toBe("custom"); expect(result.tags[0].origin_club_name).toBeNull();
   expect(JSON.stringify(result)).not.toContain(`${prefix} Tag Origin`);
   expect((await anonymous.from("category").select("origin_club_id")).error?.code).toBe("42501");
@@ -358,7 +360,7 @@ test("searchable tags persist, reuse atomically, enforce limits and keep pending
   const ids=(await owner.client.rpc("club_document",{p_club_id:id})).data.categories.filter((t:{tag_origin:string})=>t.tag_origin==='custom').map((t:{category_id:number})=>t.category_id);
   await owner.client.rpc("save_club",{p_club_id:id,p_data:{...base,status:"active",categories:[category,...ids]}});
   const discovered=await anonymous.rpc("search_clubs",{p_university_id:campus,p_query:shared}); expect(discovered.data.clubs.some((c:{club_id:number})=>c.club_id===id)).toBe(true);
-  const studentContext=await browser.newContext(); const student=await studentContext.newPage();
+  const studentContext=await newTestContext(browser); const student=await studentContext.newPage();
   await student.goto("/find-clubs"); await student.getByRole("combobox",{name:"Your university"}).fill("sdsu");
   await student.getByRole("option",{name:/San Diego State/}).click(); await student.getByLabel("Search for a specific club").fill(shared);
   await expect(student.getByRole("heading",{name:`${prefix} Tag Origin`,exact:true})).toBeVisible();
