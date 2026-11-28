@@ -1,8 +1,8 @@
 {
   "project": "yftlnxqiqthfzeawxvzb",
   "applicationOrigin": "https://huddle-phase1-git-feature-searchable-060cc4-aujawanes-projects.vercel.app",
-  "run": "cbfd6f7c-391e-4463-bb3c-fe25f25fefec",
-  "startedAt": "2026-11-28T21:06:17.568Z",
+  "run": "03cf2508-870a-4130-950e-b3230e82f252",
+  "startedAt": "2026-11-28T21:53:33.530Z",
   "checks": [
     "password login, HttpOnly SSR cookies, browser refresh persistence",
     "browser club creation and automatic authorized ownership",
@@ -17,12 +17,13 @@
     "expired-session metadata triggers real refresh-token rotation through Next proxy and persists SSR session",
     "real anonymous campus autocomplete, category/schedule filtering, and labeled demonstration profile",
     "Google provider enabled; fixed-origin cancellation verified; account-owner consent still required for full Google verification",
-    "searchable official/custom tags, atomic draft creation, private provenance, no duplicates, 8/3 limits, official publication requirement, reuse, concurrent creation, discovery and refreshed removal verified"
+    "searchable official/custom tags, atomic draft creation, private provenance, no duplicates, 8/3 limits, official publication requirement, reuse, concurrent creation, discovery and refreshed removal verified",
+    "real deployed anonymous/authenticated homepage and finder labels, SSR initial label, refresh persistence, Manage Club/sign-in links, responsive one/two club screenshots, Create/Edit/Sign Out verified"
   ],
-  "clubId": 21,
+  "clubId": 29,
   "registrationUiResult": "Registration could not be completed. Please try again later, or contact Huddle if confirmation email is unavailable.",
   "googleProviderEnabled": true,
   "googleLoginCompleted": false,
-  "completedAt": "2026-11-28T21:08:04.689Z",
+  "completedAt": "2026-11-28T21:55:45.993Z",
   "cleanupErrors": []
 }

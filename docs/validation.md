@@ -56,3 +56,8 @@ Google-specific implementation/evidence and pending real verification: [Google O
 - Hosted screenshots were visually inspected: [desktop manager](screenshots/tags-manager-desktop.png), [mobile manager](screenshots/tags-manager-mobile.png). They show clearly labeled disposable test clubs. Separate `*-demo.png` screenshots show only the test fixture and are not hosted evidence.
 - `npm test`: 16 pass. `npm run test:e2e`: 16 pass across desktop/mobile. `npm run lint`, `npm run typecheck`, production build and `git diff --check` pass. Test-only esbuild is explicitly declared at the existing installed version; dependency metadata reports zero known vulnerabilities, with the previously documented ESLint plugin peer warnings.
 - No feature blocker remains after migration approval. Production/Vercel release remains a separate approval. Custom-name screening is a basic deterministic safeguard, not comprehensive moderation. No Auth implementation/provider setting was changed for this feature.
+
+
+## Deployed workspace/navigation acceptance (November 28, 2026)
+
+Preview source `7e7ba01` passed six actual hosted browser scenarios with ordinary Supabase manager sessions, including Create/Edit/Sign Out, tags, meetings, logos, discovery and authorization checks. The owner confirmed real Google login, Manage Club navigation, refresh persistence and logout. Local checks passed: 21 UI tests, 16 unit tests, lint, typecheck and production build. Twelve deployed desktop/mobile screenshots and the exact source/deployment/cleanup evidence are indexed in [UI Preview verification](ui-preview-verification.md). No Production, migration, RLS or Auth configuration changes occurred. [Production recommendation](production-release-recommendation.md) requires separate approval.

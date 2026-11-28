@@ -68,7 +68,7 @@ test.beforeAll(async () => {
 test.afterAll(async () => {
   const cleanup: string[] = [];
   if (admin) {
-    for (const account of [owner, outsider].filter(Boolean)) {
+    for (const account of users) {
       const owned = await account.client.from("club_manager").select("club_id");
       const ids = (owned.data ?? []).map((a) => a.club_id);
       if (ids.length) {
@@ -379,4 +379,50 @@ test("searchable tags persist, reuse atomically, enforce limits and keep pending
   await page.getByRole("button",{name:`Remove ${shared} tag`,exact:true}).click(); await save(page);
   expect((await owner.client.rpc("club_document",{p_club_id:id})).data.categories.every((t:{tag_origin:string})=>t.tag_origin==='official')).toBe(true);
   checks.push("searchable official/custom tags, atomic draft creation, private provenance, no duplicates, 8/3 limits, official publication requirement, reuse, concurrent creation, discovery and refreshed removal verified");
+});
+
+test("deployed UI navigation and one/multiple club layouts use real sessions",async({page,browser})=>{
+  const folder="docs/screenshots/ui-preview";await mkdir(folder,{recursive:true});
+  const visitorContext=await newTestContext(browser);const visitor=await visitorContext.newPage();
+  for(const [device,viewport] of [["desktop",{width:1440,height:1000}],["mobile",{width:390,height:844}]] as const){
+    await visitor.setViewportSize(viewport);
+    for(const [path,name] of [["/","homepage"],["/find-clubs","finder"]]){
+      await visitor.goto(path);await expect(visitor.getByRole("link",{name:"Manage a Club",exact:true})).toHaveAttribute("href","/manager/login");
+      await expect(visitor.getByRole("link",{name:"Manage Club",exact:true})).toHaveCount(0);
+      await visitor.getByRole("navigation",{name:"Main navigation"}).screenshot({path:`${folder}/${name}-anonymous-${device}.png`,scale:"css"});
+    }
+  }
+  await visitor.getByRole("link",{name:"Manage a Club",exact:true}).click();await expect(visitor).toHaveURL(/\/manager\/login$/);await visitorContext.close();
+  const user=await account("workspace");await login(page,user);
+  for(const [device,viewport] of [["desktop",{width:1440,height:1000}],["mobile",{width:390,height:844}]] as const){
+    await page.setViewportSize(viewport);
+    for(const [path,name] of [["/","homepage"],["/find-clubs","finder"]]){
+      const response=await page.goto(path);expect(await response!.text()).toMatch(/>Manage Club<\/a>/);
+      await expect(page.getByRole("link",{name:"Manage Club",exact:true})).toHaveAttribute("href","/manager");
+      await page.reload();await expect(page.getByRole("link",{name:"Manage Club",exact:true})).toBeVisible();
+      await page.getByRole("navigation",{name:"Main navigation"}).screenshot({path:`${folder}/${name}-authenticated-${device}.png`,scale:"css"});
+    }
+    await page.getByRole("link",{name:"Manage Club",exact:true}).click();await expect(page).toHaveURL(/\/manager$/);
+  }
+  await page.setViewportSize({width:1440,height:1000});
+  const ids:number[]=[];
+  for(const title of ["Workspace One","Workspace Two"]){
+    await page.getByRole("link",{name:"+ Create a club",exact:true}).click();await page.getByLabel("Club name",{exact:true}).fill(`${prefix} ${title}`);
+    await page.getByLabel("University",{exact:true}).selectOption(String(campus));
+    await page.getByLabel("Tell students about your community").fill("Disposable deployed UI verification record. Not a real campus organization.");
+    await chooseTag(page,"Computer Science");await save(page);
+    const created=await user.client.from("club").select("club_id").eq("name",`${prefix} ${title}`).single();expect(created.error).toBeNull();
+    const id=created.data!.club_id;ids.push(id);clubs.push(id);clubOwners.set(id,user);await remember();
+    for(const [device,viewport] of [["desktop",{width:1440,height:1000}],["mobile",{width:390,height:844}]] as const){
+      await page.setViewportSize(viewport);await page.goto("/manager");await expect(page.locator(".workspace-card")).toHaveCount(ids.length);
+      expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+      expect(await page.getByRole("heading",{name:"Club workspace",exact:true}).evaluate(e=>parseFloat(getComputedStyle(e).fontSize))).toBeLessThanOrEqual(42);
+      await page.evaluate(async()=>{await document.fonts.ready;window.scrollTo({top:0,behavior:"instant"});});
+      await page.screenshot({path:`${folder}/workspace-${ids.length===1?"one":"multiple"}-${device}.png`,fullPage:true,scale:"css"});
+    }
+  }
+  await page.getByRole("link",{name:`Edit club → ${prefix} Workspace One`,exact:true}).click();await expect(page).toHaveURL(new RegExp(`/manager/clubs/${ids[0]}$`));
+  await page.getByLabel("Club name",{exact:true}).fill(`${prefix} Workspace Edited`);await save(page);await page.reload();await expect(page.getByRole("heading",{name:`${prefix} Workspace Edited`,exact:true})).toBeVisible();
+  await page.getByRole("button",{name:"Sign out",exact:true}).click();await expect(page).toHaveURL(/\/manager\/login$/);await page.goto("/");await expect(page.getByRole("link",{name:"Manage a Club",exact:true})).toBeVisible();
+  checks.push("real deployed anonymous/authenticated homepage and finder labels, SSR initial label, refresh persistence, Manage Club/sign-in links, responsive one/two club screenshots, Create/Edit/Sign Out verified");
 });

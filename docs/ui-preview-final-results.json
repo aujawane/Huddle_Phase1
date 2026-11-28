@@ -1,0 +1,34 @@
+{
+  "checkedAt": "2026-11-28T21:56:21.234350+00:00",
+  "previewOrigin": "https://huddle-phase1-git-feature-searchable-060cc4-aujawanes-projects.vercel.app",
+  "deploymentId": "dpl_99gM5i32pb2KZ6fSSZignFQmFF65",
+  "readyState": "READY",
+  "sourceSha": "7e7ba014f831f38ab097c276c88bc6f6c4dd5895",
+  "stableAliasAssigned": true,
+  "signedInLabel": "Manage Club",
+  "anonymousLabel": "Manage a Club",
+  "googleFlow": {
+    "method": "owner confirmation",
+    "response": "Perfect works good",
+    "checks": [
+      "Google login",
+      "homepage authenticated label",
+      "refresh persistence",
+      "sign out and anonymous label"
+    ]
+  },
+  "tests": {
+    "actualPreviewPassed": 6,
+    "localUiPassed": 21,
+    "unitPassed": 16,
+    "typecheck": "passed",
+    "lint": "passed",
+    "productionBuild": "passed"
+  },
+  "cleanupErrors": [],
+  "temporaryAccessRevoked": true,
+  "productionUnchanged": true,
+  "mainMerged": false,
+  "schemaOrAuthConfigurationChanged": false,
+  "remainingFunctionalIssues": []
+}
