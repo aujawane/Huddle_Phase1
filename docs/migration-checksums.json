@@ -1,0 +1,7 @@
+{
+  "supabase/migrations/0001_initial_schema.sql": "190f5aa1509de936a7d96832cf3cb7b3f071242526bfcea296742e65f707d251",
+  "supabase/migrations/0002_catalog_and_manager_security.sql": "f9b922a886cdd43d513ccc01f3d61ab524bcc1005c9430333d6ccab4382f6118",
+  "supabase/migrations/0003_reference_data.sql": "60956f53090fcc118712bd7e6094a01e14f74c35277f2340bf754ebd2225c084",
+  "supabase/migrations/0004_club_logos.sql": "f453fac73603f10134903a74a4169f8a139c8cd4076271aa6c624aebc8d065ee",
+  "supabase/migrations/0005_searchable_tags.sql": "cc6f629e50cbb1ded3bfa0921937c5174f3ee059caa195d901ec8f49875c6bbf"
+}

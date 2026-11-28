@@ -1,0 +1,72 @@
+{
+  "checkedAt": "2026-11-28T21:09:04.675Z",
+  "project": {
+    "ref": "yftlnxqiqthfzeawxvzb",
+    "name": "Huddle"
+  },
+  "migrations": [
+    {
+      "file": "supabase/migrations/0001_initial_schema.sql",
+      "version": "0001",
+      "name": "initial_schema",
+      "sha256": "190f5aa1509de936a7d96832cf3cb7b3f071242526bfcea296742e65f707d251",
+      "recordedStatements": 36,
+      "recordedSqlMatchesReviewedFile": true
+    },
+    {
+      "file": "supabase/migrations/0002_catalog_and_manager_security.sql",
+      "version": "0002",
+      "name": "catalog_and_manager_security",
+      "sha256": "f9b922a886cdd43d513ccc01f3d61ab524bcc1005c9430333d6ccab4382f6118",
+      "recordedStatements": 38,
+      "recordedSqlMatchesReviewedFile": true
+    },
+    {
+      "file": "supabase/migrations/0003_reference_data.sql",
+      "version": "0003",
+      "name": "reference_data",
+      "sha256": "60956f53090fcc118712bd7e6094a01e14f74c35277f2340bf754ebd2225c084",
+      "recordedStatements": 17,
+      "recordedSqlMatchesReviewedFile": true
+    },
+    {
+      "file": "supabase/migrations/0004_club_logos.sql",
+      "version": "0004",
+      "name": "club_logos",
+      "sha256": "f453fac73603f10134903a74a4169f8a139c8cd4076271aa6c624aebc8d065ee",
+      "recordedStatements": 8,
+      "recordedSqlMatchesReviewedFile": true
+    },
+    {
+      "file": "supabase/migrations/0005_searchable_tags.sql",
+      "version": "0005",
+      "name": "searchable_tags",
+      "sha256": "cc6f629e50cbb1ded3bfa0921937c5174f3ee059caa195d901ec8f49875c6bbf",
+      "recordedStatements": 153,
+      "recordedSqlMatchesReviewedFile": true
+    }
+  ],
+  "historySynchronized": true,
+  "pendingMigrations": [],
+  "tags": {
+    "custom": 0,
+    "legacy": 74,
+    "official": 70,
+    "canAnonSave": false,
+    "allPublicTablesRls": true,
+    "canAnonReadRawOrigin": false,
+    "canManagerAssignOwner": false,
+    "canManagerDirectlyUpdateClub": false,
+    "officialGroups": 8,
+    "officialCatalogExact": true,
+    "suggestionsAndAllGroupsOfficialOnly": true
+  },
+  "auth": {
+    "googleEnabled": true,
+    "emailConfirmationRequired": true,
+    "passwordMinLength": 12,
+    "siteUrl": "http://localhost:3000",
+    "redirectAllowlist": "http://localhost:3000/auth/callback,http://localhost:3000/auth/callback?flow=recovery,http://localhost:3000/auth/confirm,http://127.0.0.1:3200/auth/callback,http://127.0.0.1:3200/auth/callback?flow=recovery,http://127.0.0.1:3200/auth/confirm,https://huddle-phase1.vercel.app,https://huddle-phase1.vercel.app/auth/callback,https://huddle-phase1-git-feature-searchable-060cc4-aujawanes-projects.vercel.app/auth/callback,https://huddle-phase1-git-feature-searchable-060cc4-aujawanes-projects.vercel.app/auth/callback?flow=recovery,https://huddle-phase1-git-feature-searchable-060cc4-aujawanes-projects.vercel.app/auth/confirm"
+  },
+  "writesPerformed": false
+}

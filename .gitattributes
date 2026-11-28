@@ -1,0 +1,3 @@
+# Preserve byte-identical approved/applied SQL; only existing blank EOFs are exempt.
+supabase/migrations/0003_reference_data.sql whitespace=-blank-at-eof
+supabase/migrations/0005_searchable_tags.sql whitespace=-blank-at-eof

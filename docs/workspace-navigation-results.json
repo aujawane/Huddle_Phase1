@@ -1,0 +1,47 @@
+{
+  "checkedAt": "2026-11-28T21:39:09.592070+00:00",
+  "scope": "local workspace/navigation UI refinement",
+  "tests": {
+    "unitPassed": 16,
+    "existingDemoBrowserPassed": 16,
+    "newUiBrowserPassed": 21,
+    "viewports": [
+      1440,
+      820,
+      390
+    ],
+    "additionalMobileNavigationWidth": 320,
+    "backend": "local-only Auth/catalog fixture; real Next SSR and Supabase SSR SDK",
+    "hostedTestsRun": false
+  },
+  "lint": "passed",
+  "typecheck": "passed",
+  "productionBuild": "passed",
+  "migrationHashesUnchanged": true,
+  "hostedDataWrites": false,
+  "deployed": false,
+  "merged": false,
+  "screenshots": [
+    "docs/screenshots/workspace-navigation/finder-anonymous-desktop.png",
+    "docs/screenshots/workspace-navigation/finder-anonymous-mobile.png",
+    "docs/screenshots/workspace-navigation/finder-anonymous-tablet.png",
+    "docs/screenshots/workspace-navigation/finder-signed-in-desktop.png",
+    "docs/screenshots/workspace-navigation/finder-signed-in-mobile.png",
+    "docs/screenshots/workspace-navigation/finder-signed-in-tablet.png",
+    "docs/screenshots/workspace-navigation/homepage-anonymous-desktop.png",
+    "docs/screenshots/workspace-navigation/homepage-anonymous-mobile.png",
+    "docs/screenshots/workspace-navigation/homepage-anonymous-tablet.png",
+    "docs/screenshots/workspace-navigation/homepage-signed-in-desktop.png",
+    "docs/screenshots/workspace-navigation/homepage-signed-in-mobile.png",
+    "docs/screenshots/workspace-navigation/homepage-signed-in-tablet.png",
+    "docs/screenshots/workspace-navigation/workspace-empty-desktop.png",
+    "docs/screenshots/workspace-navigation/workspace-empty-mobile.png",
+    "docs/screenshots/workspace-navigation/workspace-empty-tablet.png",
+    "docs/screenshots/workspace-navigation/workspace-multiple-desktop.png",
+    "docs/screenshots/workspace-navigation/workspace-multiple-mobile.png",
+    "docs/screenshots/workspace-navigation/workspace-multiple-tablet.png",
+    "docs/screenshots/workspace-navigation/workspace-one-desktop.png",
+    "docs/screenshots/workspace-navigation/workspace-one-mobile.png",
+    "docs/screenshots/workspace-navigation/workspace-one-tablet.png"
+  ]
+}

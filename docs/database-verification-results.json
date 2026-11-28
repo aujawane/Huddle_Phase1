@@ -1,0 +1,15 @@
+{
+  "universities": 10,
+  "category_types": 17,
+  "categories": 144,
+  "official_tags": 70,
+  "official_groups": 8,
+  "clubs": 2,
+  "managers": 2,
+  "meetings": 2,
+  "anon_save": false,
+  "authenticated_save": true,
+  "anon_delete": false,
+  "can_assign_owner": false,
+  "direct_club_update": false
+}

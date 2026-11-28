@@ -329,3 +329,147 @@ footer { display: flex; align-items: center; justify-content: space-between; gap
   .catalog-results-header { flex-direction: column; gap: 12px; }
   .catalog-days { grid-template-columns: repeat(4, 1fr); }
 }
+
+/* Application surfaces inherit the approved Huddle palette, spacing, and cards. */
+.notice { padding: 16px 20px; border: 1px solid var(--border); border-radius: 14px; background: rgba(200, 241, 105, .22); line-height: 1.7; }
+.result-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; margin: 20px 0; }
+.result-card { display: flex; flex-direction: column; align-items: flex-start; gap: 15px; padding: 28px; border: 1px solid var(--border); border-radius: 22px; background: var(--white); overflow-wrap: anywhere; }
+.result-card h3, .result-card h2 { margin: 0; font-size: 23px; line-height: 1.2; letter-spacing: -.5px; }
+.result-card p { margin: 0; color: var(--navy-soft); font-size: 14px; line-height: 1.8; }
+.result-card > .catalog-text-button { margin-top: auto; }
+.result-card h3 a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.result-icon { display: grid; width: 52px; height: 52px; place-items: center; border-radius: 15px; background: var(--green); font-size: 25px; font-weight: 800; }
+.result-card:nth-child(2n) .result-icon { background: var(--blue); }
+.pagination { display: flex; flex-wrap: wrap; gap: 20px; align-items: center; justify-content: center; margin: 32px 0; }
+.club-profile { max-width: 1000px; }
+.club-profile h1, .manager-workspace h1 { max-width: 950px; margin: 24px 0; font-size: clamp(36px, 6vw, 70px); line-height: 1.06; letter-spacing: -2.5px; overflow-wrap: anywhere; }
+.club-profile h2, .manager-workspace h2 { font-size: 26px; line-height: 1.2; letter-spacing: -.7px; }
+.profile-description { white-space: pre-wrap; margin: 32px 0; color: var(--navy-soft); font-size: 18px; line-height: 1.8; overflow-wrap: anywhere; }
+.meeting-list { display: grid; gap: 24px; padding: 0; list-style: none; }
+.manager-workspace { max-width: 1000px; }
+.manager-workspace .about-card { margin: 24px 0; }
+.manager-workspace > p, .login-panel > p { color: var(--navy-soft); line-height: 1.8; }
+.login-panel { max-width: 650px; margin: auto; }
+.editor-fields { display: grid; min-width: 0; gap: 24px; margin: 0; padding: 0; border: 0; }
+.editor-fields > legend { margin-bottom: 15px; font-weight: 800; }
+.editor-fields h2 { margin: 0; }
+textarea.text-input { height: auto; min-height: 160px; padding-top: 16px; resize: vertical; line-height: 1.7; }
+select.text-input { font: inherit; }
+.editor-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.editor-checkbox { display: inline-flex; align-items: center; gap: 9px; padding: 9px 12px; border: 1px solid var(--border); border-radius: 12px; background: var(--cream); font-size: 13px; }
+.editor-checkbox input { accent-color: var(--navy); }
+.workspace-header { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+.manager-workspace :is(input, select, textarea, button, a):focus-visible, .club-profile a:focus-visible { outline: 3px solid var(--navy); outline-offset: 4px; }
+.manager-workspace :is(button, input, select):disabled { opacity: .5; cursor: not-allowed; }
+.delete-panel summary { cursor: pointer; font-weight: 800; }
+@media (max-width: 620px) {
+  .result-grid, .editor-row { grid-template-columns: 1fr; }
+  .workspace-header { align-items: flex-start; flex-direction: column; }
+  .result-card { padding: 22px; }
+}
+
+.club-logo { display: block; flex-shrink: 0; border: 1px solid var(--border); border-radius: 16px; object-fit: cover; margin: 12px 0; }
+
+.google-button { display: inline-flex; align-items: center; gap: 12px; width: 100%; min-height: 54px; background: var(--white); }
+.google-sign-in { gap: 16px; }
+.login-panel details > summary { cursor: pointer; font-weight: 750; }
+
+/* Compact taxonomy controls extend Huddle's existing cards and color tokens. */
+.tag-selector { display: grid; min-width: 0; gap: 14px; }
+.tag-selector h2 { margin: 0; }
+.tag-selected { display: flex; flex-wrap: wrap; gap: 9px; }
+.tag-chip, .tag-badge { display: inline-flex; align-items: center; gap: 14px; max-width: 100%; padding: 10px 13px; border: 1px solid var(--border); border-radius: 14px; text-align: left; overflow-wrap: anywhere; }
+.tag-chip { cursor: pointer; font: inherit; font-size: 13px; }
+.tag-chip > span:first-child, .tag-badge { min-width: 0; }
+.tag-chip small, .tag-badge small { display: block; margin-top: 4px; color: var(--navy-soft); font-size: 10px; line-height: 1.4; }
+.tag-official { background: rgba(200,241,105,.24); }
+.tag-custom { background: rgba(200,182,255,.24); }
+.tag-legacy { background: rgba(21,43,58,.06); border-style: dashed; }
+.tag-badge { display: inline-block; padding: 8px 11px; font-size: 11px; }
+.tag-chip:hover { border-color: var(--navy); }
+.tag-combobox { position: relative; min-width: 0; }
+.tag-combobox > input { padding-right: 24px; }
+.tag-dropdown { position: absolute; top: calc(100% + 8px); right: 0; left: 0; z-index: 15; overflow: hidden; border: 1px solid var(--border); border-radius: 16px; background: var(--white); box-shadow: 0 18px 45px rgba(21,43,58,.15); }
+.tag-dropdown-heading { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; padding: 12px 16px; border-bottom: 1px solid var(--border); color: var(--navy-soft); font-size: 11px; font-weight: 800; }
+.tag-group { padding: 12px 16px; }
+.tag-group select { height: 44px; font-size: 13px; }
+.tag-options { max-height: 320px; margin: 0; padding: 5px; overflow-y: auto; list-style: none; }
+.tag-option button { display: flex; align-items: center; justify-content: space-between; gap: 15px; width: 100%; padding: 12px; border: 0; border-radius: 11px; background: transparent; text-align: left; cursor: pointer; }
+.tag-option strong { display: block; font-size: 13px; line-height: 1.5; overflow-wrap: anywhere; }
+.tag-option small { display: block; margin-top: 3px; color: var(--navy-soft); font-size: 11px; line-height: 1.6; }
+.tag-option.highlighted button { background: rgba(200,241,105,.22); }
+.tag-option[aria-disabled="true"] button { cursor: default; opacity: .5; }
+.tag-status { margin: 0; padding: 14px 16px; font-size: 12px; line-height: 1.7; }
+@media (max-width: 620px) { .tag-chip { width: auto; padding: 9px 11px; } .tag-options { max-height: 270px; } .tag-dropdown-heading { padding: 10px 12px; } }
+.tag-option mark { color: inherit; background: rgba(200,241,105,.55); border-radius: 3px; }
+
+/* Shared account navigation keeps the initial label in the server-rendered HTML. */
+.nav-manager-link { display: inline-flex; align-items: center; min-height: 44px; white-space: nowrap; }
+.nav-account-action { display: inline-flex; margin: 0; }
+.nav-signout { min-height: 44px; padding: 0 10px; border: 0; border-left: 1px solid var(--border); background: transparent; font-size: inherit; font-weight: 700; cursor: pointer; white-space: nowrap; }
+.nav-signout:hover { text-decoration: underline; text-underline-offset: 4px; }
+@media (min-width: 981px) and (max-width: 1180px) { .nav-context-link { display: none; } .nav-links { gap: 20px; } }
+@media (max-width: 980px) { .mobile-nav-actions { gap: 14px; } .mobile-menu { display: inline-flex; justify-content: center; align-items: center; min-width: 36px; min-height: 44px; } }
+@media (max-width: 620px) {
+  .site-nav { padding: 12px 20px; gap: 12px; }
+  .site-nav[data-account-actions="true"] .mobile-about-link { display: none; }
+  .mobile-nav-actions { gap: 8px; font-size: 12px; }
+  .nav-signout { padding: 0 8px; }
+  .mobile-menu { min-width: 28px; }
+}
+
+/* Scope workspace refinements to the dashboard; editors and public cards retain their layout. */
+.section:has(> .manager-workspace > .club-workspace) { padding-block: clamp(32px, 5vw, 64px); }
+.manager-workspace:has(> .club-workspace) { max-width: 1200px; }
+.club-workspace { display: grid; gap: 32px; }
+.workspace-heading { display: flex; justify-content: space-between; align-items: center; gap: 24px; padding-bottom: 28px; border-bottom: 1px solid var(--border); }
+.workspace-identity { min-width: 0; }
+.workspace-identity .eyebrow { margin: 0 0 10px; }
+.manager-workspace .workspace-heading h1 { margin: 0; font-size: clamp(30px, 3.5vw, 42px); line-height: 1.15; letter-spacing: -1.2px; }
+.workspace-account { display: flex; flex-wrap: wrap; gap: 4px 7px; margin: 12px 0 0; color: var(--navy-soft); font-size: 13px; line-height: 1.7; overflow-wrap: anywhere; }
+.workspace-account strong { min-width: 0; font-weight: 600; }
+.workspace-create { flex-shrink: 0; gap: 8px; font-size: 14px; }
+.club-workspace .workspace-notice { margin: 0; }
+.workspace-clubs { display: grid; gap: 18px; }
+.manager-workspace .workspace-clubs > h2 { margin: 0; font-size: 18px; letter-spacing: -.3px; }
+.workspace-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 20px; align-items: stretch; }
+.workspace-grid[data-count="1"] { max-width: 420px; grid-template-columns: minmax(0, 1fr); }
+.workspace-grid[data-count="2"] { max-width: 840px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.workspace-card { display: flex; min-width: 0; flex-direction: column; align-items: flex-start; gap: 16px; padding: 24px; border: 1px solid var(--border); border-radius: 20px; background: var(--white); overflow-wrap: anywhere; }
+.workspace-status { padding: 6px 10px; border-radius: 999px; background: rgba(21,43,58,.07); font-size: 11px; font-weight: 750; text-transform: capitalize; }
+.workspace-status-active { background: rgba(200,241,105,.5); }
+.workspace-status-pending { background: rgba(200,182,255,.35); }
+.workspace-card h3 { margin: 0; font-size: 22px; line-height: 1.25; letter-spacing: -.6px; }
+.workspace-card p { margin: 0; color: var(--navy-soft); font-size: 14px; line-height: 1.75; }
+.workspace-card .secondary-button { margin-top: auto; min-height: 42px; padding-inline: 18px; font-size: 13px; }
+.workspace-empty { padding: clamp(28px, 5vw, 56px) 24px; border: 1px dashed var(--border); border-radius: 20px; text-align: center; }
+.manager-workspace .workspace-empty h2 { margin: 0 0 12px; font-size: 24px; letter-spacing: -.6px; line-height: 1.3; }
+.workspace-empty p { max-width: 420px; margin: auto; color: var(--navy-soft); font-size: 15px; line-height: 1.8; }
+@media (max-width: 620px) {
+  .club-workspace { gap: 24px; }
+  .workspace-heading { align-items: stretch; flex-direction: column; gap: 20px; padding-bottom: 24px; }
+  .workspace-create { align-self: flex-start; }
+  .workspace-grid, .workspace-grid[data-count="2"] { grid-template-columns: minmax(0, 1fr); }
+  .workspace-card { padding: 22px; }
+}
+@media (max-width: 360px) { .site-nav { padding-inline: 16px; gap: 8px; } .mobile-nav-actions { gap: 6px; } }
+
+/* Public discovery popover lives under body, outside the scrolling sidebar. */
+.discovery-popover { z-index: 100; overflow-y: auto; overscroll-behavior: contain; border: 1px solid var(--border); border-radius: 14px; background: var(--white); box-shadow: 0 12px 32px #152d3b24; scrollbar-width: thin; }
+.discovery-popover ul { list-style: none; margin: 0; padding: 5px; }
+.discovery-popover li { padding: 10px 12px; border-radius: 9px; cursor: pointer; }
+.discovery-popover li[aria-selected="true"] { background: rgba(200,241,105,.24); outline: 1px solid var(--border); }
+.discovery-popover strong, .discovery-popover small { display: block; }
+.discovery-popover strong { font-size: 13px; }
+.discovery-popover small { margin-top: 3px; color: var(--navy-soft); font-size: 11px; }
+.discovery-selection { display: grid; gap: 6px; }
+.discovery-selection .selected-tag { max-width: 100%; font-size: 11px; background: rgba(200,241,105,.16); }
+.discovery-browse summary, .discovery-availability summary { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 40px; list-style: none; cursor: pointer; font-size: 13px; font-weight: 750; }
+.discovery-browse summary::-webkit-details-marker, .discovery-availability summary::-webkit-details-marker { display: none; }
+.discovery-browse details[open] > summary span, .discovery-browse[open] > summary span, .discovery-availability[open] > summary > span > span { transform: rotate(180deg); }
+.discovery-group { border-top: 1px solid var(--border); }
+.discovery-group summary { font-size: 12px; }
+.discovery-group .chip-row { padding: 6px 0 12px; }
+.discovery-group .choice-chip { white-space: normal; text-align: left; padding: 7px 10px; font-size: 11px; }
+.discovery-availability-body { display: grid; gap: 14px; padding-top: 12px; }
+.discovery-availability summary > span { color: var(--navy-soft); font-size: 11px; font-weight: 500; }

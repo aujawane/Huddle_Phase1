@@ -1,0 +1,15 @@
+{
+  "project": "yftlnxqiqthfzeawxvzb",
+  "configuredAt": "2026-11-28T20:54:54.036Z",
+  "previewOrigin": "https://huddle-phase1-git-feature-searchable-060cc4-aujawanes-projects.vercel.app",
+  "addedExactUrls": [
+    "https://huddle-phase1-git-feature-searchable-060cc4-aujawanes-projects.vercel.app/auth/callback",
+    "https://huddle-phase1-git-feature-searchable-060cc4-aujawanes-projects.vercel.app/auth/callback?flow=recovery",
+    "https://huddle-phase1-git-feature-searchable-060cc4-aujawanes-projects.vercel.app/auth/confirm"
+  ],
+  "previousUrlsPreserved": true,
+  "otherAuthSettingsUnchanged": true,
+  "siteUrlUnchanged": true,
+  "emailConfirmationRequired": true,
+  "schemaOrMigrationWrites": false
+}

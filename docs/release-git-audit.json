@@ -1,0 +1,38 @@
+{
+  "checkedAt": "2026-11-28T22:43:32.828662+00:00",
+  "phase": "working tree inspected before local integration commit",
+  "branch": "feature/searchable-club-tags",
+  "baseCommit": "5b2ee88455026fe6f26cf18a76a363e57d8bf9b3",
+  "mainCommit": "577ad4d6b65e2becd394e0dafebfe253fb539cd6",
+  "mainDivergence": "0\t7",
+  "unstagedTracked": [
+    "docs/hosted-final-state.json",
+    "docs/release-git-audit.json",
+    "docs/release-vercel-audit.json",
+    "tests/hosted/fixtures.ts",
+    "tests/hosted/huddle.spec.ts",
+    "tests/preview-public/discovery.spec.ts"
+  ],
+  "untracked": [
+    "docs/production-environment-verification.json",
+    "docs/production-preflight-auth-database.json",
+    "docs/production-preflight-results.json",
+    "docs/production-preflight.md",
+    "docs/production-rollback-reference.json",
+    "playwright.production.config.ts",
+    "scripts/release/configure-production-env.py",
+    "scripts/release/inspect-production.py"
+  ],
+  "stagedAtAudit": [],
+  "candidateFileCount": 240,
+  "privateArtifactsIgnored": {
+    ".env.local": true,
+    ".vercel/project.json": true,
+    ".huddle-tests/run.json": true,
+    "supabase/.temp/project-ref": true,
+    "scripts/__pycache__/test_tag_concurrency.cpython-313.pyc": true
+  },
+  "suspectedSecrets": [],
+  "adminImportsInApplication": [],
+  "scanLimitations": "Deterministic token/private-key scan; not a guarantee against all secret formats. No matching values are emitted."
+}

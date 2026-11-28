@@ -1,0 +1,32 @@
+{
+  "checkedAt": "2026-11-28T22:25:38.372134+00:00",
+  "status": "passed; stopped before merge/deployment per owner instruction",
+  "applicationSource": "5dc0122be2459d1d49e32e7e122ae6cd5899385e",
+  "evidenceHead": "5b2ee88455026fe6f26cf18a76a363e57d8bf9b3",
+  "remoteMain": "577ad4d6b65e2becd394e0dafebfe253fb539cd6",
+  "fiveProductionSettingsVerified": true,
+  "previewDevelopmentUnchanged": true,
+  "productionCallbackAllowlisted": true,
+  "migrationsThrough0005Synchronized": true,
+  "additionalMigrationsNecessary": false,
+  "rlsEnabledOnAllPublicTables": true,
+  "baselineTagAssignmentsPreserved": true,
+  "unreviewedApplicationChanges": false,
+  "currentProductionAnonymousHomepageHttp": 200,
+  "currentProductionAnonymousFinderHttp": 200,
+  "tests": {
+    "unitPassed": 16,
+    "lint": "passed",
+    "typecheck": "passed",
+    "productionBuildWithProductionOrigin": "passed",
+    "secretPatternScan": "passed",
+    "gitDiffCheck": "passed"
+  },
+  "outstandingPredeploymentBlockers": [],
+  "deployedGoogleEndToEndVerification": "pending future Production deployment and owner consent",
+  "remoteChanges": "five approved Huddle Production environment variables only",
+  "databaseDataSchemaAuthChanges": false,
+  "merged": false,
+  "pushed": false,
+  "productionDeploymentInitiated": false
+}

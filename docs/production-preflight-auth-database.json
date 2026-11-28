@@ -1,0 +1,40 @@
+{
+  "checkedAt": "2026-11-28T22:24:22.333Z",
+  "project": "yftlnxqiqthfzeawxvzb",
+  "googleEnabled": true,
+  "googleClientConfigured": true,
+  "emailConfirmationRequired": true,
+  "productionCallbackAllowlisted": true,
+  "redirectAllowlist": "http://localhost:3000/auth/callback,http://localhost:3000/auth/callback?flow=recovery,http://localhost:3000/auth/confirm,http://127.0.0.1:3200/auth/callback,http://127.0.0.1:3200/auth/callback?flow=recovery,http://127.0.0.1:3200/auth/confirm,https://huddle-phase1.vercel.app,https://huddle-phase1.vercel.app/auth/callback,https://huddle-phase1-git-feature-searchable-060cc4-aujawanes-projects.vercel.app/auth/callback,https://huddle-phase1-git-feature-searchable-060cc4-aujawanes-projects.vercel.app/auth/callback?flow=recovery,https://huddle-phase1-git-feature-searchable-060cc4-aujawanes-projects.vercel.app/auth/confirm",
+  "siteUrl": "http://localhost:3000",
+  "googleProviderCallback": "https://yftlnxqiqthfzeawxvzb.supabase.co/auth/v1/callback",
+  "migrations": [
+    {
+      "version": "0001",
+      "name": "initial_schema"
+    },
+    {
+      "version": "0002",
+      "name": "catalog_and_manager_security"
+    },
+    {
+      "version": "0003",
+      "name": "reference_data"
+    },
+    {
+      "version": "0004",
+      "name": "club_logos"
+    },
+    {
+      "version": "0005",
+      "name": "searchable_tags"
+    }
+  ],
+  "reviewedMigrationHashesMatch": true,
+  "additionalMigrationsNecessary": false,
+  "security": {
+    "policyCount": 15,
+    "allPublicTablesRls": true
+  },
+  "remoteWrites": false
+}

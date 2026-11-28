@@ -1,0 +1,41 @@
+{
+  "checkedAt": "2026-11-28T22:18:17.109210+00:00",
+  "phase": "working tree inspected before local integration commit",
+  "branch": "feature/searchable-club-tags",
+  "baseCommit": "5dc0122be2459d1d49e32e7e122ae6cd5899385e",
+  "mainCommit": "577ad4d6b65e2becd394e0dafebfe253fb539cd6",
+  "mainDivergence": "0\t6",
+  "unstagedTracked": [
+    "docs/discovery-filters.md",
+    "docs/preview-deployment.json",
+    "docs/preview-git-audit.json",
+    "docs/production-release-recommendation.md",
+    "docs/release-vercel-audit.json",
+    "docs/validation.md"
+  ],
+  "untracked": [
+    "docs/discovery-preview-access.json",
+    "docs/discovery-preview-deployment.json",
+    "docs/discovery-preview-test-results.json",
+    "docs/discovery-preview-verification.md",
+    "docs/screenshots/discovery-preview/flipped-desktop.png",
+    "docs/screenshots/discovery-preview/software-desktop.png",
+    "docs/screenshots/discovery-preview/software-mobile.png",
+    "docs/screenshots/discovery-preview/software-tablet.png",
+    "playwright.discovery-preview.config.ts",
+    "scripts/release/test-discovery-preview.py",
+    "tests/preview-public/discovery.spec.ts"
+  ],
+  "stagedAtAudit": [],
+  "candidateFileCount": 232,
+  "privateArtifactsIgnored": {
+    ".env.local": true,
+    ".vercel/project.json": true,
+    ".huddle-tests/run.json": true,
+    "supabase/.temp/project-ref": true,
+    "scripts/__pycache__/test_tag_concurrency.cpython-313.pyc": true
+  },
+  "suspectedSecrets": [],
+  "adminImportsInApplication": [],
+  "scanLimitations": "Deterministic token/private-key scan; not a guarantee against all secret formats. No matching values are emitted."
+}

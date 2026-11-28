@@ -1,0 +1,44 @@
+{
+  "checkedAt": "2026-11-28T20:04:52.038388+00:00",
+  "scope": "Huddle local integration and approved disposable Development tests; no deployment",
+  "unit": {
+    "command": "npm test",
+    "passed": 16,
+    "failed": 0
+  },
+  "sql": {
+    "command": "npm run test:db",
+    "result": "passed",
+    "migrations": 5,
+    "preservationRlsLogoTagAndRealConcurrency": true,
+    "target": "disposable local PostgreSQL only"
+  },
+  "localBrowser": {
+    "command": "npm run test:e2e",
+    "passed": 16,
+    "failed": 0,
+    "projects": [
+      "desktop Chromium",
+      "mobile Chromium"
+    ],
+    "backend": "isolated demo"
+  },
+  "hostedBrowser": {
+    "command": "HUDDLE_RUN_HOSTED_TESTS=true npm run test:hosted",
+    "passed": 5,
+    "failed": 0,
+    "project": "yftlnxqiqthfzeawxvzb",
+    "run": "fbfa7978-f6bd-4315-9ad4-30381c68dba5",
+    "completedAt": "2026-11-28T19:58:27.142Z",
+    "cleanupErrors": [],
+    "googleProviderEnabled": true,
+    "googleConsentCompletedBySuite": false
+  },
+  "typecheck": "passed",
+  "lint": "passed",
+  "productionBuild": "passed; ordinary .env.local real-backend configuration restored",
+  "gitDiffCheck": "passed for staged files; .gitattributes permits only existing blank EOF lines in immutable applied migrations 0003 and 0005",
+  "npmCiDryRun": "passed; no scripts/dependency mutation; existing ESLint peer-range warnings",
+  "publicReadSmoke": "passed",
+  "publicVercelAcceptance": "not run; deployment/environment approval pending"
+}

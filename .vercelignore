@@ -1,0 +1,14 @@
+# Local credentials and disposable-account records must never enter CLI uploads.
+.env*
+.huddle-tests/
+supabase/.temp/
+# Test reports, documentation, and administration helpers are not app runtime files.
+test-results*/
+playwright-report/
+docs/
+scripts/
+tests/
+__pycache__/
+*.py[cod]
+*.log
+*.tsbuildinfo

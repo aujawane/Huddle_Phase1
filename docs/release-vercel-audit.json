@@ -1,0 +1,150 @@
+{
+  "checkedAt": "2026-11-28T22:42:09.639543+00:00",
+  "project": {
+    "id": "prj_moZRnJvNomJ6oniB04bW7bFI5p4x",
+    "name": "huddle-phase1",
+    "accountId": "team_p20w7fu0bY7JSxZ31UeDK0zv",
+    "framework": "nextjs",
+    "nodeVersion": "24.x",
+    "repository": {
+      "repo": "Huddle_Phase1",
+      "org": "aujawane",
+      "productionBranch": "main"
+    },
+    "ssoProtection": {
+      "deploymentType": "all_except_custom_domains"
+    }
+  },
+  "productionDeployment": {
+    "id": "dpl_2ZBcqUABvmcJ7rfxjbiv1avXKoJu",
+    "url": "huddle-phase1-n990t7pbu-aujawanes-projects.vercel.app",
+    "readyState": "READY",
+    "alias": [
+      "huddle-phase1.vercel.app",
+      "huddle-phase1-aujawanes-projects.vercel.app",
+      "huddle-phase1-git-main-aujawanes-projects.vercel.app"
+    ]
+  },
+  "productionUnchangedSincePriorAudit": true,
+  "variables": [
+    {
+      "key": "NEXT_PUBLIC_SUPABASE_URL",
+      "target": [
+        "production"
+      ],
+      "gitBranch": null,
+      "type": "encrypted",
+      "isExactHuddleUrl": true
+    },
+    {
+      "key": "NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY",
+      "target": [
+        "production"
+      ],
+      "gitBranch": null,
+      "type": "encrypted",
+      "isPublicKeyFormat": true,
+      "matchesVerifiedLocalPublicKey": true
+    },
+    {
+      "key": "HUDDLE_DEMO_MODE",
+      "target": [
+        "production"
+      ],
+      "gitBranch": null,
+      "type": "encrypted",
+      "isExpectedValue": true
+    },
+    {
+      "key": "HUDDLE_ENABLE_REMOTE_WRITES",
+      "target": [
+        "production"
+      ],
+      "gitBranch": null,
+      "type": "encrypted",
+      "isExpectedValue": true
+    },
+    {
+      "key": "HUDDLE_SITE_URL",
+      "target": [
+        "production"
+      ],
+      "gitBranch": null,
+      "type": "encrypted",
+      "canonicalOrigin": "https://huddle-phase1.vercel.app"
+    },
+    {
+      "key": "HUDDLE_SITE_URL",
+      "target": [
+        "preview"
+      ],
+      "gitBranch": "feature/searchable-club-tags",
+      "type": "encrypted",
+      "canonicalOrigin": "https://huddle-phase1-git-feature-searchable-060cc4-aujawanes-projects.vercel.app"
+    },
+    {
+      "key": "NEXT_PUBLIC_SUPABASE_URL",
+      "target": [
+        "preview"
+      ],
+      "gitBranch": "feature/searchable-club-tags",
+      "type": "encrypted",
+      "isExactHuddleUrl": true
+    },
+    {
+      "key": "NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY",
+      "target": [
+        "preview"
+      ],
+      "gitBranch": "feature/searchable-club-tags",
+      "type": "encrypted",
+      "isPublicKeyFormat": true,
+      "matchesVerifiedLocalPublicKey": true
+    },
+    {
+      "key": "HUDDLE_DEMO_MODE",
+      "target": [
+        "preview"
+      ],
+      "gitBranch": "feature/searchable-club-tags",
+      "type": "encrypted",
+      "isExpectedValue": true
+    },
+    {
+      "key": "HUDDLE_ENABLE_REMOTE_WRITES",
+      "target": [
+        "preview"
+      ],
+      "gitBranch": "feature/searchable-club-tags",
+      "type": "encrypted",
+      "isExpectedValue": true
+    }
+  ],
+  "requiredNames": [
+    "HUDDLE_DEMO_MODE",
+    "HUDDLE_ENABLE_REMOTE_WRITES",
+    "HUDDLE_SITE_URL",
+    "NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY",
+    "NEXT_PUBLIC_SUPABASE_URL"
+  ],
+  "missingUnscopedByEnvironment": {
+    "development": [
+      "HUDDLE_DEMO_MODE",
+      "HUDDLE_ENABLE_REMOTE_WRITES",
+      "HUDDLE_SITE_URL",
+      "NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY",
+      "NEXT_PUBLIC_SUPABASE_URL"
+    ],
+    "preview": [
+      "HUDDLE_DEMO_MODE",
+      "HUDDLE_ENABLE_REMOTE_WRITES",
+      "HUDDLE_SITE_URL",
+      "NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY",
+      "NEXT_PUBLIC_SUPABASE_URL"
+    ],
+    "production": []
+  },
+  "missingForFeaturePreview": [],
+  "writesPerformed": false,
+  "secretValuesSaved": false
+}

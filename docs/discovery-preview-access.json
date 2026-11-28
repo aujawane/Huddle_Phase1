@@ -1,0 +1,15 @@
+{
+  "previewOrigin": "https://huddle-phase1-git-feature-searchable-060cc4-aujawanes-projects.vercel.app",
+  "deploymentId": "dpl_5UVwonQTVAUpar1uow7G2Js5uBCM",
+  "startedAt": "2026-11-28T22:16:30.542228+00:00",
+  "accessScope": "one Preview alias only",
+  "ttlSeconds": 3600,
+  "projectWideProtectionUnchanged": true,
+  "productionUnchanged": true,
+  "temporaryAccessCreated": true,
+  "authorizedLoginPageStatus": 200,
+  "accessHandshakeParameter": "_vercel_share",
+  "testExitCode": 0,
+  "temporaryAccessRevoked": true,
+  "completedAt": "2026-11-28T22:17:10.060433+00:00"
+}

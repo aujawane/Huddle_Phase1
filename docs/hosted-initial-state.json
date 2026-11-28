@@ -1,0 +1,38 @@
+{
+  "project": {
+    "id": "yftlnxqiqthfzeawxvzb",
+    "name": "Huddle"
+  },
+  "auth": {
+    "site_url": "http://localhost:3000",
+    "uri_allow_list": "",
+    "disable_signup": false,
+    "external_email_enabled": true,
+    "mailer_autoconfirm": false,
+    "password_min_length": 6,
+    "security_refresh_token_reuse_interval": 10,
+    "jwt_exp": 3600,
+    "rate_limit_email_sent": 2,
+    "mailer_otp_exp": 3600
+  },
+  "customSmtpConfigured": false,
+  "history": [
+    {
+      "version": "0001",
+      "name": "initial_schema"
+    },
+    {
+      "version": "0002",
+      "name": "catalog_and_manager_security"
+    },
+    {
+      "version": "0003",
+      "name": "reference_data"
+    }
+  ],
+  "database": {
+    "clubs": [],
+    "buckets": [],
+    "storage_policies": []
+  }
+}

@@ -1,26 +1,24 @@
-"use client";
+import { cookies } from "next/headers";
+import { SiteNavigation } from "./site-navigation";
+import { signOut } from "@/app/manager/actions";
+import { assertWritesEnabled, getSupabaseConfig } from "@/lib/config";
+import { createClient } from "@/lib/supabase/server";
 
-import Link from "next/link";
-import { usePathname } from "next/navigation";
-
-export function SiteHeader() {
-  const pathname = usePathname();
-  const isAbout = pathname === "/about";
-  const isFinder = pathname === "/find-clubs";
-
-  return (
-    <nav className="site-nav" aria-label="Main navigation">
-      <Link className="logo" href="/">huddle<span>.</span></Link>
-      <div className="nav-links">
-        <Link href="/about" aria-current={isAbout ? "page" : undefined}>About</Link>
-        <Link href="/#how">How it works</Link>
-        <Link href="/#explore">Explore</Link>
-        <Link className="nav-button" href="/find-clubs" aria-current={isFinder ? "page" : undefined}>Find your club →</Link>
-      </div>
-      <div className="mobile-nav-actions">
-        <Link href="/about" aria-current={isAbout ? "page" : undefined}>About</Link>
-        <Link className="mobile-menu" aria-label="Find your club" href="/find-clubs" aria-current={isFinder ? "page" : undefined}>⌕</Link>
-      </div>
-    </nav>
-  );
+export async function SiteHeader() {
+  try { assertWritesEnabled(); }
+  catch { return <SiteNavigation signedIn={false} signOutAction={signOut} />; }
+  const cookieStore = await cookies();
+  let signedIn = false;
+  try {
+    const { url } = getSupabaseConfig();
+    const name = `sb-${new URL(url).hostname.split(".")[0]}-auth-token`;
+    // Anonymous students do not make an Auth request. Cookie presence alone never authenticates.
+    const hasSessionCookie = cookieStore.getAll().some((cookie) => cookie.value && (cookie.name === name || cookie.name.startsWith(`${name}.`)));
+    if (hasSessionCookie) {
+      const client = await createClient();
+      const { data: { user }, error } = await client.auth.getUser();
+      signedIn = !error && Boolean(user);
+    }
+  } catch { /* Catalog navigation stays available if Auth is unavailable or gated. */ }
+  return <SiteNavigation signedIn={signedIn} signOutAction={signOut} />;
 }

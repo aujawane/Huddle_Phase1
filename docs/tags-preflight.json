@@ -1,0 +1,514 @@
+{
+  "project": {
+    "ref": "yftlnxqiqthfzeawxvzb",
+    "name": "Huddle"
+  },
+  "history": [
+    {
+      "version": "0001",
+      "name": "initial_schema"
+    },
+    {
+      "version": "0002",
+      "name": "catalog_and_manager_security"
+    },
+    {
+      "version": "0003",
+      "name": "reference_data"
+    },
+    {
+      "version": "0004",
+      "name": "club_logos"
+    }
+  ],
+  "sha256": "cc6f629e50cbb1ded3bfa0921937c5174f3ee059caa195d901ec8f49875c6bbf",
+  "baselineCategoryIdsAndNamesPreserved": true,
+  "baselineAssignmentsPreserved": true,
+  "baselineClubsPreserved": true,
+  "clubs": [
+    {
+      "status": "active",
+      "club_id": 3
+    },
+    {
+      "status": "active",
+      "club_id": 8
+    }
+  ],
+  "categories": [
+    {
+      "category_id": 1,
+      "category_name": "Gaming"
+    },
+    {
+      "category_id": 2,
+      "category_name": "Board Games"
+    },
+    {
+      "category_id": 3,
+      "category_name": "Food"
+    },
+    {
+      "category_id": 4,
+      "category_name": "Books"
+    },
+    {
+      "category_id": 5,
+      "category_name": "Travel"
+    },
+    {
+      "category_id": 6,
+      "category_name": "Social Events"
+    },
+    {
+      "category_id": 7,
+      "category_name": "Language Exchange"
+    },
+    {
+      "category_id": 8,
+      "category_name": "Anime and Manga"
+    },
+    {
+      "category_id": 9,
+      "category_name": "Esports"
+    },
+    {
+      "category_id": 10,
+      "category_name": "Tabletop RPGs"
+    },
+    {
+      "category_id": 11,
+      "category_name": "Chess"
+    },
+    {
+      "category_id": 12,
+      "category_name": "Trivia"
+    },
+    {
+      "category_id": 13,
+      "category_name": "Comics"
+    },
+    {
+      "category_id": 14,
+      "category_name": "Movies"
+    },
+    {
+      "category_id": 15,
+      "category_name": "Cooking"
+    },
+    {
+      "category_id": 16,
+      "category_name": "Baking"
+    },
+    {
+      "category_id": 17,
+      "category_name": "Coffee"
+    },
+    {
+      "category_id": 18,
+      "category_name": "Sewing"
+    },
+    {
+      "category_id": 19,
+      "category_name": "Woodworking"
+    },
+    {
+      "category_id": 20,
+      "category_name": "3D Printing"
+    },
+    {
+      "category_id": 21,
+      "category_name": "DIY Projects"
+    },
+    {
+      "category_id": 22,
+      "category_name": "Puzzles"
+    },
+    {
+      "category_id": 23,
+      "category_name": "Collecting"
+    },
+    {
+      "category_id": 24,
+      "category_name": "Car Enthusiasts"
+    },
+    {
+      "category_id": 25,
+      "category_name": "Career Development"
+    },
+    {
+      "category_id": 26,
+      "category_name": "Networking"
+    },
+    {
+      "category_id": 27,
+      "category_name": "Leadership"
+    },
+    {
+      "category_id": 28,
+      "category_name": "Entrepreneurship"
+    },
+    {
+      "category_id": 29,
+      "category_name": "Public Speaking"
+    },
+    {
+      "category_id": 30,
+      "category_name": "Mentorship"
+    },
+    {
+      "category_id": 31,
+      "category_name": "Student Government"
+    },
+    {
+      "category_id": 32,
+      "category_name": "Debate"
+    },
+    {
+      "category_id": 33,
+      "category_name": "Finance"
+    },
+    {
+      "category_id": 34,
+      "category_name": "Marketing"
+    },
+    {
+      "category_id": 35,
+      "category_name": "Product Design"
+    },
+    {
+      "category_id": 36,
+      "category_name": "Consulting"
+    },
+    {
+      "category_id": 37,
+      "category_name": "Investing"
+    },
+    {
+      "category_id": 38,
+      "category_name": "Music"
+    },
+    {
+      "category_id": 39,
+      "category_name": "Dance"
+    },
+    {
+      "category_id": 40,
+      "category_name": "Film"
+    },
+    {
+      "category_id": 41,
+      "category_name": "Theater"
+    },
+    {
+      "category_id": 42,
+      "category_name": "Photography"
+    },
+    {
+      "category_id": 43,
+      "category_name": "Writing"
+    },
+    {
+      "category_id": 44,
+      "category_name": "Art and Design"
+    },
+    {
+      "category_id": 45,
+      "category_name": "Crafts"
+    },
+    {
+      "category_id": 46,
+      "category_name": "Music Production"
+    },
+    {
+      "category_id": 47,
+      "category_name": "Singing"
+    },
+    {
+      "category_id": 48,
+      "category_name": "Fashion"
+    },
+    {
+      "category_id": 49,
+      "category_name": "Creative Writing"
+    },
+    {
+      "category_id": 50,
+      "category_name": "Ceramics"
+    },
+    {
+      "category_id": 51,
+      "category_name": "Digital Art"
+    },
+    {
+      "category_id": 52,
+      "category_name": "Comedy"
+    },
+    {
+      "category_id": 53,
+      "category_name": "Sports"
+    },
+    {
+      "category_id": 54,
+      "category_name": "Fitness"
+    },
+    {
+      "category_id": 55,
+      "category_name": "Hiking"
+    },
+    {
+      "category_id": 56,
+      "category_name": "Outdoor Activities"
+    },
+    {
+      "category_id": 57,
+      "category_name": "Yoga"
+    },
+    {
+      "category_id": 58,
+      "category_name": "Wellness"
+    },
+    {
+      "category_id": 59,
+      "category_name": "Recreational Teams"
+    },
+    {
+      "category_id": 60,
+      "category_name": "Competitive Sports"
+    },
+    {
+      "category_id": 61,
+      "category_name": "Basketball"
+    },
+    {
+      "category_id": 62,
+      "category_name": "Soccer"
+    },
+    {
+      "category_id": 63,
+      "category_name": "Volleyball"
+    },
+    {
+      "category_id": 64,
+      "category_name": "Running"
+    },
+    {
+      "category_id": 65,
+      "category_name": "Cycling"
+    },
+    {
+      "category_id": 66,
+      "category_name": "Swimming"
+    },
+    {
+      "category_id": 67,
+      "category_name": "Climbing"
+    },
+    {
+      "category_id": 68,
+      "category_name": "Martial Arts"
+    },
+    {
+      "category_id": 69,
+      "category_name": "Tennis"
+    },
+    {
+      "category_id": 70,
+      "category_name": "Surfing"
+    },
+    {
+      "category_id": 71,
+      "category_name": "Mental Health"
+    },
+    {
+      "category_id": 72,
+      "category_name": "Cultural Organizations"
+    },
+    {
+      "category_id": 73,
+      "category_name": "International Students"
+    },
+    {
+      "category_id": 74,
+      "category_name": "Faith and Spirituality"
+    },
+    {
+      "category_id": 75,
+      "category_name": "LGBTQ+ Communities"
+    },
+    {
+      "category_id": 76,
+      "category_name": "First-Generation Students"
+    },
+    {
+      "category_id": 77,
+      "category_name": "Disability Community"
+    },
+    {
+      "category_id": 78,
+      "category_name": "Transfer Students"
+    },
+    {
+      "category_id": 79,
+      "category_name": "Women in STEM"
+    },
+    {
+      "category_id": 80,
+      "category_name": "Veteran Students"
+    },
+    {
+      "category_id": 81,
+      "category_name": "Commuter Students"
+    },
+    {
+      "category_id": 82,
+      "category_name": "Graduate Students"
+    },
+    {
+      "category_id": 83,
+      "category_name": "Interfaith Dialogue"
+    },
+    {
+      "category_id": 84,
+      "category_name": "Community Service"
+    },
+    {
+      "category_id": 85,
+      "category_name": "Sustainability"
+    },
+    {
+      "category_id": 86,
+      "category_name": "Advocacy"
+    },
+    {
+      "category_id": 87,
+      "category_name": "Fundraising"
+    },
+    {
+      "category_id": 88,
+      "category_name": "Tutoring"
+    },
+    {
+      "category_id": 89,
+      "category_name": "Animal Welfare"
+    },
+    {
+      "category_id": 90,
+      "category_name": "Civic Engagement"
+    },
+    {
+      "category_id": 91,
+      "category_name": "Social Justice"
+    },
+    {
+      "category_id": 92,
+      "category_name": "Public Health"
+    },
+    {
+      "category_id": 93,
+      "category_name": "Environmental Action"
+    },
+    {
+      "category_id": 94,
+      "category_name": "Food Security"
+    },
+    {
+      "category_id": 95,
+      "category_name": "Gardening"
+    },
+    {
+      "category_id": 96,
+      "category_name": "Business"
+    },
+    {
+      "category_id": 97,
+      "category_name": "Health and Medicine"
+    },
+    {
+      "category_id": 98,
+      "category_name": "Education"
+    },
+    {
+      "category_id": 99,
+      "category_name": "Science"
+    },
+    {
+      "category_id": 100,
+      "category_name": "Engineering"
+    },
+    {
+      "category_id": 101,
+      "category_name": "Computer Science"
+    },
+    {
+      "category_id": 102,
+      "category_name": "Law and Politics"
+    },
+    {
+      "category_id": 103,
+      "category_name": "Research"
+    },
+    {
+      "category_id": 104,
+      "category_name": "Robotics"
+    },
+    {
+      "category_id": 105,
+      "category_name": "Electronics"
+    },
+    {
+      "category_id": 106,
+      "category_name": "Hackathons"
+    },
+    {
+      "category_id": 107,
+      "category_name": "Web Development"
+    },
+    {
+      "category_id": 108,
+      "category_name": "Artificial Intelligence"
+    },
+    {
+      "category_id": 109,
+      "category_name": "Data Science"
+    },
+    {
+      "category_id": 110,
+      "category_name": "Psychology"
+    },
+    {
+      "category_id": 111,
+      "category_name": "Astronomy"
+    },
+    {
+      "category_id": 112,
+      "category_name": "Mathematics"
+    },
+    {
+      "category_id": 113,
+      "category_name": "History"
+    },
+    {
+      "category_id": 114,
+      "category_name": "Journalism"
+    }
+  ],
+  "assignments": [
+    {
+      "club_id": 3,
+      "category_id": 55
+    },
+    {
+      "club_id": 3,
+      "category_id": 101
+    },
+    {
+      "club_id": 8,
+      "category_id": 101
+    },
+    {
+      "club_id": 8,
+      "category_id": 108
+    }
+  ]
+}
