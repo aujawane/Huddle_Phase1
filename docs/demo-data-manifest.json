@@ -1,0 +1,1497 @@
+{
+  "schemaVersion": 1,
+  "operationId": "huddle-cs514-demo24-v1",
+  "project": "yftlnxqiqthfzeawxvzb",
+  "productionUrl": "https://huddle-phase1.vercel.app",
+  "preparedAt": "2026-11-29T01:33:35.492Z",
+  "state": "blocked-no-connected-manager-session",
+  "baselinePath": "docs/demo-data-baseline.json",
+  "managerReference": null,
+  "remoteWritesPerformed": false,
+  "creationFailures": [],
+  "verificationExceptions": [
+    "Browser integration returned no available browsers after both reported sign-in/reconnection attempts. No authenticated manager session accessible; all creation and hosted verification are blocked."
+  ],
+  "expectedAdditions": {
+    "clubs": 24,
+    "active": 22,
+    "private": 2,
+    "officialAssignments": 48,
+    "customTags": 2,
+    "customAssignments": 2,
+    "meetings": 30,
+    "locations": 23,
+    "links": 8,
+    "logoObjects": 6,
+    "clubManagerAssignments": 24,
+    "managerRows": "0 if existing authenticated manager; 1 if first club creation for that manager"
+  },
+  "createdClubIds": [],
+  "clubs": [
+    {
+      "number": 1,
+      "name": "Demo: AI Builders Club",
+      "university": {
+        "university_id": 1,
+        "name": "San Diego State University",
+        "domain": "sdsu.edu"
+      },
+      "status": "active",
+      "officialTags": [
+        {
+          "category_id": 108,
+          "name": "Artificial Intelligence"
+        },
+        {
+          "category_id": 117,
+          "name": "Software Development"
+        }
+      ],
+      "payload": {
+        "university_id": 1,
+        "name": "Demo: AI Builders Club",
+        "description": "Fictional listing created for the Huddle CS 514 demonstration. Explore small machine-learning projects, compare ideas, and build approachable prototypes. Curious beginners and students who enjoy collaborative software experiments might enjoy these example sessions. This example does not claim university recognition, real membership, or a reserved campus room. [Demo dataset: huddle-cs514-demo24-v1]",
+        "status": "active",
+        "categories": [
+          108,
+          117
+        ],
+        "custom_tags": [
+          "Demo Project Showcase"
+        ],
+        "meetings": [
+          {
+            "day_of_week": 1,
+            "start_time": "17:00",
+            "end_time": "18:00",
+            "building": "Demo location — AI Builders Club (not reserved)",
+            "room": "Demo only — no room reserved"
+          },
+          {
+            "day_of_week": 4,
+            "start_time": "17:00",
+            "end_time": "18:00",
+            "building": "Demo location — AI Builders Club (not reserved)",
+            "room": "Demo only — no room reserved"
+          }
+        ],
+        "links": [
+          {
+            "link_type": "Example placeholder website",
+            "url": "https://example.com/huddle-cs514/demo-1"
+          }
+        ]
+      },
+      "creationState": "not-created",
+      "clubId": null,
+      "ownerReference": null,
+      "relatedIds": {
+        "clubManager": [],
+        "meeting": [],
+        "location": [],
+        "link": [],
+        "customTag": []
+      },
+      "logo": {
+        "state": "prepared-not-uploaded",
+        "sourcePath": "docs/demo-logos/demo-1.png",
+        "storagePath": null,
+        "originalSvgPath": "docs/demo-logos/demo-1.svg",
+        "sourceSha256": "054b6717f5a9a12a20f30fb962bbd0a9e34c3b3135880541ea573402c96b1c61"
+      },
+      "verification": {
+        "managerAccess": "not-run",
+        "anonymousVisibility": "not-run"
+      }
+    },
+    {
+      "number": 2,
+      "name": "Demo: Robotics Workshop",
+      "university": {
+        "university_id": 1,
+        "name": "San Diego State University",
+        "domain": "sdsu.edu"
+      },
+      "status": "active",
+      "officialTags": [
+        {
+          "category_id": 104,
+          "name": "Robotics"
+        },
+        {
+          "category_id": 100,
+          "name": "Engineering"
+        }
+      ],
+      "payload": {
+        "university_id": 1,
+        "name": "Demo: Robotics Workshop",
+        "description": "Fictional listing created for the Huddle CS 514 demonstration. Try tabletop robot challenges, sketch mechanisms, and discuss sensors. These fictional workshops suit students interested in practical design, electronics, and patient team problem solving. This example does not claim university recognition, real membership, or a reserved campus room. [Demo dataset: huddle-cs514-demo24-v1]",
+        "status": "active",
+        "categories": [
+          104,
+          100
+        ],
+        "custom_tags": [],
+        "meetings": [
+          {
+            "day_of_week": 2,
+            "start_time": "16:00",
+            "end_time": "17:00",
+            "building": "Demo location — Robotics Workshop (not reserved)",
+            "room": "Demo only — no room reserved"
+          }
+        ],
+        "links": []
+      },
+      "creationState": "not-created",
+      "clubId": null,
+      "ownerReference": null,
+      "relatedIds": {
+        "clubManager": [],
+        "meeting": [],
+        "location": [],
+        "link": [],
+        "customTag": []
+      },
+      "logo": {
+        "state": "prepared-not-uploaded",
+        "sourcePath": "docs/demo-logos/demo-2.png",
+        "storagePath": null,
+        "originalSvgPath": "docs/demo-logos/demo-2.svg",
+        "sourceSha256": "d8893b9bb954512c12569a8ce9ffe2326c5e77ea3335181d410b60e65a679512"
+      },
+      "verification": {
+        "managerAccess": "not-run",
+        "anonymousVisibility": "not-run"
+      }
+    },
+    {
+      "number": 3,
+      "name": "Demo: Cyber Defense Lab",
+      "university": {
+        "university_id": 1,
+        "name": "San Diego State University",
+        "domain": "sdsu.edu"
+      },
+      "status": "active",
+      "officialTags": [
+        {
+          "category_id": 119,
+          "name": "Cybersecurity"
+        },
+        {
+          "category_id": 101,
+          "name": "Computer Science"
+        }
+      ],
+      "payload": {
+        "university_id": 1,
+        "name": "Demo: Cyber Defense Lab",
+        "description": "Fictional listing created for the Huddle CS 514 demonstration. Practice security puzzles in deliberately isolated example environments and discuss responsible defense. Students who enjoy computing, careful analysis, and learning safe lab habits might like this fictional group. This example does not claim university recognition, real membership, or a reserved campus room. [Demo dataset: huddle-cs514-demo24-v1]",
+        "status": "active",
+        "categories": [
+          119,
+          101
+        ],
+        "custom_tags": [],
+        "meetings": [
+          {
+            "day_of_week": 4,
+            "start_time": "17:00",
+            "end_time": "18:00",
+            "building": "Demo location — Cyber Defense Lab (not reserved)",
+            "room": "Demo only — no room reserved"
+          }
+        ],
+        "links": []
+      },
+      "creationState": "not-created",
+      "clubId": null,
+      "ownerReference": null,
+      "relatedIds": {
+        "clubManager": [],
+        "meeting": [],
+        "location": [],
+        "link": [],
+        "customTag": []
+      },
+      "logo": null,
+      "verification": {
+        "managerAccess": "not-run",
+        "anonymousVisibility": "not-run"
+      }
+    },
+    {
+      "number": 4,
+      "name": "Demo: Startup Studio",
+      "university": {
+        "university_id": 1,
+        "name": "San Diego State University",
+        "domain": "sdsu.edu"
+      },
+      "status": "active",
+      "officialTags": [
+        {
+          "category_id": 28,
+          "name": "Entrepreneurship"
+        },
+        {
+          "category_id": 137,
+          "name": "Product Management"
+        }
+      ],
+      "payload": {
+        "university_id": 1,
+        "name": "Demo: Startup Studio",
+        "description": "Fictional listing created for the Huddle CS 514 demonstration. Turn imagined problems into simple product concepts, share sketches, and rehearse short pitches. This fictional studio welcomes students interested in entrepreneurship, design, and thoughtful feedback. This example does not claim university recognition, real membership, or a reserved campus room. [Demo dataset: huddle-cs514-demo24-v1]",
+        "status": "active",
+        "categories": [
+          28,
+          137
+        ],
+        "custom_tags": [],
+        "meetings": [
+          {
+            "day_of_week": 3,
+            "start_time": "18:00",
+            "end_time": "19:00",
+            "building": "Demo location — Startup Studio (not reserved)",
+            "room": "Demo only — no room reserved"
+          }
+        ],
+        "links": [
+          {
+            "link_type": "Example placeholder website",
+            "url": "https://example.com/huddle-cs514/demo-4"
+          }
+        ]
+      },
+      "creationState": "not-created",
+      "clubId": null,
+      "ownerReference": null,
+      "relatedIds": {
+        "clubManager": [],
+        "meeting": [],
+        "location": [],
+        "link": [],
+        "customTag": []
+      },
+      "logo": null,
+      "verification": {
+        "managerAccess": "not-run",
+        "anonymousVisibility": "not-run"
+      }
+    },
+    {
+      "number": 5,
+      "name": "Demo: Film Collective",
+      "university": {
+        "university_id": 1,
+        "name": "San Diego State University",
+        "domain": "sdsu.edu"
+      },
+      "status": "active",
+      "officialTags": [
+        {
+          "category_id": 144,
+          "name": "Filmmaking"
+        },
+        {
+          "category_id": 49,
+          "name": "Creative Writing"
+        }
+      ],
+      "payload": {
+        "university_id": 1,
+        "name": "Demo: Film Collective",
+        "description": "Fictional listing created for the Huddle CS 514 demonstration. Develop short fictional scripts, plan scenes, and discuss student-made storytelling exercises. Writers, performers, and curious first-time filmmakers might enjoy the collaborative format. This example does not claim university recognition, real membership, or a reserved campus room. [Demo dataset: huddle-cs514-demo24-v1]",
+        "status": "active",
+        "categories": [
+          144,
+          49
+        ],
+        "custom_tags": [],
+        "meetings": [
+          {
+            "day_of_week": 5,
+            "start_time": "16:00",
+            "end_time": "18:00",
+            "building": "Demo location — Film Collective (not reserved)",
+            "room": "Demo only — no room reserved"
+          },
+          {
+            "day_of_week": 3,
+            "start_time": "16:00",
+            "end_time": "17:00",
+            "building": "Demo location — Film Collective (not reserved)",
+            "room": "Demo only — no room reserved"
+          }
+        ],
+        "links": [
+          {
+            "link_type": "Example placeholder website",
+            "url": "https://example.com/huddle-cs514/demo-5"
+          }
+        ]
+      },
+      "creationState": "not-created",
+      "clubId": null,
+      "ownerReference": null,
+      "relatedIds": {
+        "clubManager": [],
+        "meeting": [],
+        "location": [],
+        "link": [],
+        "customTag": []
+      },
+      "logo": {
+        "state": "prepared-not-uploaded",
+        "sourcePath": "docs/demo-logos/demo-5.png",
+        "storagePath": null,
+        "originalSvgPath": "docs/demo-logos/demo-5.svg",
+        "sourceSha256": "08693a9131ab6105e581333d4241f8888151067997e289d694e7e6a3a3caac24"
+      },
+      "verification": {
+        "managerAccess": "not-run",
+        "anonymousVisibility": "not-run"
+      }
+    },
+    {
+      "number": 6,
+      "name": "Demo: Photo Walks",
+      "university": {
+        "university_id": 1,
+        "name": "San Diego State University",
+        "domain": "sdsu.edu"
+      },
+      "status": "active",
+      "officialTags": [
+        {
+          "category_id": 42,
+          "name": "Photography"
+        },
+        {
+          "category_id": 141,
+          "name": "Visual Arts"
+        }
+      ],
+      "payload": {
+        "university_id": 1,
+        "name": "Demo: Photo Walks",
+        "description": "Fictional listing created for the Huddle CS 514 demonstration. Experiment with composition, light, and everyday subjects during imagined photo walks. This fictional club is designed for students using anything from a phone camera to a beginner camera. This example does not claim university recognition, real membership, or a reserved campus room. [Demo dataset: huddle-cs514-demo24-v1]",
+        "status": "active",
+        "categories": [
+          42,
+          141
+        ],
+        "custom_tags": [],
+        "meetings": [
+          {
+            "day_of_week": 6,
+            "start_time": "10:00",
+            "end_time": "12:00",
+            "building": "Demo location — Photo Walks (not reserved)",
+            "room": "Demo only — no room reserved"
+          }
+        ],
+        "links": []
+      },
+      "creationState": "not-created",
+      "clubId": null,
+      "ownerReference": null,
+      "relatedIds": {
+        "clubManager": [],
+        "meeting": [],
+        "location": [],
+        "link": [],
+        "customTag": []
+      },
+      "logo": null,
+      "verification": {
+        "managerAccess": "not-run",
+        "anonymousVisibility": "not-run"
+      }
+    },
+    {
+      "number": 7,
+      "name": "Demo: Trail Explorers",
+      "university": {
+        "university_id": 1,
+        "name": "San Diego State University",
+        "domain": "sdsu.edu"
+      },
+      "status": "active",
+      "officialTags": [
+        {
+          "category_id": 55,
+          "name": "Hiking"
+        },
+        {
+          "category_id": 184,
+          "name": "Travel & Exploration"
+        }
+      ],
+      "payload": {
+        "university_id": 1,
+        "name": "Demo: Trail Explorers",
+        "description": "Fictional listing created for the Huddle CS 514 demonstration. Discuss route planning and outdoor preparation, then imagine relaxed weekend walks. Students interested in fresh air, local exploration, and considerate group travel might enjoy this fictional listing. This example does not claim university recognition, real membership, or a reserved campus room. [Demo dataset: huddle-cs514-demo24-v1]",
+        "status": "active",
+        "categories": [
+          55,
+          184
+        ],
+        "custom_tags": [],
+        "meetings": [
+          {
+            "day_of_week": 0,
+            "start_time": "08:00",
+            "end_time": "10:00",
+            "building": "Demo location — Trail Explorers (not reserved)",
+            "room": "Demo only — no room reserved"
+          }
+        ],
+        "links": [
+          {
+            "link_type": "Example placeholder website",
+            "url": "https://example.com/huddle-cs514/demo-7"
+          }
+        ]
+      },
+      "creationState": "not-created",
+      "clubId": null,
+      "ownerReference": null,
+      "relatedIds": {
+        "clubManager": [],
+        "meeting": [],
+        "location": [],
+        "link": [],
+        "customTag": []
+      },
+      "logo": {
+        "state": "prepared-not-uploaded",
+        "sourcePath": "docs/demo-logos/demo-7.png",
+        "storagePath": null,
+        "originalSvgPath": "docs/demo-logos/demo-7.svg",
+        "sourceSha256": "0756ec89bbb9b79ba3c3ed66580df4ff28b3e3d14a60a01ddfcc558ffdf6a309"
+      },
+      "verification": {
+        "managerAccess": "not-run",
+        "anonymousVisibility": "not-run"
+      }
+    },
+    {
+      "number": 8,
+      "name": "Demo: Volleyball Club",
+      "university": {
+        "university_id": 1,
+        "name": "San Diego State University",
+        "domain": "sdsu.edu"
+      },
+      "status": "active",
+      "officialTags": [
+        {
+          "category_id": 63,
+          "name": "Volleyball"
+        },
+        {
+          "category_id": 54,
+          "name": "Fitness"
+        }
+      ],
+      "payload": {
+        "university_id": 1,
+        "name": "Demo: Volleyball Club",
+        "description": "Fictional listing created for the Huddle CS 514 demonstration. Practice introductory passing drills and friendly example games at a relaxed pace. The fictional sessions are designed for students interested in movement, teamwork, and learning fundamentals. This example does not claim university recognition, real membership, or a reserved campus room. [Demo dataset: huddle-cs514-demo24-v1]",
+        "status": "active",
+        "categories": [
+          63,
+          54
+        ],
+        "custom_tags": [],
+        "meetings": [
+          {
+            "day_of_week": 2,
+            "start_time": "18:00",
+            "end_time": "19:30",
+            "building": "Demo location — Volleyball Club (not reserved)",
+            "room": "Demo only — no room reserved"
+          }
+        ],
+        "links": []
+      },
+      "creationState": "not-created",
+      "clubId": null,
+      "ownerReference": null,
+      "relatedIds": {
+        "clubManager": [],
+        "meeting": [],
+        "location": [],
+        "link": [],
+        "customTag": []
+      },
+      "logo": null,
+      "verification": {
+        "managerAccess": "not-run",
+        "anonymousVisibility": "not-run"
+      }
+    },
+    {
+      "number": 9,
+      "name": "Demo: Board Game Nights",
+      "university": {
+        "university_id": 1,
+        "name": "San Diego State University",
+        "domain": "sdsu.edu"
+      },
+      "status": "active",
+      "officialTags": [
+        {
+          "category_id": 2,
+          "name": "Board Games"
+        },
+        {
+          "category_id": 10,
+          "name": "Tabletop RPGs"
+        }
+      ],
+      "payload": {
+        "university_id": 1,
+        "name": "Demo: Board Game Nights",
+        "description": "Fictional listing created for the Huddle CS 514 demonstration. Learn short strategy games, trade cooperative-game ideas, and outline beginner role-playing adventures. This fictional social group is for students who enjoy playful problem solving and welcoming game tables. This example does not claim university recognition, real membership, or a reserved campus room. [Demo dataset: huddle-cs514-demo24-v1]",
+        "status": "active",
+        "categories": [
+          2,
+          10
+        ],
+        "custom_tags": [],
+        "meetings": [
+          {
+            "day_of_week": 5,
+            "start_time": "18:00",
+            "end_time": "20:00",
+            "building": "Demo location — Board Game Nights (not reserved)",
+            "room": "Demo only — no room reserved"
+          },
+          {
+            "day_of_week": 6,
+            "start_time": "18:00",
+            "end_time": "20:00",
+            "building": "Demo location — Board Game Nights (not reserved)",
+            "room": "Demo only — no room reserved"
+          }
+        ],
+        "links": [
+          {
+            "link_type": "Example placeholder website",
+            "url": "https://example.com/huddle-cs514/demo-9"
+          }
+        ]
+      },
+      "creationState": "not-created",
+      "clubId": null,
+      "ownerReference": null,
+      "relatedIds": {
+        "clubManager": [],
+        "meeting": [],
+        "location": [],
+        "link": [],
+        "customTag": []
+      },
+      "logo": {
+        "state": "prepared-not-uploaded",
+        "sourcePath": "docs/demo-logos/demo-9.png",
+        "storagePath": null,
+        "originalSvgPath": "docs/demo-logos/demo-9.svg",
+        "sourceSha256": "2f0875fdd0ef7941fee3b2d6d3f277862940943be5d5ffaeff1b5f533dfd529a"
+      },
+      "verification": {
+        "managerAccess": "not-run",
+        "anonymousVisibility": "not-run"
+      }
+    },
+    {
+      "number": 10,
+      "name": "Demo: Cooking Club",
+      "university": {
+        "university_id": 1,
+        "name": "San Diego State University",
+        "domain": "sdsu.edu"
+      },
+      "status": "active",
+      "officialTags": [
+        {
+          "category_id": 182,
+          "name": "Cooking & Baking"
+        },
+        {
+          "category_id": 175,
+          "name": "Cultural Exchange"
+        }
+      ],
+      "payload": {
+        "university_id": 1,
+        "name": "Demo: Cooking Club",
+        "description": "Fictional listing created for the Huddle CS 514 demonstration. Share imagined recipe themes, compare cooking techniques, and plan simple example menus. Students curious about food traditions and beginner kitchen skills might enjoy these fictional discussions. This example does not claim university recognition, real membership, or a reserved campus room. [Demo dataset: huddle-cs514-demo24-v1]",
+        "status": "active",
+        "categories": [
+          182,
+          175
+        ],
+        "custom_tags": [],
+        "meetings": [
+          {
+            "day_of_week": 4,
+            "start_time": "17:00",
+            "end_time": "19:00",
+            "building": "Demo location — Cooking Club (not reserved)",
+            "room": "Demo only — no room reserved"
+          }
+        ],
+        "links": []
+      },
+      "creationState": "not-created",
+      "clubId": null,
+      "ownerReference": null,
+      "relatedIds": {
+        "clubManager": [],
+        "meeting": [],
+        "location": [],
+        "link": [],
+        "customTag": []
+      },
+      "logo": null,
+      "verification": {
+        "managerAccess": "not-run",
+        "anonymousVisibility": "not-run"
+      }
+    },
+    {
+      "number": 11,
+      "name": "Demo: Community Volunteers",
+      "university": {
+        "university_id": 1,
+        "name": "San Diego State University",
+        "domain": "sdsu.edu"
+      },
+      "status": "active",
+      "officialTags": [
+        {
+          "category_id": 159,
+          "name": "Volunteering"
+        },
+        {
+          "category_id": 94,
+          "name": "Food Security"
+        }
+      ],
+      "payload": {
+        "university_id": 1,
+        "name": "Demo: Community Volunteers",
+        "description": "Fictional listing created for the Huddle CS 514 demonstration. Discuss food-security topics and design hypothetical service projects. This fictional group is for students interested in community learning; it does not advertise real volunteering placements or partnerships. This example does not claim university recognition, real membership, or a reserved campus room. [Demo dataset: huddle-cs514-demo24-v1]",
+        "status": "active",
+        "categories": [
+          159,
+          94
+        ],
+        "custom_tags": [],
+        "meetings": [
+          {
+            "day_of_week": 6,
+            "start_time": "09:00",
+            "end_time": "11:00",
+            "building": "Demo location — Community Volunteers (not reserved)",
+            "room": "Demo only — no room reserved"
+          }
+        ],
+        "links": []
+      },
+      "creationState": "not-created",
+      "clubId": null,
+      "ownerReference": null,
+      "relatedIds": {
+        "clubManager": [],
+        "meeting": [],
+        "location": [],
+        "link": [],
+        "customTag": []
+      },
+      "logo": null,
+      "verification": {
+        "managerAccess": "not-run",
+        "anonymousVisibility": "not-run"
+      }
+    },
+    {
+      "number": 12,
+      "name": "Demo: Language Exchange",
+      "university": {
+        "university_id": 1,
+        "name": "San Diego State University",
+        "domain": "sdsu.edu"
+      },
+      "status": "active",
+      "officialTags": [
+        {
+          "category_id": 7,
+          "name": "Language Exchange"
+        },
+        {
+          "category_id": 73,
+          "name": "International Students"
+        }
+      ],
+      "payload": {
+        "university_id": 1,
+        "name": "Demo: Language Exchange",
+        "description": "Fictional listing created for the Huddle CS 514 demonstration. Practice casual conversation prompts and exchange ideas about learning languages. This fictional group is designed for students interested in patient conversation, cultural curiosity, and learning together. This example does not claim university recognition, real membership, or a reserved campus room. [Demo dataset: huddle-cs514-demo24-v1]",
+        "status": "active",
+        "categories": [
+          7,
+          73
+        ],
+        "custom_tags": [
+          "Demo Campus Connections"
+        ],
+        "meetings": [
+          {
+            "day_of_week": 3,
+            "start_time": "15:00",
+            "end_time": "16:00",
+            "building": "Demo location — Language Exchange (not reserved)",
+            "room": "Demo only — no room reserved"
+          }
+        ],
+        "links": []
+      },
+      "creationState": "not-created",
+      "clubId": null,
+      "ownerReference": null,
+      "relatedIds": {
+        "clubManager": [],
+        "meeting": [],
+        "location": [],
+        "link": [],
+        "customTag": []
+      },
+      "logo": null,
+      "verification": {
+        "managerAccess": "not-run",
+        "anonymousVisibility": "not-run"
+      }
+    },
+    {
+      "number": 13,
+      "name": "Demo: Music Makers",
+      "university": {
+        "university_id": 1,
+        "name": "San Diego State University",
+        "domain": "sdsu.edu"
+      },
+      "status": "active",
+      "officialTags": [
+        {
+          "category_id": 38,
+          "name": "Music"
+        },
+        {
+          "category_id": 46,
+          "name": "Music Production"
+        }
+      ],
+      "payload": {
+        "university_id": 1,
+        "name": "Demo: Music Makers",
+        "description": "Fictional listing created for the Huddle CS 514 demonstration. Compare rhythm ideas, sketch short melodies, and discuss simple recording techniques. Beginner musicians and curious producers might enjoy these fictional creative sessions. This example does not claim university recognition, real membership, or a reserved campus room. [Demo dataset: huddle-cs514-demo24-v1]",
+        "status": "active",
+        "categories": [
+          38,
+          46
+        ],
+        "custom_tags": [],
+        "meetings": [
+          {
+            "day_of_week": 1,
+            "start_time": "19:00",
+            "end_time": "20:00",
+            "building": "Demo location — Music Makers (not reserved)",
+            "room": "Demo only — no room reserved"
+          }
+        ],
+        "links": []
+      },
+      "creationState": "not-created",
+      "clubId": null,
+      "ownerReference": null,
+      "relatedIds": {
+        "clubManager": [],
+        "meeting": [],
+        "location": [],
+        "link": [],
+        "customTag": []
+      },
+      "logo": null,
+      "verification": {
+        "managerAccess": "not-run",
+        "anonymousVisibility": "not-run"
+      }
+    },
+    {
+      "number": 14,
+      "name": "Demo: Chess and Coffee",
+      "university": {
+        "university_id": 1,
+        "name": "San Diego State University",
+        "domain": "sdsu.edu"
+      },
+      "status": "active",
+      "officialTags": [
+        {
+          "category_id": 11,
+          "name": "Chess"
+        },
+        {
+          "category_id": 139,
+          "name": "Professional Networking"
+        }
+      ],
+      "payload": {
+        "university_id": 1,
+        "name": "Demo: Chess and Coffee",
+        "description": "Fictional listing created for the Huddle CS 514 demonstration. Work through beginner chess positions and practice friendly introductions between games. This fictional group suits students interested in strategy, conversation, and meeting peers across subjects. This example does not claim university recognition, real membership, or a reserved campus room. [Demo dataset: huddle-cs514-demo24-v1]",
+        "status": "active",
+        "categories": [
+          11,
+          139
+        ],
+        "custom_tags": [],
+        "meetings": [
+          {
+            "day_of_week": 4,
+            "start_time": "10:00",
+            "end_time": "11:00",
+            "building": "Demo location — Chess and Coffee (not reserved)",
+            "room": "Demo only — no room reserved"
+          }
+        ],
+        "links": []
+      },
+      "creationState": "not-created",
+      "clubId": null,
+      "ownerReference": null,
+      "relatedIds": {
+        "clubManager": [],
+        "meeting": [],
+        "location": [],
+        "link": [],
+        "customTag": []
+      },
+      "logo": null,
+      "verification": {
+        "managerAccess": "not-run",
+        "anonymousVisibility": "not-run"
+      }
+    },
+    {
+      "number": 15,
+      "name": "Demo: Data Science Circle",
+      "university": {
+        "university_id": 2,
+        "name": "University of California, San Diego",
+        "domain": "ucsd.edu"
+      },
+      "status": "active",
+      "officialTags": [
+        {
+          "category_id": 109,
+          "name": "Data Science"
+        },
+        {
+          "category_id": 131,
+          "name": "Scientific Research"
+        }
+      ],
+      "payload": {
+        "university_id": 2,
+        "name": "Demo: Data Science Circle",
+        "description": "Fictional listing created for the Huddle CS 514 demonstration. Explore small example datasets, compare charts, and discuss reproducible research questions. This fictional circle is intended for students who enjoy analysis, careful explanations, and learning by example. This example does not claim university recognition, real membership, or a reserved campus room. [Demo dataset: huddle-cs514-demo24-v1]",
+        "status": "active",
+        "categories": [
+          109,
+          131
+        ],
+        "custom_tags": [],
+        "meetings": [
+          {
+            "day_of_week": 1,
+            "start_time": "08:00",
+            "end_time": "09:00",
+            "building": "Demo location — Data Science Circle (not reserved)",
+            "room": "Demo only — no room reserved"
+          },
+          {
+            "day_of_week": 3,
+            "start_time": "14:00",
+            "end_time": "15:00",
+            "building": "Demo location — Data Science Circle (not reserved)",
+            "room": "Demo only — no room reserved"
+          }
+        ],
+        "links": [
+          {
+            "link_type": "Example placeholder website",
+            "url": "https://example.com/huddle-cs514/demo-15"
+          }
+        ]
+      },
+      "creationState": "not-created",
+      "clubId": null,
+      "ownerReference": null,
+      "relatedIds": {
+        "clubManager": [],
+        "meeting": [],
+        "location": [],
+        "link": [],
+        "customTag": []
+      },
+      "logo": {
+        "state": "prepared-not-uploaded",
+        "sourcePath": "docs/demo-logos/demo-15.png",
+        "storagePath": null,
+        "originalSvgPath": "docs/demo-logos/demo-15.svg",
+        "sourceSha256": "d4c4b01e82cca75f19918714d1449b58071839e9b4299530293ee9e36f56c3e1"
+      },
+      "verification": {
+        "managerAccess": "not-run",
+        "anonymousVisibility": "not-run"
+      }
+    },
+    {
+      "number": 16,
+      "name": "Demo: Ocean Sustainability Crew",
+      "university": {
+        "university_id": 2,
+        "name": "University of California, San Diego",
+        "domain": "ucsd.edu"
+      },
+      "status": "active",
+      "officialTags": [
+        {
+          "category_id": 85,
+          "name": "Sustainability"
+        },
+        {
+          "category_id": 159,
+          "name": "Volunteering"
+        }
+      ],
+      "payload": {
+        "university_id": 2,
+        "name": "Demo: Ocean Sustainability Crew",
+        "description": "Fictional listing created for the Huddle CS 514 demonstration. Discuss ocean sustainability and sketch hypothetical awareness activities. This fictional group offers demonstration content only; no real beach events, volunteer placements, or environmental partnerships are claimed. This example does not claim university recognition, real membership, or a reserved campus room. [Demo dataset: huddle-cs514-demo24-v1]",
+        "status": "active",
+        "categories": [
+          85,
+          159
+        ],
+        "custom_tags": [],
+        "meetings": [
+          {
+            "day_of_week": 6,
+            "start_time": "08:00",
+            "end_time": "10:00",
+            "building": "Demo location — Ocean Sustainability Crew (not reserved)",
+            "room": "Demo only — no room reserved"
+          },
+          {
+            "day_of_week": 2,
+            "start_time": "16:00",
+            "end_time": "17:00",
+            "building": "Demo location — Ocean Sustainability Crew (not reserved)",
+            "room": "Demo only — no room reserved"
+          }
+        ],
+        "links": []
+      },
+      "creationState": "not-created",
+      "clubId": null,
+      "ownerReference": null,
+      "relatedIds": {
+        "clubManager": [],
+        "meeting": [],
+        "location": [],
+        "link": [],
+        "customTag": []
+      },
+      "logo": null,
+      "verification": {
+        "managerAccess": "not-run",
+        "anonymousVisibility": "not-run"
+      }
+    },
+    {
+      "number": 17,
+      "name": "Demo: Women in Computing",
+      "university": {
+        "university_id": 2,
+        "name": "University of California, San Diego",
+        "domain": "ucsd.edu"
+      },
+      "status": "active",
+      "officialTags": [
+        {
+          "category_id": 79,
+          "name": "Women in STEM"
+        },
+        {
+          "category_id": 117,
+          "name": "Software Development"
+        }
+      ],
+      "payload": {
+        "university_id": 2,
+        "name": "Demo: Women in Computing",
+        "description": "Fictional listing created for the Huddle CS 514 demonstration. Share learning resources, discuss accessible project ideas, and imagine supportive peer-learning sessions. This fictional community is for exploring inclusive computing; it is not an actual university organization or mentorship program. This example does not claim university recognition, real membership, or a reserved campus room. [Demo dataset: huddle-cs514-demo24-v1]",
+        "status": "active",
+        "categories": [
+          79,
+          117
+        ],
+        "custom_tags": [],
+        "meetings": [
+          {
+            "day_of_week": 4,
+            "start_time": "18:00",
+            "end_time": "19:00",
+            "building": "Demo location — Women in Computing (not reserved)",
+            "room": "Demo only — no room reserved"
+          }
+        ],
+        "links": []
+      },
+      "creationState": "not-created",
+      "clubId": null,
+      "ownerReference": null,
+      "relatedIds": {
+        "clubManager": [],
+        "meeting": [],
+        "location": [],
+        "link": [],
+        "customTag": []
+      },
+      "logo": null,
+      "verification": {
+        "managerAccess": "not-run",
+        "anonymousVisibility": "not-run"
+      }
+    },
+    {
+      "number": 18,
+      "name": "Demo: Esports Arena",
+      "university": {
+        "university_id": 2,
+        "name": "University of California, San Diego",
+        "domain": "ucsd.edu"
+      },
+      "status": "active",
+      "officialTags": [
+        {
+          "category_id": 9,
+          "name": "Esports"
+        },
+        {
+          "category_id": 179,
+          "name": "Video Games"
+        }
+      ],
+      "payload": {
+        "university_id": 2,
+        "name": "Demo: Esports Arena",
+        "description": "Fictional listing created for the Huddle CS 514 demonstration. Compare game strategy, team communication, and responsible play in a fictional social setting. Students interested in gaming discussions might enjoy this example listing. No recurring meetings are scheduled, intentionally exercising the no-meetings display. This example does not claim university recognition, real membership, or a reserved campus room. [Demo dataset: huddle-cs514-demo24-v1]",
+        "status": "active",
+        "categories": [
+          9,
+          179
+        ],
+        "custom_tags": [],
+        "meetings": [],
+        "links": []
+      },
+      "creationState": "not-created",
+      "clubId": null,
+      "ownerReference": null,
+      "relatedIds": {
+        "clubManager": [],
+        "meeting": [],
+        "location": [],
+        "link": [],
+        "customTag": []
+      },
+      "logo": null,
+      "verification": {
+        "managerAccess": "not-run",
+        "anonymousVisibility": "not-run"
+      }
+    },
+    {
+      "number": 19,
+      "name": "Demo: Health Innovators",
+      "university": {
+        "university_id": 5,
+        "name": "University of California, Los Angeles",
+        "domain": "ucla.edu"
+      },
+      "status": "active",
+      "officialTags": [
+        {
+          "category_id": 132,
+          "name": "Medicine & Healthcare"
+        },
+        {
+          "category_id": 28,
+          "name": "Entrepreneurship"
+        }
+      ],
+      "payload": {
+        "university_id": 5,
+        "name": "Demo: Health Innovators",
+        "description": "Fictional listing created for the Huddle CS 514 demonstration. Discuss hypothetical healthcare design challenges and sketch student project concepts. This fictional group is educational demonstration content, not a provider of medical advice, clinical opportunities, or patient services. This example does not claim university recognition, real membership, or a reserved campus room. [Demo dataset: huddle-cs514-demo24-v1]",
+        "status": "active",
+        "categories": [
+          132,
+          28
+        ],
+        "custom_tags": [],
+        "meetings": [
+          {
+            "day_of_week": 2,
+            "start_time": "09:00",
+            "end_time": "10:00",
+            "building": "Demo location — Health Innovators (not reserved)",
+            "room": "Demo only — no room reserved"
+          }
+        ],
+        "links": [
+          {
+            "link_type": "Example placeholder website",
+            "url": "https://example.com/huddle-cs514/demo-19"
+          }
+        ]
+      },
+      "creationState": "not-created",
+      "clubId": null,
+      "ownerReference": null,
+      "relatedIds": {
+        "clubManager": [],
+        "meeting": [],
+        "location": [],
+        "link": [],
+        "customTag": []
+      },
+      "logo": null,
+      "verification": {
+        "managerAccess": "not-run",
+        "anonymousVisibility": "not-run"
+      }
+    },
+    {
+      "number": 20,
+      "name": "Demo: Creative Design Guild",
+      "university": {
+        "university_id": 5,
+        "name": "University of California, Los Angeles",
+        "domain": "ucla.edu"
+      },
+      "status": "active",
+      "officialTags": [
+        {
+          "category_id": 142,
+          "name": "Graphic Design"
+        },
+        {
+          "category_id": 123,
+          "name": "UI/UX Design"
+        }
+      ],
+      "payload": {
+        "university_id": 5,
+        "name": "Demo: Creative Design Guild",
+        "description": "Fictional listing created for the Huddle CS 514 demonstration. Explore layout, typography, and approachable interface sketches through fictional design prompts. Students interested in visual communication and constructive critique might enjoy the example activities. This example does not claim university recognition, real membership, or a reserved campus room. [Demo dataset: huddle-cs514-demo24-v1]",
+        "status": "active",
+        "categories": [
+          142,
+          123
+        ],
+        "custom_tags": [],
+        "meetings": [
+          {
+            "day_of_week": 3,
+            "start_time": "14:00",
+            "end_time": "15:00",
+            "building": "Demo location — Creative Design Guild (not reserved)",
+            "room": "Demo only — no room reserved"
+          },
+          {
+            "day_of_week": 5,
+            "start_time": "10:00",
+            "end_time": "11:00",
+            "building": "Demo location — Creative Design Guild (not reserved)",
+            "room": "Demo only — no room reserved"
+          }
+        ],
+        "links": []
+      },
+      "creationState": "not-created",
+      "clubId": null,
+      "ownerReference": null,
+      "relatedIds": {
+        "clubManager": [],
+        "meeting": [],
+        "location": [],
+        "link": [],
+        "customTag": []
+      },
+      "logo": null,
+      "verification": {
+        "managerAccess": "not-run",
+        "anonymousVisibility": "not-run"
+      }
+    },
+    {
+      "number": 21,
+      "name": "Demo: Social Impact Lab",
+      "university": {
+        "university_id": 5,
+        "name": "University of California, Los Angeles",
+        "domain": "ucla.edu"
+      },
+      "status": "active",
+      "officialTags": [
+        {
+          "category_id": 91,
+          "name": "Social Justice"
+        },
+        {
+          "category_id": 90,
+          "name": "Civic Engagement"
+        }
+      ],
+      "payload": {
+        "university_id": 5,
+        "name": "Demo: Social Impact Lab",
+        "description": "Fictional listing created for the Huddle CS 514 demonstration. Discuss fictional community scenarios and practice thoughtful civic-project planning. This example group is for students interested in listening, collaboration, and social questions; no real advocacy campaign or partner is represented. This example does not claim university recognition, real membership, or a reserved campus room. [Demo dataset: huddle-cs514-demo24-v1]",
+        "status": "active",
+        "categories": [
+          91,
+          90
+        ],
+        "custom_tags": [],
+        "meetings": [
+          {
+            "day_of_week": 0,
+            "start_time": "11:00",
+            "end_time": "12:00",
+            "building": "Demo location — Social Impact Lab (not reserved)",
+            "room": "Demo only — no room reserved"
+          }
+        ],
+        "links": []
+      },
+      "creationState": "not-created",
+      "clubId": null,
+      "ownerReference": null,
+      "relatedIds": {
+        "clubManager": [],
+        "meeting": [],
+        "location": [],
+        "link": [],
+        "customTag": []
+      },
+      "logo": null,
+      "verification": {
+        "managerAccess": "not-run",
+        "anonymousVisibility": "not-run"
+      }
+    },
+    {
+      "number": 22,
+      "name": "Demo: Running and Wellness",
+      "university": {
+        "university_id": 5,
+        "name": "University of California, Los Angeles",
+        "domain": "ucla.edu"
+      },
+      "status": "active",
+      "officialTags": [
+        {
+          "category_id": 64,
+          "name": "Running"
+        },
+        {
+          "category_id": 158,
+          "name": "Mental Health & Wellness"
+        }
+      ],
+      "payload": {
+        "university_id": 5,
+        "name": "Demo: Running and Wellness",
+        "description": "Fictional listing created for the Huddle CS 514 demonstration. Imagine gentle morning runs and conversations about balanced routines. This fictional group is for students interested in movement and connection, not professional fitness coaching or mental-health treatment. This example does not claim university recognition, real membership, or a reserved campus room. [Demo dataset: huddle-cs514-demo24-v1]",
+        "status": "active",
+        "categories": [
+          64,
+          158
+        ],
+        "custom_tags": [],
+        "meetings": [
+          {
+            "day_of_week": 3,
+            "start_time": "06:30",
+            "end_time": "07:30",
+            "building": "Demo location — Running and Wellness (not reserved)",
+            "room": "Demo only — no room reserved"
+          },
+          {
+            "day_of_week": 6,
+            "start_time": "07:00",
+            "end_time": "08:00",
+            "building": "Demo location — Running and Wellness (not reserved)",
+            "room": "Demo only — no room reserved"
+          }
+        ],
+        "links": [
+          {
+            "link_type": "Example placeholder website",
+            "url": "https://example.com/huddle-cs514/demo-22"
+          }
+        ]
+      },
+      "creationState": "not-created",
+      "clubId": null,
+      "ownerReference": null,
+      "relatedIds": {
+        "clubManager": [],
+        "meeting": [],
+        "location": [],
+        "link": [],
+        "customTag": []
+      },
+      "logo": null,
+      "verification": {
+        "managerAccess": "not-run",
+        "anonymousVisibility": "not-run"
+      }
+    },
+    {
+      "number": 23,
+      "name": "Demo: Unpublished Robotics Club",
+      "university": {
+        "university_id": 1,
+        "name": "San Diego State University",
+        "domain": "sdsu.edu"
+      },
+      "status": "pending",
+      "officialTags": [
+        {
+          "category_id": 104,
+          "name": "Robotics"
+        },
+        {
+          "category_id": 100,
+          "name": "Engineering"
+        }
+      ],
+      "payload": {
+        "university_id": 1,
+        "name": "Demo: Unpublished Robotics Club",
+        "description": "Fictional listing created for the Huddle CS 514 demonstration. This fictional draft is deliberately unpublished for manager-only visibility testing. Its imagined activity is a small robot-design workshop; anonymous visitors must not see this pending listing. This example does not claim university recognition, real membership, or a reserved campus room. [Demo dataset: huddle-cs514-demo24-v1]",
+        "status": "pending",
+        "categories": [
+          104,
+          100
+        ],
+        "custom_tags": [],
+        "meetings": [
+          {
+            "day_of_week": 2,
+            "start_time": "15:00",
+            "end_time": "16:00",
+            "building": "Demo location — Unpublished Robotics Club (not reserved)",
+            "room": "Demo only — no room reserved"
+          }
+        ],
+        "links": []
+      },
+      "creationState": "not-created",
+      "clubId": null,
+      "ownerReference": null,
+      "relatedIds": {
+        "clubManager": [],
+        "meeting": [],
+        "location": [],
+        "link": [],
+        "customTag": []
+      },
+      "logo": null,
+      "verification": {
+        "managerAccess": "not-run",
+        "anonymousVisibility": "not-run"
+      }
+    },
+    {
+      "number": 24,
+      "name": "Demo: Paused Book Club",
+      "university": {
+        "university_id": 1,
+        "name": "San Diego State University",
+        "domain": "sdsu.edu"
+      },
+      "status": "inactive",
+      "officialTags": [
+        {
+          "category_id": 183,
+          "name": "Reading & Books"
+        },
+        {
+          "category_id": 49,
+          "name": "Creative Writing"
+        }
+      ],
+      "payload": {
+        "university_id": 1,
+        "name": "Demo: Paused Book Club",
+        "description": "Fictional listing created for the Huddle CS 514 demonstration. This fictional reading group is deliberately inactive for manager-only visibility testing. Its imagined activities include comparing short stories and discussing writing prompts; it is not publicly available. This example does not claim university recognition, real membership, or a reserved campus room. [Demo dataset: huddle-cs514-demo24-v1]",
+        "status": "inactive",
+        "categories": [
+          183,
+          49
+        ],
+        "custom_tags": [],
+        "meetings": [
+          {
+            "day_of_week": 4,
+            "start_time": "17:00",
+            "end_time": "18:00",
+            "building": "Demo location — Paused Book Club (not reserved)",
+            "room": "Demo only — no room reserved"
+          }
+        ],
+        "links": []
+      },
+      "creationState": "not-created",
+      "clubId": null,
+      "ownerReference": null,
+      "relatedIds": {
+        "clubManager": [],
+        "meeting": [],
+        "location": [],
+        "link": [],
+        "customTag": []
+      },
+      "logo": null,
+      "verification": {
+        "managerAccess": "not-run",
+        "anonymousVisibility": "not-run"
+      }
+    }
+  ]
+}

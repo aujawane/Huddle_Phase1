@@ -1,0 +1,14 @@
+{
+  "checkedAt": "2026-11-29T01:36:27.278Z",
+  "project": "yftlnxqiqthfzeawxvzb",
+  "state": "blocked-no-connected-manager-session",
+  "publicTableCount": 10,
+  "hostedPublicDataUnchangedSinceBaseline": true,
+  "plannedClubs": 24,
+  "createdClubs": 0,
+  "managerSessionAvailable": false,
+  "postSeedVerificationRun": false,
+  "preparedLogos": 6,
+  "remoteWritesPerformed": false,
+  "settingsSchemaRlsOrCodeChanged": false
+}

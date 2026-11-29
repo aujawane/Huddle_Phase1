@@ -1,0 +1,2129 @@
+{
+  "operationId": "huddle-cs514-demo24-v1",
+  "project": "yftlnxqiqthfzeawxvzb",
+  "checkedAt": "2026-11-29T01:31:52.851Z",
+  "publicTables": [
+    {
+      "table_name": "university",
+      "count": 10,
+      "fingerprint": "25e4a0a903ecccac700eab421701ed44",
+      "rows": [
+        {
+          "key": {
+            "university_id": 4
+          },
+          "fingerprint": "300ffd3f5b037b6d81e6fdb66353c5e2"
+        },
+        {
+          "key": {
+            "university_id": 9
+          },
+          "fingerprint": "6572de1405b8e009c8db16f10678fbb5"
+        },
+        {
+          "key": {
+            "university_id": 1
+          },
+          "fingerprint": "fbd38e2e1655a38fd03476dfd7e937a2"
+        },
+        {
+          "key": {
+            "university_id": 8
+          },
+          "fingerprint": "1213e97eb534c94f71e660e05adc16d0"
+        },
+        {
+          "key": {
+            "university_id": 7
+          },
+          "fingerprint": "c3027ee356a2c29f81282e9129687258"
+        },
+        {
+          "key": {
+            "university_id": 10
+          },
+          "fingerprint": "daa21bc1c7911bb93b6ae17a8623e1c3"
+        },
+        {
+          "key": {
+            "university_id": 5
+          },
+          "fingerprint": "0cd32f98fef074d45534777f993abe00"
+        },
+        {
+          "key": {
+            "university_id": 2
+          },
+          "fingerprint": "428a7ff23fe2d69a310a582b48a16cc0"
+        },
+        {
+          "key": {
+            "university_id": 3
+          },
+          "fingerprint": "b3f6f6d7bedb7f6b744fcfe25150de3a"
+        },
+        {
+          "key": {
+            "university_id": 6
+          },
+          "fingerprint": "c2ef2f86e56175da0c1776be6706cf67"
+        }
+      ]
+    },
+    {
+      "table_name": "club",
+      "count": 2,
+      "fingerprint": "8833b6739a58064cfd07db3550676352",
+      "rows": [
+        {
+          "key": {
+            "club_id": 8
+          },
+          "fingerprint": "8ed138e3fac1a9100bd867934a898674"
+        },
+        {
+          "key": {
+            "club_id": 3
+          },
+          "fingerprint": "7b403bad79cca224ff4a87e212c5ad75"
+        }
+      ]
+    },
+    {
+      "table_name": "category_type",
+      "count": 17,
+      "fingerprint": "430a9f92a9b3ef2fd8072993ca69b28d",
+      "rows": [
+        {
+          "key": {
+            "type_id": 1
+          },
+          "fingerprint": "5aa4cd2d0f590c96dd17d48d5988c001"
+        },
+        {
+          "key": {
+            "type_id": 10
+          },
+          "fingerprint": "2c355a65d15332df2edbe9880023c4aa"
+        },
+        {
+          "key": {
+            "type_id": 11
+          },
+          "fingerprint": "b8e20c5e0532f4991fd75d60b74d02a6"
+        },
+        {
+          "key": {
+            "type_id": 12
+          },
+          "fingerprint": "78572a42d510a22c8b6b99a81f0c5d21"
+        },
+        {
+          "key": {
+            "type_id": 13
+          },
+          "fingerprint": "5fd49a1f5d5ba145dc89a00945f0b885"
+        },
+        {
+          "key": {
+            "type_id": 14
+          },
+          "fingerprint": "07ba8bbb4a66c9c17cd5b44fbe6e32d4"
+        },
+        {
+          "key": {
+            "type_id": 15
+          },
+          "fingerprint": "8ff797f051d5a80f927d65a013536f95"
+        },
+        {
+          "key": {
+            "type_id": 16
+          },
+          "fingerprint": "91631b4ab74db2f20afef68e38371a9b"
+        },
+        {
+          "key": {
+            "type_id": 17
+          },
+          "fingerprint": "d7d78e36b08885649bc379eae0222d9f"
+        },
+        {
+          "key": {
+            "type_id": 2
+          },
+          "fingerprint": "fc1629612195fcf53760669d473cfce3"
+        },
+        {
+          "key": {
+            "type_id": 3
+          },
+          "fingerprint": "08e7626786978f0b8ff1d6ccdde346b7"
+        },
+        {
+          "key": {
+            "type_id": 4
+          },
+          "fingerprint": "7effd94df244c39bc105b5b0d5b86f1a"
+        },
+        {
+          "key": {
+            "type_id": 5
+          },
+          "fingerprint": "517a65d1c979b5ac96dda75370dd9a86"
+        },
+        {
+          "key": {
+            "type_id": 6
+          },
+          "fingerprint": "a909580214ff07e205981f30671df501"
+        },
+        {
+          "key": {
+            "type_id": 7
+          },
+          "fingerprint": "289b356fef24d0946d9c8e984aaf85d4"
+        },
+        {
+          "key": {
+            "type_id": 8
+          },
+          "fingerprint": "729dba9be3b0d23aa83b99ab852389f8"
+        },
+        {
+          "key": {
+            "type_id": 9
+          },
+          "fingerprint": "b958559082f02b1b77fa28b7336be861"
+        }
+      ]
+    },
+    {
+      "table_name": "category",
+      "count": 144,
+      "fingerprint": "cd50e6156d9bd6b6a10bc55604516a86",
+      "rows": [
+        {
+          "key": {
+            "category_id": 1
+          },
+          "fingerprint": "59f76f1472d6943187fb7dd42991c34b"
+        },
+        {
+          "key": {
+            "category_id": 12
+          },
+          "fingerprint": "3c406bc8e17098d1cc298ed41077b632"
+        },
+        {
+          "key": {
+            "category_id": 13
+          },
+          "fingerprint": "5cb941c50db5664f7ee249f018b26750"
+        },
+        {
+          "key": {
+            "category_id": 14
+          },
+          "fingerprint": "bdd597153be1e2a10fffadb58a050cfb"
+        },
+        {
+          "key": {
+            "category_id": 3
+          },
+          "fingerprint": "f32396958b8606b30cfde5aee0d7f757"
+        },
+        {
+          "key": {
+            "category_id": 4
+          },
+          "fingerprint": "f2a335126ade86c6fae5db5a2cd70f9c"
+        },
+        {
+          "key": {
+            "category_id": 5
+          },
+          "fingerprint": "d084d8fa232c82c66ec1c3ba204b63a3"
+        },
+        {
+          "key": {
+            "category_id": 6
+          },
+          "fingerprint": "44a7022f57d4461d3680e2bb4b72fd71"
+        },
+        {
+          "key": {
+            "category_id": 8
+          },
+          "fingerprint": "89e630b3ed592ddf2cce39d181904c8b"
+        },
+        {
+          "key": {
+            "category_id": 100
+          },
+          "fingerprint": "dba4cc8f5a2f499bfecd9c374d7a8a2a"
+        },
+        {
+          "key": {
+            "category_id": 111
+          },
+          "fingerprint": "a6193a9196313f5b06d1193d819cffba"
+        },
+        {
+          "key": {
+            "category_id": 112
+          },
+          "fingerprint": "545af1263b25be61a2a2bad1c6ef85c4"
+        },
+        {
+          "key": {
+            "category_id": 127
+          },
+          "fingerprint": "00b0dff9b0b5d29949e767f407b0f242"
+        },
+        {
+          "key": {
+            "category_id": 128
+          },
+          "fingerprint": "e504bce12ab703ef269aa269dc7d5249"
+        },
+        {
+          "key": {
+            "category_id": 129
+          },
+          "fingerprint": "90bbc49dce43fc5fed23c7b45b802d0f"
+        },
+        {
+          "key": {
+            "category_id": 131
+          },
+          "fingerprint": "7774fe45835559031bd6d58f0c7ea4c8"
+        },
+        {
+          "key": {
+            "category_id": 132
+          },
+          "fingerprint": "5d66f0ae23375f516519a28f8f94953f"
+        },
+        {
+          "key": {
+            "category_id": 137
+          },
+          "fingerprint": "9f83c060e9b0266f6ff639c28add4195"
+        },
+        {
+          "key": {
+            "category_id": 139
+          },
+          "fingerprint": "a94402df000619bee07d488f970ae394"
+        },
+        {
+          "key": {
+            "category_id": 140
+          },
+          "fingerprint": "51a2bf645a7d55e69d76b3451eb5ab88"
+        },
+        {
+          "key": {
+            "category_id": 25
+          },
+          "fingerprint": "ac9f0d9a72093668d27c284500d3e901"
+        },
+        {
+          "key": {
+            "category_id": 28
+          },
+          "fingerprint": "fe96fe575528e1f71ddb1562e50caa5d"
+        },
+        {
+          "key": {
+            "category_id": 33
+          },
+          "fingerprint": "254742d477fb2a1aa68503060499aa32"
+        },
+        {
+          "key": {
+            "category_id": 34
+          },
+          "fingerprint": "72b2f89054b35a7d08455b1d6385f9af"
+        },
+        {
+          "key": {
+            "category_id": 36
+          },
+          "fingerprint": "073be78886050e8342819d4520b984a8"
+        },
+        {
+          "key": {
+            "category_id": 141
+          },
+          "fingerprint": "ac01ea96a2d2a12aa1c385b5a323863f"
+        },
+        {
+          "key": {
+            "category_id": 142
+          },
+          "fingerprint": "4ed528a075c4d7abb09140717f848509"
+        },
+        {
+          "key": {
+            "category_id": 144
+          },
+          "fingerprint": "d5f49735c45817c22b359fb54f99a712"
+        },
+        {
+          "key": {
+            "category_id": 38
+          },
+          "fingerprint": "7b87fbfa3f1a21f4e02d386ebe54e6c6"
+        },
+        {
+          "key": {
+            "category_id": 39
+          },
+          "fingerprint": "378e8a0760fd68838dcff0b0fbf1f4d7"
+        },
+        {
+          "key": {
+            "category_id": 41
+          },
+          "fingerprint": "e3c260e60a97a5f6ed47407889084992"
+        },
+        {
+          "key": {
+            "category_id": 42
+          },
+          "fingerprint": "9bbe656af3b29a5b7e2d1990519be9fa"
+        },
+        {
+          "key": {
+            "category_id": 46
+          },
+          "fingerprint": "b7e992a2f82c2acad876511803c010a2"
+        },
+        {
+          "key": {
+            "category_id": 49
+          },
+          "fingerprint": "8d07668e313d65a4e04935087f1a1b0d"
+        },
+        {
+          "key": {
+            "category_id": 158
+          },
+          "fingerprint": "2782494cc60457c533e8edf9fbfcbf8d"
+        },
+        {
+          "key": {
+            "category_id": 54
+          },
+          "fingerprint": "ad1ba7fab53c7f4d463a2341641072c8"
+        },
+        {
+          "key": {
+            "category_id": 55
+          },
+          "fingerprint": "b29699259e1b916502f07a5d51fc6fa4"
+        },
+        {
+          "key": {
+            "category_id": 61
+          },
+          "fingerprint": "8c1ccb3ee69826deefff8e0e632d26a7"
+        },
+        {
+          "key": {
+            "category_id": 62
+          },
+          "fingerprint": "b4f18aff7db6e6affe99f1ef1910b8aa"
+        },
+        {
+          "key": {
+            "category_id": 63
+          },
+          "fingerprint": "b1c1d5be6378dde239bb245612d859d6"
+        },
+        {
+          "key": {
+            "category_id": 64
+          },
+          "fingerprint": "003434c8a5fc13e5de37594c6d58204f"
+        },
+        {
+          "key": {
+            "category_id": 68
+          },
+          "fingerprint": "f59f9c8501728e4e09d0f33ac4fed780"
+        },
+        {
+          "key": {
+            "category_id": 69
+          },
+          "fingerprint": "27880d03540cc5e9d9b60278e5e06ef8"
+        },
+        {
+          "key": {
+            "category_id": 159
+          },
+          "fingerprint": "bd34d9dec6b72bef41e82d0fc6d29793"
+        },
+        {
+          "key": {
+            "category_id": 166
+          },
+          "fingerprint": "20e24d42e8b20cdf30a824f15f9b0d92"
+        },
+        {
+          "key": {
+            "category_id": 167
+          },
+          "fingerprint": "76d24a0f2f11cb56fbafb2a227f9dff8"
+        },
+        {
+          "key": {
+            "category_id": 31
+          },
+          "fingerprint": "be0cc152ac2363ec142222563a4e09e0"
+        },
+        {
+          "key": {
+            "category_id": 85
+          },
+          "fingerprint": "995c5a31ac804de1b2767dd91f697ff9"
+        },
+        {
+          "key": {
+            "category_id": 89
+          },
+          "fingerprint": "9d791be27b866fb19f62a69ad323fa2d"
+        },
+        {
+          "key": {
+            "category_id": 90
+          },
+          "fingerprint": "d383bcbda9c0e9f572e2f9c85dc6df00"
+        },
+        {
+          "key": {
+            "category_id": 91
+          },
+          "fingerprint": "5ebd63ff6c133ecaf7d78d6e83d2fc27"
+        },
+        {
+          "key": {
+            "category_id": 94
+          },
+          "fingerprint": "81757c79adb3f0612e5b7eb25c6920eb"
+        },
+        {
+          "key": {
+            "category_id": 169
+          },
+          "fingerprint": "76c8c39c0519c073f808191883860669"
+        },
+        {
+          "key": {
+            "category_id": 170
+          },
+          "fingerprint": "6038de406d6cf782399338e3c52d634d"
+        },
+        {
+          "key": {
+            "category_id": 172
+          },
+          "fingerprint": "0e33de15df0e6d0b8e5e42a29ad017bf"
+        },
+        {
+          "key": {
+            "category_id": 173
+          },
+          "fingerprint": "8923656c5a0f6ef5119333769e397f9e"
+        },
+        {
+          "key": {
+            "category_id": 175
+          },
+          "fingerprint": "8d40fb6bd2c037908eb09ff30be5da06"
+        },
+        {
+          "key": {
+            "category_id": 7
+          },
+          "fingerprint": "fe0ddce0c66852a6eaca72d3fce549e5"
+        },
+        {
+          "key": {
+            "category_id": 73
+          },
+          "fingerprint": "08a7ed3b721100a1788c0426ed3cb814"
+        },
+        {
+          "key": {
+            "category_id": 79
+          },
+          "fingerprint": "5a50f8531316a80a5f67579e98a4f50b"
+        },
+        {
+          "key": {
+            "category_id": 10
+          },
+          "fingerprint": "adaaf9c482cada5db86611ab0ef9a69d"
+        },
+        {
+          "key": {
+            "category_id": 11
+          },
+          "fingerprint": "dc2100b0eee3be67a0a8ae1044a5a07a"
+        },
+        {
+          "key": {
+            "category_id": 176
+          },
+          "fingerprint": "1963a07b986aceca948803a94145bc6e"
+        },
+        {
+          "key": {
+            "category_id": 179
+          },
+          "fingerprint": "46fdb1ced1fbefdf95318b55a906210a"
+        },
+        {
+          "key": {
+            "category_id": 182
+          },
+          "fingerprint": "950e209b32fcdc2d072829c49eac1229"
+        },
+        {
+          "key": {
+            "category_id": 183
+          },
+          "fingerprint": "d15ed12d8bb8cb33509d190be8932931"
+        },
+        {
+          "key": {
+            "category_id": 184
+          },
+          "fingerprint": "522a8a6cb24f3cd5dd9244b5799c39d1"
+        },
+        {
+          "key": {
+            "category_id": 2
+          },
+          "fingerprint": "5679f3cba44323a2687e97cfe93c9a1b"
+        },
+        {
+          "key": {
+            "category_id": 9
+          },
+          "fingerprint": "470686c44a0fbc1bef2dbfe5741643eb"
+        },
+        {
+          "key": {
+            "category_id": 15
+          },
+          "fingerprint": "5161ac83bd790a213a887281d5137980"
+        },
+        {
+          "key": {
+            "category_id": 16
+          },
+          "fingerprint": "addb4fe96a54291b84bf962fa6eb1307"
+        },
+        {
+          "key": {
+            "category_id": 17
+          },
+          "fingerprint": "77449c320742327a56bb123ac93f952d"
+        },
+        {
+          "key": {
+            "category_id": 18
+          },
+          "fingerprint": "02cec9f75dad97251c000d099d83b5ca"
+        },
+        {
+          "key": {
+            "category_id": 19
+          },
+          "fingerprint": "2783bf3cbaf4b2f1a9ffe7d83b5fb9a6"
+        },
+        {
+          "key": {
+            "category_id": 20
+          },
+          "fingerprint": "f4fe08fae184f7a17e4e7a5b38f5ab9b"
+        },
+        {
+          "key": {
+            "category_id": 21
+          },
+          "fingerprint": "7f0987b8940012b762be2b721a2f6719"
+        },
+        {
+          "key": {
+            "category_id": 22
+          },
+          "fingerprint": "0ff4988e9361234932597f2ab8ce01f2"
+        },
+        {
+          "key": {
+            "category_id": 23
+          },
+          "fingerprint": "5d2762192ed1214c2b313b769f9ed877"
+        },
+        {
+          "key": {
+            "category_id": 24
+          },
+          "fingerprint": "61f90c875238de0b13cb29767c16b2d8"
+        },
+        {
+          "key": {
+            "category_id": 26
+          },
+          "fingerprint": "e039ecfe60e2a56955a6347498c0d38d"
+        },
+        {
+          "key": {
+            "category_id": 27
+          },
+          "fingerprint": "064836118bbd3a4d6b9e9893e050a782"
+        },
+        {
+          "key": {
+            "category_id": 29
+          },
+          "fingerprint": "cdad2a43729beb9b6eaa62a63aa192dd"
+        },
+        {
+          "key": {
+            "category_id": 30
+          },
+          "fingerprint": "096ad226bab19fb2de95dc9e24e5a3e0"
+        },
+        {
+          "key": {
+            "category_id": 32
+          },
+          "fingerprint": "6124981e5305700d66b3ef9f09aac35a"
+        },
+        {
+          "key": {
+            "category_id": 35
+          },
+          "fingerprint": "3576d53b386984a2802e0501015c954a"
+        },
+        {
+          "key": {
+            "category_id": 37
+          },
+          "fingerprint": "d04a8aa0b985ebb6e06a10ec42bd3568"
+        },
+        {
+          "key": {
+            "category_id": 40
+          },
+          "fingerprint": "70ad0ca12102632721e86a4902e5a132"
+        },
+        {
+          "key": {
+            "category_id": 43
+          },
+          "fingerprint": "44f79eb8b69b760d2d17289bbb1ff784"
+        },
+        {
+          "key": {
+            "category_id": 44
+          },
+          "fingerprint": "379d94e9413595a11ef832f003ba3466"
+        },
+        {
+          "key": {
+            "category_id": 45
+          },
+          "fingerprint": "4441ddc4a91c690f52abb1d65344ab1d"
+        },
+        {
+          "key": {
+            "category_id": 47
+          },
+          "fingerprint": "23f067ef00659788fa774cc1de20ea90"
+        },
+        {
+          "key": {
+            "category_id": 48
+          },
+          "fingerprint": "0426d1f74aa980f6e6abb8811e3cd829"
+        },
+        {
+          "key": {
+            "category_id": 50
+          },
+          "fingerprint": "87d4a95e86bc3c1c7417e489c9ed7852"
+        },
+        {
+          "key": {
+            "category_id": 51
+          },
+          "fingerprint": "36e848a6674e0ccd4b55608e5d9b2a6e"
+        },
+        {
+          "key": {
+            "category_id": 52
+          },
+          "fingerprint": "e5dc500305588100433fa1301e6b5b6f"
+        },
+        {
+          "key": {
+            "category_id": 53
+          },
+          "fingerprint": "c9e9509aee1873b8da0333f32f4d4b0e"
+        },
+        {
+          "key": {
+            "category_id": 56
+          },
+          "fingerprint": "60936a4612d3e7460cf10eb83e96f9f7"
+        },
+        {
+          "key": {
+            "category_id": 57
+          },
+          "fingerprint": "0cd981decf2bba7a7e5a7efad8f0169d"
+        },
+        {
+          "key": {
+            "category_id": 58
+          },
+          "fingerprint": "b7da122e075ba851c29a8d890fe18b88"
+        },
+        {
+          "key": {
+            "category_id": 59
+          },
+          "fingerprint": "f13131e91d00eb27cee9b740be74c721"
+        },
+        {
+          "key": {
+            "category_id": 60
+          },
+          "fingerprint": "050cfd7e3ed19c98eee8253394447e6a"
+        },
+        {
+          "key": {
+            "category_id": 65
+          },
+          "fingerprint": "82c22fc6a665052ae3a035e80836cb9e"
+        },
+        {
+          "key": {
+            "category_id": 66
+          },
+          "fingerprint": "2c3986ad265e63dbbdd2d3a2eba0ca2a"
+        },
+        {
+          "key": {
+            "category_id": 67
+          },
+          "fingerprint": "c8333ca7ad90c62ca9d442160030bb5f"
+        },
+        {
+          "key": {
+            "category_id": 70
+          },
+          "fingerprint": "6c91bb596af8870699aa71705b8b9933"
+        },
+        {
+          "key": {
+            "category_id": 71
+          },
+          "fingerprint": "33953dc4e0713f0beb50eba94c1407b5"
+        },
+        {
+          "key": {
+            "category_id": 72
+          },
+          "fingerprint": "79d1431220dc35088fa1732e0ac7e603"
+        },
+        {
+          "key": {
+            "category_id": 74
+          },
+          "fingerprint": "0cbc823dbf713aa81d87c2a49e2c18c8"
+        },
+        {
+          "key": {
+            "category_id": 75
+          },
+          "fingerprint": "58fde991d2c2550988622a4ec270ca18"
+        },
+        {
+          "key": {
+            "category_id": 76
+          },
+          "fingerprint": "feea3c538f9dc52c337036f0b2ed81d9"
+        },
+        {
+          "key": {
+            "category_id": 77
+          },
+          "fingerprint": "5abd0da780f286b5b6ce9644e217a700"
+        },
+        {
+          "key": {
+            "category_id": 78
+          },
+          "fingerprint": "7d4d612bd05b6dbf6f3f5bde51ab01f1"
+        },
+        {
+          "key": {
+            "category_id": 80
+          },
+          "fingerprint": "a39ffa869a9262fbdc0c330c8675011d"
+        },
+        {
+          "key": {
+            "category_id": 81
+          },
+          "fingerprint": "b5cebb75df238855528c67b759a68faf"
+        },
+        {
+          "key": {
+            "category_id": 82
+          },
+          "fingerprint": "0c0db797a9a35ce92bcc539c9f346e26"
+        },
+        {
+          "key": {
+            "category_id": 83
+          },
+          "fingerprint": "33af1a6be0a258c37bce3f51a3d10aa8"
+        },
+        {
+          "key": {
+            "category_id": 84
+          },
+          "fingerprint": "671f3f7b7536a73c003d53c6c43827d0"
+        },
+        {
+          "key": {
+            "category_id": 86
+          },
+          "fingerprint": "5230179eade1da1ebb7eaad74d4493a5"
+        },
+        {
+          "key": {
+            "category_id": 87
+          },
+          "fingerprint": "84ded482ce3636efc0f5ca657123e4fd"
+        },
+        {
+          "key": {
+            "category_id": 88
+          },
+          "fingerprint": "d19a771786478b3f0535393e357d19df"
+        },
+        {
+          "key": {
+            "category_id": 92
+          },
+          "fingerprint": "2f6fcfb6363eda7411865ac05b85a7b7"
+        },
+        {
+          "key": {
+            "category_id": 93
+          },
+          "fingerprint": "20d31ce142d9afbf6d3a5087214e1456"
+        },
+        {
+          "key": {
+            "category_id": 95
+          },
+          "fingerprint": "efcbe87fc6333b4329a5137ba9c07b28"
+        },
+        {
+          "key": {
+            "category_id": 102
+          },
+          "fingerprint": "2eff18f078eb9c65f99e56581e5e8b4b"
+        },
+        {
+          "key": {
+            "category_id": 103
+          },
+          "fingerprint": "c2f8ec6a15609cb52c2b74e81eb0ff72"
+        },
+        {
+          "key": {
+            "category_id": 105
+          },
+          "fingerprint": "3e6966e735d44147edf25bf35c9772b8"
+        },
+        {
+          "key": {
+            "category_id": 106
+          },
+          "fingerprint": "7decdca3963a8aca50a8e4bfdac193ff"
+        },
+        {
+          "key": {
+            "category_id": 110
+          },
+          "fingerprint": "c2915009ed62971bf6f0a6973774643f"
+        },
+        {
+          "key": {
+            "category_id": 113
+          },
+          "fingerprint": "70a3edee705711b30a9881d141d43fe2"
+        },
+        {
+          "key": {
+            "category_id": 114
+          },
+          "fingerprint": "5f8c031b295c9608205516d9a0a2084a"
+        },
+        {
+          "key": {
+            "category_id": 96
+          },
+          "fingerprint": "939e54a7a05b0dcf43d9a07f545774e6"
+        },
+        {
+          "key": {
+            "category_id": 97
+          },
+          "fingerprint": "1c81a356550c42c7d3c451f501faf32c"
+        },
+        {
+          "key": {
+            "category_id": 98
+          },
+          "fingerprint": "78f4288c90047104249ccaa3e85257de"
+        },
+        {
+          "key": {
+            "category_id": 99
+          },
+          "fingerprint": "8592c29ce0bd96f85013ae7f86d32133"
+        },
+        {
+          "key": {
+            "category_id": 101
+          },
+          "fingerprint": "c895abc1ccbe2e14f1b5d6bd3a72115e"
+        },
+        {
+          "key": {
+            "category_id": 104
+          },
+          "fingerprint": "27b78f15db2da61da1ae73f79e811c4b"
+        },
+        {
+          "key": {
+            "category_id": 107
+          },
+          "fingerprint": "d19020889a27f505e1813a9ce59b6391"
+        },
+        {
+          "key": {
+            "category_id": 108
+          },
+          "fingerprint": "6a2337e9d656a652950e2f214cc538cb"
+        },
+        {
+          "key": {
+            "category_id": 109
+          },
+          "fingerprint": "271794a3232a1b5ce417f5a27c28c4af"
+        },
+        {
+          "key": {
+            "category_id": 117
+          },
+          "fingerprint": "63b4811b04d1eb64c7d97b2e6e096da2"
+        },
+        {
+          "key": {
+            "category_id": 119
+          },
+          "fingerprint": "9bd3101e9cfe6e959b9f7781c657b716"
+        },
+        {
+          "key": {
+            "category_id": 122
+          },
+          "fingerprint": "12d4e7f8f4fb760c0894db12cbd44825"
+        },
+        {
+          "key": {
+            "category_id": 123
+          },
+          "fingerprint": "e1bb4c3fa784d6ce4f094c7f5734d8f9"
+        },
+        {
+          "key": {
+            "category_id": 124
+          },
+          "fingerprint": "6cb7126dfae2718de9737c4eefbcd483"
+        }
+      ]
+    },
+    {
+      "table_name": "club_category",
+      "count": 4,
+      "fingerprint": "e7f4413333f794cf3d95160c98ba2034",
+      "rows": [
+        {
+          "key": {
+            "club_id": 3,
+            "category_id": 101
+          },
+          "fingerprint": "95ea01ab8f92539fe159341a344e140c"
+        },
+        {
+          "key": {
+            "club_id": 3,
+            "category_id": 55
+          },
+          "fingerprint": "45b9fdaeefe43d5c07ba2f32f57a6707"
+        },
+        {
+          "key": {
+            "club_id": 8,
+            "category_id": 101
+          },
+          "fingerprint": "89e64552f71e970f9ea70a0fdf8453f7"
+        },
+        {
+          "key": {
+            "club_id": 8,
+            "category_id": 108
+          },
+          "fingerprint": "0b2b363a78278039a808c7a22a0e7397"
+        }
+      ]
+    },
+    {
+      "table_name": "location",
+      "count": 2,
+      "fingerprint": "f441cb1bf9842553cde5adaae2673cb1",
+      "rows": [
+        {
+          "key": {
+            "location_id": 20
+          },
+          "fingerprint": "715726d9f0602b02eca4fef086061e31"
+        },
+        {
+          "key": {
+            "location_id": 7
+          },
+          "fingerprint": "34144c347f5f6e8e50d1089fde1ab081"
+        }
+      ]
+    },
+    {
+      "table_name": "meeting",
+      "count": 2,
+      "fingerprint": "7a489ad4e54d96e9270435b1c987774c",
+      "rows": [
+        {
+          "key": {
+            "meeting_id": 7
+          },
+          "fingerprint": "41b84a326bd4ca4f5f6aa95b12093fc2"
+        },
+        {
+          "key": {
+            "meeting_id": 20
+          },
+          "fingerprint": "46aa8ea2a04284bb562a95b1a9124477"
+        }
+      ]
+    },
+    {
+      "table_name": "manager",
+      "count": 2,
+      "fingerprint": "e67a79a986f96bd1c3abfa4df2cef641",
+      "rows": [
+        {
+          "key": {
+            "manager_id": 8
+          },
+          "fingerprint": "351f1714282096d468709183710dd0a5"
+        },
+        {
+          "key": {
+            "manager_id": 3
+          },
+          "fingerprint": "424b51685d52507e322d2700cd43fdd3"
+        }
+      ]
+    },
+    {
+      "table_name": "club_manager",
+      "count": 2,
+      "fingerprint": "f64823c04f208632676fc7e608b74122",
+      "rows": [
+        {
+          "key": {
+            "club_id": 3,
+            "manager_id": 3
+          },
+          "fingerprint": "744bfaf65e28f77eb9c33ea028159b25"
+        },
+        {
+          "key": {
+            "club_id": 8,
+            "manager_id": 8
+          },
+          "fingerprint": "d744d505ebd87e43061e9683e1cb5c23"
+        }
+      ]
+    },
+    {
+      "table_name": "club_link",
+      "count": 2,
+      "fingerprint": "234169c3e43551ad02c8a7eb72086503",
+      "rows": [
+        {
+          "key": {
+            "link_id": 7
+          },
+          "fingerprint": "612d308be2b7ebdeed7f5910e874466f"
+        },
+        {
+          "key": {
+            "link_id": 20
+          },
+          "fingerprint": "70b174def850d29b0989c45e55ffa644"
+        }
+      ]
+    }
+  ],
+  "existingClubs": [
+    {
+      "club_id": 3,
+      "university_id": 1,
+      "name": "Huddle Demonstration Club — Test Data",
+      "status": "active"
+    },
+    {
+      "club_id": 8,
+      "university_id": 1,
+      "name": "eLeet Coders Club",
+      "status": "active"
+    }
+  ],
+  "targetUniversities": [
+    {
+      "university_id": 1,
+      "name": "San Diego State University",
+      "domain": "sdsu.edu"
+    },
+    {
+      "university_id": 2,
+      "name": "University of California, San Diego",
+      "domain": "ucsd.edu"
+    },
+    {
+      "university_id": 5,
+      "name": "University of California, Los Angeles",
+      "domain": "ucla.edu"
+    }
+  ],
+  "officialTags": [
+    {
+      "category_id": 89,
+      "category_name": "Animal Welfare",
+      "type_id": 14,
+      "type_name": "Community & Causes",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "animal welfare",
+      "search_aliases": [],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 176,
+      "category_name": "Anime & Manga",
+      "type_id": 16,
+      "type_name": "Hobbies & Social",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "anime & manga",
+      "search_aliases": [
+        "anime and manga"
+      ],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 108,
+      "category_name": "Artificial Intelligence",
+      "type_id": 9,
+      "type_name": "Technology & Computing",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "artificial intelligence",
+      "search_aliases": [
+        "ai"
+      ],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 111,
+      "category_name": "Astronomy",
+      "type_id": 10,
+      "type_name": "STEM & Research",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "astronomy",
+      "search_aliases": [],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 61,
+      "category_name": "Basketball",
+      "type_id": 13,
+      "type_name": "Sports & Wellness",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "basketball",
+      "search_aliases": [],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 127,
+      "category_name": "Biology",
+      "type_id": 10,
+      "type_name": "STEM & Research",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "biology",
+      "search_aliases": [],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 2,
+      "category_name": "Board Games",
+      "type_id": 16,
+      "type_name": "Hobbies & Social",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "board games",
+      "search_aliases": [],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 25,
+      "category_name": "Career Development",
+      "type_id": 11,
+      "type_name": "Business & Careers",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "career development",
+      "search_aliases": [],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 128,
+      "category_name": "Chemistry",
+      "type_id": 10,
+      "type_name": "STEM & Research",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "chemistry",
+      "search_aliases": [],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 11,
+      "category_name": "Chess",
+      "type_id": 16,
+      "type_name": "Hobbies & Social",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "chess",
+      "search_aliases": [],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 90,
+      "category_name": "Civic Engagement",
+      "type_id": 14,
+      "type_name": "Community & Causes",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "civic engagement",
+      "search_aliases": [],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 101,
+      "category_name": "Computer Science",
+      "type_id": 9,
+      "type_name": "Technology & Computing",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "computer science",
+      "search_aliases": [],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 36,
+      "category_name": "Consulting",
+      "type_id": 11,
+      "type_name": "Business & Careers",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "consulting",
+      "search_aliases": [],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 182,
+      "category_name": "Cooking & Baking",
+      "type_id": 16,
+      "type_name": "Hobbies & Social",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "cooking & baking",
+      "search_aliases": [
+        "cooking",
+        "baking"
+      ],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 49,
+      "category_name": "Creative Writing",
+      "type_id": 12,
+      "type_name": "Arts & Media",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "creative writing",
+      "search_aliases": [],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 169,
+      "category_name": "Cultural Communities",
+      "type_id": 15,
+      "type_name": "Culture & Identity",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "cultural communities",
+      "search_aliases": [
+        "cultural organizations"
+      ],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 175,
+      "category_name": "Cultural Exchange",
+      "type_id": 15,
+      "type_name": "Culture & Identity",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "cultural exchange",
+      "search_aliases": [],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 119,
+      "category_name": "Cybersecurity",
+      "type_id": 9,
+      "type_name": "Technology & Computing",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "cybersecurity",
+      "search_aliases": [],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 39,
+      "category_name": "Dance",
+      "type_id": 12,
+      "type_name": "Arts & Media",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "dance",
+      "search_aliases": [],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 109,
+      "category_name": "Data Science",
+      "type_id": 9,
+      "type_name": "Technology & Computing",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "data science",
+      "search_aliases": [],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 166,
+      "category_name": "Disability Advocacy",
+      "type_id": 14,
+      "type_name": "Community & Causes",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "disability advocacy",
+      "search_aliases": [],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 140,
+      "category_name": "Economics",
+      "type_id": 11,
+      "type_name": "Business & Careers",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "economics",
+      "search_aliases": [],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 100,
+      "category_name": "Engineering",
+      "type_id": 10,
+      "type_name": "STEM & Research",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "engineering",
+      "search_aliases": [],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 28,
+      "category_name": "Entrepreneurship",
+      "type_id": 11,
+      "type_name": "Business & Careers",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "entrepreneurship",
+      "search_aliases": [],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 9,
+      "category_name": "Esports",
+      "type_id": 16,
+      "type_name": "Hobbies & Social",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "esports",
+      "search_aliases": [],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 173,
+      "category_name": "Faith & Spirituality",
+      "type_id": 15,
+      "type_name": "Culture & Identity",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "faith & spirituality",
+      "search_aliases": [
+        "faith and spirituality"
+      ],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 144,
+      "category_name": "Filmmaking",
+      "type_id": 12,
+      "type_name": "Arts & Media",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "filmmaking",
+      "search_aliases": [
+        "film"
+      ],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 33,
+      "category_name": "Finance",
+      "type_id": 11,
+      "type_name": "Business & Careers",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "finance",
+      "search_aliases": [],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 170,
+      "category_name": "First Generation Students",
+      "type_id": 15,
+      "type_name": "Culture & Identity",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "first generation students",
+      "search_aliases": [
+        "first-generation students"
+      ],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 54,
+      "category_name": "Fitness",
+      "type_id": 13,
+      "type_name": "Sports & Wellness",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "fitness",
+      "search_aliases": [],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 94,
+      "category_name": "Food Security",
+      "type_id": 14,
+      "type_name": "Community & Causes",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "food security",
+      "search_aliases": [],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 122,
+      "category_name": "Game Development",
+      "type_id": 9,
+      "type_name": "Technology & Computing",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "game development",
+      "search_aliases": [],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 142,
+      "category_name": "Graphic Design",
+      "type_id": 12,
+      "type_name": "Arts & Media",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "graphic design",
+      "search_aliases": [],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 55,
+      "category_name": "Hiking",
+      "type_id": 13,
+      "type_name": "Sports & Wellness",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "hiking",
+      "search_aliases": [],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 73,
+      "category_name": "International Students",
+      "type_id": 15,
+      "type_name": "Culture & Identity",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "international students",
+      "search_aliases": [],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 7,
+      "category_name": "Language Exchange",
+      "type_id": 15,
+      "type_name": "Culture & Identity",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "language exchange",
+      "search_aliases": [],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 172,
+      "category_name": "LGBTQ+ Community",
+      "type_id": 15,
+      "type_name": "Culture & Identity",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "lgbtq+ community",
+      "search_aliases": [
+        "lgbtq+ communities"
+      ],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 34,
+      "category_name": "Marketing",
+      "type_id": 11,
+      "type_name": "Business & Careers",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "marketing",
+      "search_aliases": [],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 68,
+      "category_name": "Martial Arts",
+      "type_id": 13,
+      "type_name": "Sports & Wellness",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "martial arts",
+      "search_aliases": [],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 112,
+      "category_name": "Mathematics",
+      "type_id": 10,
+      "type_name": "STEM & Research",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "mathematics",
+      "search_aliases": [],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 132,
+      "category_name": "Medicine & Healthcare",
+      "type_id": 10,
+      "type_name": "STEM & Research",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "medicine & healthcare",
+      "search_aliases": [
+        "health and medicine"
+      ],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 158,
+      "category_name": "Mental Health & Wellness",
+      "type_id": 13,
+      "type_name": "Sports & Wellness",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "mental health & wellness",
+      "search_aliases": [
+        "mental health"
+      ],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 38,
+      "category_name": "Music",
+      "type_id": 12,
+      "type_name": "Arts & Media",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "music",
+      "search_aliases": [],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 46,
+      "category_name": "Music Production",
+      "type_id": 12,
+      "type_name": "Arts & Media",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "music production",
+      "search_aliases": [],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 124,
+      "category_name": "Open Source",
+      "type_id": 9,
+      "type_name": "Technology & Computing",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "open source",
+      "search_aliases": [],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 167,
+      "category_name": "Peer Mentorship",
+      "type_id": 14,
+      "type_name": "Community & Causes",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "peer mentorship",
+      "search_aliases": [
+        "mentorship"
+      ],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 42,
+      "category_name": "Photography",
+      "type_id": 12,
+      "type_name": "Arts & Media",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "photography",
+      "search_aliases": [],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 129,
+      "category_name": "Physics",
+      "type_id": 10,
+      "type_name": "STEM & Research",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "physics",
+      "search_aliases": [],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 137,
+      "category_name": "Product Management",
+      "type_id": 11,
+      "type_name": "Business & Careers",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "product management",
+      "search_aliases": [],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 139,
+      "category_name": "Professional Networking",
+      "type_id": 11,
+      "type_name": "Business & Careers",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "professional networking",
+      "search_aliases": [
+        "networking"
+      ],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 183,
+      "category_name": "Reading & Books",
+      "type_id": 16,
+      "type_name": "Hobbies & Social",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "reading & books",
+      "search_aliases": [
+        "books"
+      ],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 104,
+      "category_name": "Robotics",
+      "type_id": 9,
+      "type_name": "Technology & Computing",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "robotics",
+      "search_aliases": [],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 64,
+      "category_name": "Running",
+      "type_id": 13,
+      "type_name": "Sports & Wellness",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "running",
+      "search_aliases": [],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 131,
+      "category_name": "Scientific Research",
+      "type_id": 10,
+      "type_name": "STEM & Research",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "scientific research",
+      "search_aliases": [
+        "research"
+      ],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 62,
+      "category_name": "Soccer",
+      "type_id": 13,
+      "type_name": "Sports & Wellness",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "soccer",
+      "search_aliases": [],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 91,
+      "category_name": "Social Justice",
+      "type_id": 14,
+      "type_name": "Community & Causes",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "social justice",
+      "search_aliases": [],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 117,
+      "category_name": "Software Development",
+      "type_id": 9,
+      "type_name": "Technology & Computing",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "software development",
+      "search_aliases": [
+        "coding",
+        "programming",
+        "software engineering"
+      ],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 31,
+      "category_name": "Student Government",
+      "type_id": 14,
+      "type_name": "Community & Causes",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "student government",
+      "search_aliases": [],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 85,
+      "category_name": "Sustainability",
+      "type_id": 14,
+      "type_name": "Community & Causes",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "sustainability",
+      "search_aliases": [
+        "environmental action"
+      ],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 10,
+      "category_name": "Tabletop RPGs",
+      "type_id": 16,
+      "type_name": "Hobbies & Social",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "tabletop rpgs",
+      "search_aliases": [],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 69,
+      "category_name": "Tennis",
+      "type_id": 13,
+      "type_name": "Sports & Wellness",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "tennis",
+      "search_aliases": [],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 41,
+      "category_name": "Theater",
+      "type_id": 12,
+      "type_name": "Arts & Media",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "theater",
+      "search_aliases": [],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 184,
+      "category_name": "Travel & Exploration",
+      "type_id": 16,
+      "type_name": "Hobbies & Social",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "travel & exploration",
+      "search_aliases": [
+        "travel"
+      ],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 123,
+      "category_name": "UI/UX Design",
+      "type_id": 9,
+      "type_name": "Technology & Computing",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "ui/ux design",
+      "search_aliases": [],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 179,
+      "category_name": "Video Games",
+      "type_id": 16,
+      "type_name": "Hobbies & Social",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "video games",
+      "search_aliases": [
+        "gaming"
+      ],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 141,
+      "category_name": "Visual Arts",
+      "type_id": 12,
+      "type_name": "Arts & Media",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "visual arts",
+      "search_aliases": [
+        "art and design"
+      ],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 63,
+      "category_name": "Volleyball",
+      "type_id": 13,
+      "type_name": "Sports & Wellness",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "volleyball",
+      "search_aliases": [],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 159,
+      "category_name": "Volunteering",
+      "type_id": 14,
+      "type_name": "Community & Causes",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "volunteering",
+      "search_aliases": [
+        "community service"
+      ],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 107,
+      "category_name": "Web Development",
+      "type_id": 9,
+      "type_name": "Technology & Computing",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "web development",
+      "search_aliases": [],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    },
+    {
+      "category_id": 79,
+      "category_name": "Women in STEM",
+      "type_id": 15,
+      "type_name": "Culture & Identity",
+      "tag_origin": "official",
+      "tag_status": "active",
+      "normalized_name": "women in stem",
+      "search_aliases": [],
+      "canonical_category_id": null,
+      "origin_club_name": null
+    }
+  ],
+  "previousDemonstrations": [
+    {
+      "club_id": 3,
+      "university_id": 1,
+      "name": "Huddle Demonstration Club — Test Data",
+      "status": "active"
+    }
+  ]
+}
