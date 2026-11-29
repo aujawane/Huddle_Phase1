@@ -1,0 +1,22 @@
+{
+  "checkedAt": "2026-11-29T23:04:55.970Z",
+  "project": "yftlnxqiqthfzeawxvzb",
+  "testClubId": 64,
+  "allTenPublicTablesMatchOriginalFingerprints": true,
+  "allPublicRls": true,
+  "testClubRows": 0,
+  "existingClubs": 26,
+  "persistentDemos": 24,
+  "testLogoObjects": 0,
+  "remainingTestAccounts": 0,
+  "migrations": [
+    "0001",
+    "0002",
+    "0003",
+    "0004",
+    "0005"
+  ],
+  "cleanupErrors": [],
+  "hostedBrowserTestsPassed": 1,
+  "hostedBrowserDuration": "1.3m"
+}

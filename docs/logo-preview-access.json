@@ -1,0 +1,15 @@
+{
+  "previewOrigin": "https://huddle-phase1-git-feature-logo-deletion-ux-aujawanes-projects.vercel.app",
+  "deploymentId": "dpl_EjkBiZ1uKfazrvCEuLZgMNSJ18bz",
+  "startedAt": "2026-11-29T23:02:33.110074+00:00",
+  "accessScope": "one Preview alias only",
+  "ttlSeconds": 3600,
+  "projectWideProtectionUnchanged": true,
+  "productionUnchanged": true,
+  "temporaryAccessCreated": true,
+  "authorizedLoginPageStatus": 200,
+  "accessHandshakeParameter": "_vercel_share",
+  "testExitCode": 0,
+  "temporaryAccessRevoked": true,
+  "completedAt": "2026-11-29T23:03:57.653053+00:00"
+}

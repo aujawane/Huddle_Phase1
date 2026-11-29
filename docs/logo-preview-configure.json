@@ -1,0 +1,19 @@
+{
+  "configuredNames": [
+    "HUDDLE_DEMO_MODE",
+    "HUDDLE_ENABLE_REMOTE_WRITES",
+    "HUDDLE_SITE_URL",
+    "NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY",
+    "NEXT_PUBLIC_SUPABASE_URL"
+  ],
+  "scope": "preview only",
+  "gitBranch": "feature/logo-deletion-ux",
+  "backend": "yftlnxqiqthfzeawxvzb",
+  "publicKeyMatchesVerifiedHuddlePreview": true,
+  "canonicalOrigin": "https://huddle-phase1-git-feature-logo-deletion-ux-aujawanes-projects.vercel.app",
+  "allOtherEnvironmentEntriesUnchanged": true,
+  "productionUnchanged": true,
+  "protectionUnchanged": true,
+  "sensitiveValuesSaved": false,
+  "checkedAt": "2026-11-29T22:57:51.155169+00:00"
+}
