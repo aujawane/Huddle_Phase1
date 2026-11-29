@@ -186,7 +186,7 @@ test("real manager browser lifecycle, persistence, visibility, and two-account i
   expect((await anonymous.storage.from("huddle-club-logos").upload(`${id}/${randomUUID()}.webp`, Buffer.from("denied"), { contentType: "image/webp" })).error).not.toBeNull();
   const replacement = await sharp({ create: { width: 64, height: 64, channels: 3, background: "#8ed8f8" } }).png().toBuffer();
   await page.getByLabel("Choose a logo").setInputFiles({ name: "huddle-replacement.png", mimeType: "image/png", buffer: replacement });
-  await page.getByRole("button", { name: "Upload logo", exact: true }).click();
+  await page.getByRole("button", { name: "Replace logo", exact: true }).click();
   await expect(page.getByText("Logo updated.", { exact: true })).toBeVisible();
   await page.reload();
   const secondLogo = (await owner.client.from("club").select("logo_url").eq("club_id", id).single()).data!.logo_url;
@@ -211,8 +211,8 @@ test("real manager browser lifecycle, persistence, visibility, and two-account i
   checks.push("meeting deletion, location detachment, social link deletion, and category removal persist");
   await page.goto(`/manager/clubs/${id}`); await page.getByRole("button", { name: "Remove logo", exact: true }).click();
   await expect(page.getByText("Logo removed.", { exact: true })).toBeVisible();
-  await page.getByText("Remove this club", { exact: true }).click();
-  await page.getByLabel("Type DELETE to confirm").fill("DELETE"); await page.getByRole("button", { name: "Permanently remove club" }).click();
+  await page.getByRole("button", { name: "Delete club", exact: true }).click();
+  await page.getByLabel("Type DELETE to confirm").fill("DELETE"); await page.getByRole("button", { name: "Permanently delete club" }).click();
   await expect(page).toHaveURL(/\/manager\?deleted=1$/);
   expect((await owner.client.rpc("club_document", { p_club_id: id })).data).toBeNull();
   await page.getByRole("button", { name: "Sign out", exact: true }).click();

@@ -473,3 +473,34 @@ select.text-input { font: inherit; }
 .discovery-group .choice-chip { white-space: normal; text-align: left; padding: 7px 10px; font-size: 11px; }
 .discovery-availability-body { display: grid; gap: 14px; padding-top: 12px; }
 .discovery-availability summary > span { color: var(--navy-soft); font-size: 11px; font-weight: 500; }
+
+/* Club logo controls and explicit deletion confirmation. */
+.logo-editor { display: grid; gap: 18px; }
+.logo-editor h2, .club-danger-zone h2 { margin: 0; font-size: 22px; }
+.logo-editor .helper-text { margin: 7px 0 0; }
+.logo-editor-body { display: flex; align-items: center; gap: 22px; }
+.logo-editor-preview { width: 104px; height: 104px; flex: 0 0 104px; overflow: hidden; border: 1px solid var(--border); border-radius: 20px; background: var(--cream); }
+.logo-editor-preview img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.logo-editor-placeholder { display: grid; width: 100%; height: 100%; place-items: center; color: var(--navy-soft); }
+.logo-editor-controls { min-width: 0; display: grid; gap: 14px; }
+.logo-upload-form { display: grid; min-width: 0; gap: 10px; }
+.logo-editor-buttons { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.logo-editor-buttons :is(.primary-button,.secondary-button), .danger-button { min-height: 44px; padding: 10px 18px; font-size: 13px; }
+.logo-selection { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; }
+.logo-filename { min-width: 0; max-width: 100%; overflow-wrap: anywhere; font-size: 13px; color: var(--navy-soft); }
+.logo-remove-form { margin: 0; }
+.danger-link { display: inline-flex; align-items: center; gap: 7px; min-height: 36px; border: 0; padding: 4px 0; color: #a3342c; background: transparent; font-weight: 750; font-size: 13px; cursor: pointer; }
+.logo-feedback { margin: 0; color: var(--navy); font-size: 13px; }
+.club-danger-zone { border: 1px solid #a3342c55; display: grid; gap: 18px; justify-items: start; }
+.danger-zone-heading { display: flex; align-items: start; gap: 12px; }
+.danger-zone-icon { display: grid; place-items: center; width: 38px; height: 38px; flex: 0 0 38px; border-radius: 12px; color: #a3342c; background: #a3342c0c; }
+.danger-zone-heading p, .club-delete-confirmation p { margin: 8px 0 0; font-size: 14px; line-height: 1.6; color: var(--navy-soft); }
+.danger-button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; color: #a3342c; border: 1px solid #a3342c; border-radius: 999px; background: transparent; font-weight: 750; cursor: pointer; }
+.danger-button:hover { background: #a3342c0c; }
+.danger-button-solid { color: white; background: #a3342c; }
+.danger-button-solid:hover { background: #8c2922; }
+.club-delete-confirmation { width: 100%; border-top: 1px solid #a3342c33; padding-top: 18px; }
+.club-delete-confirmation[hidden] { display: none; }
+.club-delete-confirmation h3 { margin: 0; font-size: 17px; }
+.club-delete-confirmation .club-form { margin-top: 16px; }
+@media(max-width:540px) { .logo-editor-body { align-items: flex-start; flex-direction: column; gap: 16px; } .logo-editor-buttons { gap: 8px; } }

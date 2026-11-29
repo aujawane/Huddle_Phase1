@@ -1,0 +1,110 @@
+{
+  "checkedAt": "2026-11-29T22:56:17.347Z",
+  "project": "yftlnxqiqthfzeawxvzb",
+  "tables": [
+    {
+      "table_name": "university",
+      "count": 10,
+      "fingerprint": "25e4a0a903ecccac700eab421701ed44"
+    },
+    {
+      "table_name": "club",
+      "count": 26,
+      "fingerprint": "1782c5f760e956ef9c0f39cf3afb20a3"
+    },
+    {
+      "table_name": "category_type",
+      "count": 17,
+      "fingerprint": "430a9f92a9b3ef2fd8072993ca69b28d"
+    },
+    {
+      "table_name": "category",
+      "count": 146,
+      "fingerprint": "a157d962ebe01303e89adfa37892a04f"
+    },
+    {
+      "table_name": "club_category",
+      "count": 54,
+      "fingerprint": "2a34d3fe815a6703f13e64d6f463ba7c"
+    },
+    {
+      "table_name": "location",
+      "count": 25,
+      "fingerprint": "02fe44406334b90ab09d078d0dd28768"
+    },
+    {
+      "table_name": "meeting",
+      "count": 32,
+      "fingerprint": "f96b97397972a852cfb2bbc344e39c46"
+    },
+    {
+      "table_name": "manager",
+      "count": 2,
+      "fingerprint": "e67a79a986f96bd1c3abfa4df2cef641"
+    },
+    {
+      "table_name": "club_manager",
+      "count": 26,
+      "fingerprint": "3a131811003bbea408b7e4196e7a43c2"
+    },
+    {
+      "table_name": "club_link",
+      "count": 10,
+      "fingerprint": "2c3cca7343e7f550cd2334ea6443f220"
+    }
+  ],
+  "existingClubIds": [
+    3,
+    8,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62
+  ],
+  "persistentDemoClubIds": [
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62
+  ]
+}

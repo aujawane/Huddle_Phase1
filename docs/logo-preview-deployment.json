@@ -1,0 +1,12 @@
+{
+  "projectId": "prj_moZRnJvNomJ6oniB04bW7bFI5p4x",
+  "deploymentId": "dpl_EjkBiZ1uKfazrvCEuLZgMNSJ18bz",
+  "sourceSha": "be1b64e75acf4151e0ba516cf633fdf23f78807c",
+  "state": "READY",
+  "previewOrigin": "https://huddle-phase1-git-feature-logo-deletion-ux-aujawanes-projects.vercel.app",
+  "immutableUrl": "https://huddle-phase1-j1fk4ahaq-aujawanes-projects.vercel.app",
+  "stableAliasAssigned": true,
+  "productionUnchanged": true,
+  "protectionUnchanged": true,
+  "checkedAt": "2026-11-29T23:04:56.572683+00:00"
+}

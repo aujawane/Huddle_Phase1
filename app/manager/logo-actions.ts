@@ -5,7 +5,8 @@ import { assertWritesEnabled } from "@/lib/config";
 import { positiveId } from "@/lib/validation";
 import { encodeLogo, LOGO_BUCKET, MAX_LOGO_BYTES } from "@/lib/logos";
 import type { ActionState } from "./actions";
-export async function changeLogo(_previous: ActionState, form: FormData): Promise<ActionState> {
+export type LogoActionState = ActionState & { logo?: {path:string|null;version:string}; warning?:string };
+export async function changeLogo(_previous: ActionState, form: FormData): Promise<LogoActionState> {
   let id;
   try { assertWritesEnabled(); id = positiveId(form.get("club_id")); }
   catch { return { error: "Logo changes are unavailable." }; }
@@ -38,5 +39,5 @@ export async function changeLogo(_previous: ActionState, form: FormData): Promis
     cleanupFailed = Boolean(cleanup.error);
   }
   revalidatePath(`/manager/clubs/${id}`); revalidatePath(`/clubs/${id}`); revalidatePath("/find-clubs");
-  return { message: `${path ? "Logo updated." : "Logo removed."}${cleanupFailed ? " The old upload could not be removed; try again later." : ""}` };
+  return { message: path ? "Logo updated." : "Logo removed.", logo: {path,version:crypto.randomUUID()}, ...(cleanupFailed ? {warning:"The change is saved, but an old unused upload could not be removed."} : {}) };
 }

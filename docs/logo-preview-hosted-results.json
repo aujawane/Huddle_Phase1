@@ -1,0 +1,25 @@
+{
+  "run": "91a8d254-55ac-4d44-866d-880732397d0e",
+  "project": "yftlnxqiqthfzeawxvzb",
+  "applicationOrigin": "https://huddle-phase1-git-feature-logo-deletion-ux-aujawanes-projects.vercel.app",
+  "source": "be1b64e",
+  "startedAt": "2026-11-29T23:02:39.361Z",
+  "checks": [
+    "Created exactly one new run-marked pending club through the manager form; ordinary manager ownership verified and ID recorded.",
+    "Real browser file picker, immediate square preview, Cancel, no-file disabled state, SVG rejection and >2 MB rejection; saved logo stayed empty.",
+    "Actual Storage upload/Sharp WebP/RPC persistence passed; saved image appeared immediately and after refresh.",
+    "Actual >1 MB valid replacement displayed immediately/after refresh, changed saved bytes/path/version, and removed only this test club old object.",
+    "Actual desktop/mobile layouts, disabled exact DELETE confirmation, Cancel/Escape/focus return passed without deleting the club or horizontal overflow.",
+    "Real outsider editor access, logo RPC/Storage writes and private reads, delete RPC and anonymous logo mutation denied; test logo unchanged.",
+    "Actual Next Server Actions from valid cached owner forms denied under an outsider session for both replacement and deletion; no cookie/token export used.",
+    "Real removal ignored the selected upload, cleared saved path and test assets, immediately rendered fallback and stayed removed after refresh.",
+    "Explicit final typed confirmation safely deleted only the newly created recorded test club through the existing action."
+  ],
+  "clubId": 64,
+  "ownerManagerId": 64,
+  "firstLogoPath": "64/9cf1875d-c4d4-4ff1-a566-6f0f97b656d4.webp",
+  "replacementLogoPath": "64/f2bc2158-2cee-4d97-88b0-925c5f0bf23a.webp",
+  "testClubDeletedThroughUI": true,
+  "cleanupErrors": [],
+  "completedAt": "2026-11-29T23:03:54.157Z"
+}
