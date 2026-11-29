@@ -13,6 +13,8 @@ test("auth input rejects invalid emails, short registration passwords and excess
 test("logo processing rejects executable formats and limits bytes, strips metadata, produces WebP", async () => {
   await assert.rejects(encodeLogo(Buffer.from('<svg xmlns="http://www.w3.org/2000/svg" width="1" height="1"></svg>')));
   await assert.rejects(encodeLogo(new Uint8Array(MAX_LOGO_BYTES + 1)));
+  await assert.rejects(encodeLogo(new Uint8Array()));
+  await assert.rejects(encodeLogo(Buffer.from("not an image")));
   const png = await sharp({ create: { width: 64, height: 32, channels: 3, background: "#c8f169" } }).png().toBuffer();
   const webp = await encodeLogo(png);
   const meta = await sharp(webp).metadata();

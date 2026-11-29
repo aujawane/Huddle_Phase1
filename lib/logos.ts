@@ -1,6 +1,7 @@
 import sharp from "sharp";
 export const LOGO_BUCKET = "huddle-club-logos";
-export const MAX_LOGO_BYTES = 2 * 1024 * 1024;
+import { MAX_LOGO_BYTES } from "./logo-input";
+export { MAX_LOGO_BYTES } from "./logo-input";
 export async function encodeLogo(bytes: Uint8Array) {
   if (bytes.length === 0 || bytes.length > MAX_LOGO_BYTES) throw new Error("Choose an image up to 2 MB.");
   const image = sharp(bytes, { limitInputPixels: 16000000, animated: false });

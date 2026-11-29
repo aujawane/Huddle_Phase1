@@ -1,9 +1,10 @@
 "use client";
-import { useActionState, useState } from "react";
+import { useActionState, useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { saveClub, deleteClub } from "@/app/manager/actions";
 import { TagSelector } from "./tag-selector";
 import { tagSelectionError } from "@/lib/tags";
+import { TrashIcon } from "./trash-icon";
 import { LogoEditor } from "./logo-editor";
 import { dayNames } from "./club-card";
 import type { Category, Club, University } from "@/lib/types";
@@ -19,7 +20,13 @@ export function ClubEditor({ club, universities, categories }: { club?: Club; un
   const tagError = tagSelectionError(selectedTags, data.custom_tags, data.status);
   const groups = Array.from(new Map(categories.map((t) => [t.type_id, { type_id: t.type_id, type_name: t.type_name }])).values());
   const [state, action, pending] = useActionState(saveClub, {});
-  const [deletion, deleteAction, deleting] = useActionState(deleteClub, {});
+  const [confirmingDelete,setConfirmingDelete]=useState(false);
+  const [deleteText,setDeleteText]=useState("");
+  const [showDeleteError,setShowDeleteError]=useState(false);
+  const deleteTrigger=useRef<HTMLButtonElement>(null),deleteInput=useRef<HTMLInputElement>(null);
+  const [deletion, deleteAction, deleting] = useActionState(async(previous: {error?:string},form:FormData)=>{setShowDeleteError(true);return deleteClub(previous,form);}, {});
+  useEffect(()=>{if(confirmingDelete)deleteInput.current?.focus();},[confirmingDelete]);
+  function cancelDelete(){setConfirmingDelete(false);setDeleteText("");setShowDeleteError(false);deleteTrigger.current?.focus();}
   const patch = (value: Partial<ClubInput>) => setData((current) => ({ ...current, ...value }));
   return <><Link className="catalog-text-button" href="/manager">← Your clubs</Link><h1>{club ? "Shape your club’s story." : "Start a new huddle."}</h1>
     <p>Choose Active when your club is ready for students. Pending and inactive clubs are visible only to assigned managers.</p>
@@ -50,8 +57,18 @@ export function ClubEditor({ club, universities, categories }: { club?: Club; un
       </fieldset>
       {state.error && <p className="catalog-error" role="alert">{state.error}</p>}
     </form>
-    {club && <LogoEditor id={club.club_id} path={club.logo_url} version={club.updated_at} />}
+    {club && <LogoEditor key={club.club_id} id={club.club_id} path={club.logo_url} version={club.updated_at} />}
     {!club && <p className="helper-text">Save the club first, then add its logo.</p>}
-    {club && <details className="about-card delete-panel"><summary>Remove this club</summary><p>This permanently removes the listing, its meetings, interests, and links.</p><form action={deleteAction} className="club-form"><input type="hidden" name="club_id" value={club.club_id} /><div className="field"><label htmlFor="delete-confirmation">Type DELETE to confirm</label><input className="text-input" id="delete-confirmation" name="confirmation" required pattern="DELETE" autoComplete="off" disabled={pending || deleting} /></div><button className="secondary-button" disabled={pending || deleting}>{deleting ? "Removing…" : "Permanently remove club"}</button>{deletion.error && <p className="catalog-error" role="alert">{deletion.error}</p>}</form></details>}
+    {club && <section className="about-card club-danger-zone" aria-labelledby="delete-club-title">
+      <div className="danger-zone-heading"><span className="danger-zone-icon"><TrashIcon/></span><div><h2 id="delete-club-title">Delete club</h2><p>Permanently delete this listing, its meetings, links and logo. This cannot be undone.</p></div></div>
+      <button ref={deleteTrigger} type="button" className="danger-button" disabled={pending||deleting} aria-expanded={confirmingDelete} aria-controls="club-delete-panel" onClick={()=>{setConfirmingDelete(true);setShowDeleteError(false);}}><TrashIcon/>Delete club</button>
+      <div id="club-delete-panel" className="club-delete-confirmation" hidden={!confirmingDelete} role="region" aria-labelledby="delete-confirm-title" onKeyDown={e=>{if(e.key==="Escape"&&!deleting){e.preventDefault();cancelDelete();}}}>
+        <h3 id="delete-confirm-title">Confirm permanent deletion</h3><p id="delete-confirm-help">Type DELETE to permanently remove this club. Cancel to keep it.</p>
+        <form action={deleteAction} className="club-form"><input type="hidden" name="club_id" value={club.club_id}/><div className="field"><label htmlFor="delete-confirmation">Type DELETE to confirm</label><input ref={deleteInput} id="delete-confirmation" className="text-input" name="confirmation" required pattern="DELETE" autoComplete="off" aria-describedby="delete-confirm-help" value={deleteText} onChange={e=>setDeleteText(e.target.value)} disabled={pending||deleting}/></div>
+          <div className="logo-editor-buttons"><button type="submit" className="danger-button danger-button-solid" disabled={pending||deleting||deleteText!=="DELETE"}>{deleting?"Deleting…":"Permanently delete club"}</button><button type="button" className="secondary-button" disabled={pending||deleting} onClick={cancelDelete}>Cancel</button></div>
+          {showDeleteError&&deletion.error&&<p className="catalog-error" role="alert">{deletion.error}</p>}
+        </form>
+      </div>
+    </section>}
   </>;
 }
