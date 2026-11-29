@@ -76,3 +76,8 @@ test("landing design and about page stay reachable", async ({ page }) => {
   await expect(page).toHaveURL(/\/about$/);
   await page.screenshot({ path: `test-results/about-${test.info().project.name}.png`, fullPage: true });
 });
+test("temporary demo setup stays unavailable outside Preview",async({page,request})=>{
+  expect((await request.get('/manager/demo-setup')).status()).toBe(404);
+  expect((await request.post('/manager/demo-setup/import',{data:{number:1,confirmation:'CREATE 24 FICTIONAL CLUBS'}})).status()).toBe(404);
+  await page.goto('/');await expect(page.getByRole('link',{name:'Demo setup',exact:true})).toHaveCount(0);
+});

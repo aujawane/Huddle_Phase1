@@ -4,7 +4,7 @@ Operation: **huddle-cs514-demo24-v1**. Target: **Huddle Development yftlnxqiqthf
 
 ## Actual status
 
-**Prepared; creation blocked. Zero new clubs, accounts, assignments, tags, meetings, locations, links or Storage objects have been created.** All requested payloads pass the existing application validation; every official tag ID and all three university IDs were retrieved from hosted Huddle. No browser/manager session is accessible: the browser integration still returns an empty list after the owner reported sign-in and reconnection. Do not bypass this with service-role credentials, administrative inserts or manual ownership manipulation.
+**Prepared; creation blocked. Zero new clubs, accounts, assignments, tags, meetings, locations, links or Storage objects have been created.** All requested payloads pass the existing application validation; every official tag ID and all three university IDs were retrieved from hosted Huddle. Local headed Chromium launched successfully, but the user stopped that approach before manager sign-in or creation. Its temporary context is closed. The owner approved a manager-only Preview setup page for manual sign-in/creation. Its implementation is being validated for Preview; no clubs have been created. See [setup instructions and security decisions](demo-setup-preview.md). Do not bypass this with service-role credentials, administrative inserts or manual ownership manipulation.
 
 [Durable machine-readable manifest](demo-data-manifest.json) contains each complete payload, creation state and initially empty ID/ownership/asset receipts. [Ten-table baseline](demo-data-baseline.json) contains counts, primary keys and row fingerprints without raw manager names/emails. The baseline and operation identifier must never be overwritten on a retry. No creation failure occurred; creation has not been attempted. Post-creation public/private filtering verification has not run.
 
@@ -91,4 +91,4 @@ Check exact active club sets per university, official-interest OR matching, AND 
 
 ## Release boundaries
 
-Application code, SQL/migrations/RLS, Supabase Auth settings and Vercel configuration are unchanged. No account provisioning, database writes, deployment, merge or push occurred. These local manifest and asset files are prepared for owner review only.
+The separately approved Preview-only setup page reuses these prepared assets and existing authenticated transactions. SQL/migrations/RLS, Supabase Auth settings and Vercel configuration are unchanged. No account provisioning or hosted data writes have occurred. Production application code is unchanged. The owner will initiate creation after signing in to Preview.

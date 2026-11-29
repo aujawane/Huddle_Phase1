@@ -4,13 +4,13 @@
   "project": "yftlnxqiqthfzeawxvzb",
   "productionUrl": "https://huddle-phase1.vercel.app",
   "preparedAt": "2026-11-29T01:33:35.492Z",
-  "state": "blocked-no-connected-manager-session",
+  "state": "preview-setup-implementation-awaiting-deployment",
   "baselinePath": "docs/demo-data-baseline.json",
   "managerReference": null,
   "remoteWritesPerformed": false,
   "creationFailures": [],
   "verificationExceptions": [
-    "Browser integration returned no available browsers after both reported sign-in/reconnection attempts. No authenticated manager session accessible; all creation and hosted verification are blocked."
+    "The owner approved a Preview-only authenticated setup page after stopping Chromium. No hosted creation has occurred; the owner will sign in and run the prepared dataset from the Preview page."
   ],
   "expectedAdditions": {
     "clubs": 24,
@@ -64,15 +64,15 @@
             "day_of_week": 1,
             "start_time": "17:00",
             "end_time": "18:00",
-            "building": "Demo location — AI Builders Club (not reserved)",
-            "room": "Demo only — no room reserved"
+            "building": "Demo location \u2014 AI Builders Club (not reserved)",
+            "room": "Demo only \u2014 no room reserved"
           },
           {
             "day_of_week": 4,
             "start_time": "17:00",
             "end_time": "18:00",
-            "building": "Demo location — AI Builders Club (not reserved)",
-            "room": "Demo only — no room reserved"
+            "building": "Demo location \u2014 AI Builders Club (not reserved)",
+            "room": "Demo only \u2014 no room reserved"
           }
         ],
         "links": [
@@ -138,8 +138,8 @@
             "day_of_week": 2,
             "start_time": "16:00",
             "end_time": "17:00",
-            "building": "Demo location — Robotics Workshop (not reserved)",
-            "room": "Demo only — no room reserved"
+            "building": "Demo location \u2014 Robotics Workshop (not reserved)",
+            "room": "Demo only \u2014 no room reserved"
           }
         ],
         "links": []
@@ -200,8 +200,8 @@
             "day_of_week": 4,
             "start_time": "17:00",
             "end_time": "18:00",
-            "building": "Demo location — Cyber Defense Lab (not reserved)",
-            "room": "Demo only — no room reserved"
+            "building": "Demo location \u2014 Cyber Defense Lab (not reserved)",
+            "room": "Demo only \u2014 no room reserved"
           }
         ],
         "links": []
@@ -256,8 +256,8 @@
             "day_of_week": 3,
             "start_time": "18:00",
             "end_time": "19:00",
-            "building": "Demo location — Startup Studio (not reserved)",
-            "room": "Demo only — no room reserved"
+            "building": "Demo location \u2014 Startup Studio (not reserved)",
+            "room": "Demo only \u2014 no room reserved"
           }
         ],
         "links": [
@@ -317,15 +317,15 @@
             "day_of_week": 5,
             "start_time": "16:00",
             "end_time": "18:00",
-            "building": "Demo location — Film Collective (not reserved)",
-            "room": "Demo only — no room reserved"
+            "building": "Demo location \u2014 Film Collective (not reserved)",
+            "room": "Demo only \u2014 no room reserved"
           },
           {
             "day_of_week": 3,
             "start_time": "16:00",
             "end_time": "17:00",
-            "building": "Demo location — Film Collective (not reserved)",
-            "room": "Demo only — no room reserved"
+            "building": "Demo location \u2014 Film Collective (not reserved)",
+            "room": "Demo only \u2014 no room reserved"
           }
         ],
         "links": [
@@ -391,8 +391,8 @@
             "day_of_week": 6,
             "start_time": "10:00",
             "end_time": "12:00",
-            "building": "Demo location — Photo Walks (not reserved)",
-            "room": "Demo only — no room reserved"
+            "building": "Demo location \u2014 Photo Walks (not reserved)",
+            "room": "Demo only \u2014 no room reserved"
           }
         ],
         "links": []
@@ -447,8 +447,8 @@
             "day_of_week": 0,
             "start_time": "08:00",
             "end_time": "10:00",
-            "building": "Demo location — Trail Explorers (not reserved)",
-            "room": "Demo only — no room reserved"
+            "building": "Demo location \u2014 Trail Explorers (not reserved)",
+            "room": "Demo only \u2014 no room reserved"
           }
         ],
         "links": [
@@ -514,8 +514,8 @@
             "day_of_week": 2,
             "start_time": "18:00",
             "end_time": "19:30",
-            "building": "Demo location — Volleyball Club (not reserved)",
-            "room": "Demo only — no room reserved"
+            "building": "Demo location \u2014 Volleyball Club (not reserved)",
+            "room": "Demo only \u2014 no room reserved"
           }
         ],
         "links": []
@@ -570,15 +570,15 @@
             "day_of_week": 5,
             "start_time": "18:00",
             "end_time": "20:00",
-            "building": "Demo location — Board Game Nights (not reserved)",
-            "room": "Demo only — no room reserved"
+            "building": "Demo location \u2014 Board Game Nights (not reserved)",
+            "room": "Demo only \u2014 no room reserved"
           },
           {
             "day_of_week": 6,
             "start_time": "18:00",
             "end_time": "20:00",
-            "building": "Demo location — Board Game Nights (not reserved)",
-            "room": "Demo only — no room reserved"
+            "building": "Demo location \u2014 Board Game Nights (not reserved)",
+            "room": "Demo only \u2014 no room reserved"
           }
         ],
         "links": [
@@ -644,8 +644,8 @@
             "day_of_week": 4,
             "start_time": "17:00",
             "end_time": "19:00",
-            "building": "Demo location — Cooking Club (not reserved)",
-            "room": "Demo only — no room reserved"
+            "building": "Demo location \u2014 Cooking Club (not reserved)",
+            "room": "Demo only \u2014 no room reserved"
           }
         ],
         "links": []
@@ -700,8 +700,8 @@
             "day_of_week": 6,
             "start_time": "09:00",
             "end_time": "11:00",
-            "building": "Demo location — Community Volunteers (not reserved)",
-            "room": "Demo only — no room reserved"
+            "building": "Demo location \u2014 Community Volunteers (not reserved)",
+            "room": "Demo only \u2014 no room reserved"
           }
         ],
         "links": []
@@ -758,8 +758,8 @@
             "day_of_week": 3,
             "start_time": "15:00",
             "end_time": "16:00",
-            "building": "Demo location — Language Exchange (not reserved)",
-            "room": "Demo only — no room reserved"
+            "building": "Demo location \u2014 Language Exchange (not reserved)",
+            "room": "Demo only \u2014 no room reserved"
           }
         ],
         "links": []
@@ -814,8 +814,8 @@
             "day_of_week": 1,
             "start_time": "19:00",
             "end_time": "20:00",
-            "building": "Demo location — Music Makers (not reserved)",
-            "room": "Demo only — no room reserved"
+            "building": "Demo location \u2014 Music Makers (not reserved)",
+            "room": "Demo only \u2014 no room reserved"
           }
         ],
         "links": []
@@ -870,8 +870,8 @@
             "day_of_week": 4,
             "start_time": "10:00",
             "end_time": "11:00",
-            "building": "Demo location — Chess and Coffee (not reserved)",
-            "room": "Demo only — no room reserved"
+            "building": "Demo location \u2014 Chess and Coffee (not reserved)",
+            "room": "Demo only \u2014 no room reserved"
           }
         ],
         "links": []
@@ -926,15 +926,15 @@
             "day_of_week": 1,
             "start_time": "08:00",
             "end_time": "09:00",
-            "building": "Demo location — Data Science Circle (not reserved)",
-            "room": "Demo only — no room reserved"
+            "building": "Demo location \u2014 Data Science Circle (not reserved)",
+            "room": "Demo only \u2014 no room reserved"
           },
           {
             "day_of_week": 3,
             "start_time": "14:00",
             "end_time": "15:00",
-            "building": "Demo location — Data Science Circle (not reserved)",
-            "room": "Demo only — no room reserved"
+            "building": "Demo location \u2014 Data Science Circle (not reserved)",
+            "room": "Demo only \u2014 no room reserved"
           }
         ],
         "links": [
@@ -1000,15 +1000,15 @@
             "day_of_week": 6,
             "start_time": "08:00",
             "end_time": "10:00",
-            "building": "Demo location — Ocean Sustainability Crew (not reserved)",
-            "room": "Demo only — no room reserved"
+            "building": "Demo location \u2014 Ocean Sustainability Crew (not reserved)",
+            "room": "Demo only \u2014 no room reserved"
           },
           {
             "day_of_week": 2,
             "start_time": "16:00",
             "end_time": "17:00",
-            "building": "Demo location — Ocean Sustainability Crew (not reserved)",
-            "room": "Demo only — no room reserved"
+            "building": "Demo location \u2014 Ocean Sustainability Crew (not reserved)",
+            "room": "Demo only \u2014 no room reserved"
           }
         ],
         "links": []
@@ -1063,8 +1063,8 @@
             "day_of_week": 4,
             "start_time": "18:00",
             "end_time": "19:00",
-            "building": "Demo location — Women in Computing (not reserved)",
-            "room": "Demo only — no room reserved"
+            "building": "Demo location \u2014 Women in Computing (not reserved)",
+            "room": "Demo only \u2014 no room reserved"
           }
         ],
         "links": []
@@ -1167,8 +1167,8 @@
             "day_of_week": 2,
             "start_time": "09:00",
             "end_time": "10:00",
-            "building": "Demo location — Health Innovators (not reserved)",
-            "room": "Demo only — no room reserved"
+            "building": "Demo location \u2014 Health Innovators (not reserved)",
+            "room": "Demo only \u2014 no room reserved"
           }
         ],
         "links": [
@@ -1228,15 +1228,15 @@
             "day_of_week": 3,
             "start_time": "14:00",
             "end_time": "15:00",
-            "building": "Demo location — Creative Design Guild (not reserved)",
-            "room": "Demo only — no room reserved"
+            "building": "Demo location \u2014 Creative Design Guild (not reserved)",
+            "room": "Demo only \u2014 no room reserved"
           },
           {
             "day_of_week": 5,
             "start_time": "10:00",
             "end_time": "11:00",
-            "building": "Demo location — Creative Design Guild (not reserved)",
-            "room": "Demo only — no room reserved"
+            "building": "Demo location \u2014 Creative Design Guild (not reserved)",
+            "room": "Demo only \u2014 no room reserved"
           }
         ],
         "links": []
@@ -1291,8 +1291,8 @@
             "day_of_week": 0,
             "start_time": "11:00",
             "end_time": "12:00",
-            "building": "Demo location — Social Impact Lab (not reserved)",
-            "room": "Demo only — no room reserved"
+            "building": "Demo location \u2014 Social Impact Lab (not reserved)",
+            "room": "Demo only \u2014 no room reserved"
           }
         ],
         "links": []
@@ -1347,15 +1347,15 @@
             "day_of_week": 3,
             "start_time": "06:30",
             "end_time": "07:30",
-            "building": "Demo location — Running and Wellness (not reserved)",
-            "room": "Demo only — no room reserved"
+            "building": "Demo location \u2014 Running and Wellness (not reserved)",
+            "room": "Demo only \u2014 no room reserved"
           },
           {
             "day_of_week": 6,
             "start_time": "07:00",
             "end_time": "08:00",
-            "building": "Demo location — Running and Wellness (not reserved)",
-            "room": "Demo only — no room reserved"
+            "building": "Demo location \u2014 Running and Wellness (not reserved)",
+            "room": "Demo only \u2014 no room reserved"
           }
         ],
         "links": [
@@ -1415,8 +1415,8 @@
             "day_of_week": 2,
             "start_time": "15:00",
             "end_time": "16:00",
-            "building": "Demo location — Unpublished Robotics Club (not reserved)",
-            "room": "Demo only — no room reserved"
+            "building": "Demo location \u2014 Unpublished Robotics Club (not reserved)",
+            "room": "Demo only \u2014 no room reserved"
           }
         ],
         "links": []
@@ -1471,8 +1471,8 @@
             "day_of_week": 4,
             "start_time": "17:00",
             "end_time": "18:00",
-            "building": "Demo location — Paused Book Club (not reserved)",
-            "room": "Demo only — no room reserved"
+            "building": "Demo location \u2014 Paused Book Club (not reserved)",
+            "room": "Demo only \u2014 no room reserved"
           }
         ],
         "links": []
@@ -1493,5 +1493,7 @@
         "anonymousVisibility": "not-run"
       }
     }
-  ]
+  ],
+  "browserMethod": "Owner browser through Preview-only authenticated demo setup",
+  "updatedAt": "2026-11-29T01:56:53.566809+00:00"
 }
